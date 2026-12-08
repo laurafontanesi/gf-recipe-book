@@ -34,7 +34,7 @@ document.addEventListener("change",e=>{
   if(t.id==="voice"){try{localStorage.setItem("rb-voice",t.value)}catch(err){}say("麻婆豆腐")}
   else if(d.tick){if(t.checked)S.ticks[d.tick]=1;else delete S.ticks[d.tick];save();if(view==="cook"){const b=plan.find(s=>s.key===d.tick);if(b)renderCook()}}
   else if(d.have){if(t.checked)S.have[d.have]=1;else delete S.have[d.have];save();renderShop()}
-  else if(d.f){if(t.checked)F[d.f].add(t.value);else F[d.f].delete(t.value);renderChoose()}
+  else if(d.f){if(t.checked){if(SINGLE.includes(d.f))F[d.f].clear();F[d.f].add(t.value)}else F[d.f].delete(t.value);renderChoose()}
   else if(d.choose){if(t.checked)S.chosen[d.choose]=1;else delete S.chosen[d.choose];save();renderAll()}
   else if(d.n){const r=R.find(x=>x.id===d.n);let n=+t.value;if(!(n>0)){n=r.base}setN(r,n)}
   else if(t.id==="sort"){S.sort=t.value;S.desc=false;save();renderChoose()}
