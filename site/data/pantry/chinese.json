@@ -51,7 +51,7 @@
       {
         "n": "FLYBYJING Original Sichuan Chili Crisp",
         "gf": "cert",
-        "why": "Also vegan; the fermented soybeans are made with rice flour, not wheat. Not tried in this book's recipes yet.",
+        "why": "Also vegan; the fermented soybeans are made with rice flour, not wheat. Only the Original chili crisp is safe: the Sweet + Spicy sauce of the same brand contains wheat (soy sauce and black vinegar). Not tried in this book's recipes yet.",
         "shops": [{"t":"Amazon (US)","url":"https://www.amazon.com/gp/product/B0849Q133Y/","online":1}]
       }
     ],
@@ -186,7 +186,7 @@
     "what": "Brewed soybean sauce: light for seasoning, dark for colour.",
     "gn": "contains",
     "gtext": "Usually brewed with wheat.",
-    "sub": "Light and dark soy sauce labelled gluten-free; a gluten-free Chinese dark soy sauce is still to be found.",
+    "sub": "Light and dark soy sauce labelled gluten-free. Pearl River Bridge makes a gluten-free dark soy sauce, sold in the US but not yet seen in Swiss shops: check the label.",
     "brands": [
       {
         "n": "Lee Kum Kee Gluten Free Light Soy Sauce (無麩質 鮮味生抽)",
