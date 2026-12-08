@@ -35,7 +35,7 @@ Example: `{"per": 75, "round": "round", "min": 1, "text": "about {n} medium"}` t
 
 ## Recipes
 
-- `id` (same as the file name), `short` (column name in the plan), `cat` (one name from `categories.json`), `cuisine?` (one name from `cuisines.json`), `main` (names from `mains.json`: what the dish is made of, including a meat or fish used in a real amount in any version; empty for sauces, spice mixes and bakes), `col` (column colour), `title`, `native?: {t: name in the original language, r?: romanisation (e.g., pinyin), m?: meaning, lang?: language code, default "zh"}`, `svg` (file in icons/).
+- `id` (same as the file name), `short` (column name in the plan), `cat` (one name from `categories.json`: the main course, shown on the card and used for sorting), `also?` (other courses the dish fits, names from `categories.json`; the Course filter finds the recipe under each), `cuisine?` (one name from `cuisines.json`), `main` (names from `mains.json`: what the dish is made of, including a meat or fish used in a real amount in any version; empty for sauces, spice mixes and bakes), `col` (column colour), `title`, `native?: {t: name in the original language, r?: romanisation (e.g., pinyin), m?: meaning, lang?: language code, default "zh"}`, `svg` (file in icons/).
 - `status`: `["ok", "Tested"]` or `["new", "To test"]`, nothing more: dates and verdicts go in `history`. Diets and times are computed, never typed.
 - `base`, `step`, `yu`: default amount, stepper increment, `["unit", "units"]`. Lunch or dinner: 4, 1, people; cake: 1, 0.5, cakes; tray: 1, 0.5, large trays.
 - `source?: {t: title, by?: author or site, url?}`: where the recipe comes from, shown under the intro as "Adapted from ...". The intro says what was changed.

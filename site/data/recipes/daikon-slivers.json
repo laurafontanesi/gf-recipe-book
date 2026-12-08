@@ -2,6 +2,7 @@
   "id": "daikon-slivers",
   "short": "Daikon slivers",
   "cat": "Starters",
+  "also": ["Sides"],
   "cuisine": "Chinese",
   "main": ["Vegetables"],
   "col": "#C0392B",

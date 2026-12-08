@@ -2,6 +2,7 @@
   "id": "fish-fragrant-aubergines",
   "short": "Fish-fragrant aubergines",
   "cat": "Main dishes",
+  "also": ["Sides"],
   "cuisine": "Chinese",
   "main": ["Vegetables"],
   "col": "#6B3A5E",

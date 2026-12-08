@@ -2,6 +2,7 @@
   "id": "fish-fragrant-tofu",
   "short": "Fish-fragrant tofu",
   "cat": "Main dishes",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Tofu"],
   "col": "#C0502E",

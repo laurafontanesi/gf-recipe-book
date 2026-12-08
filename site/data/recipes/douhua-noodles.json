@@ -2,6 +2,7 @@
   "id": "douhua-noodles",
   "short": "Noodles with soft tofu",
   "cat": "Main dishes",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Noodles","Tofu"],
   "col": "#B3402A",

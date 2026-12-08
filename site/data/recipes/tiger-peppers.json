@@ -2,6 +2,7 @@
   "id": "tiger-peppers",
   "short": "Tiger-skin peppers",
   "cat": "Sides",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Vegetables"],
   "col": "#5F8B3A",

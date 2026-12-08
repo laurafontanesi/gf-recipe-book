@@ -151,6 +151,12 @@ class Recipes(unittest.TestCase):
     def test_categories_and_cuisines_come_from_their_lists(self):
         for rid, r in RECIPES.items():
             self.assertIn(r["cat"], CATEGORIES, rid)
+            also = r.get("also", [])
+            self.assertIsInstance(also, list, rid)
+            for c in also:
+                self.assertIn(c, CATEGORIES, rid)
+            self.assertNotIn(r["cat"], also, f"{rid}: the main course is repeated in also")
+            self.assertEqual(len(also), len(set(also)), f"{rid}: a course is listed twice in also")
             if "cuisine" in r:
                 self.assertIn(r["cuisine"], CUISINES, rid)
 

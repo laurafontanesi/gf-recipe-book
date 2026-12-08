@@ -2,6 +2,7 @@
   "id": "poached-chicken",
   "short": "Poached chicken",
   "cat": "Main dishes",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Chicken"],
   "col": "#B7893A",

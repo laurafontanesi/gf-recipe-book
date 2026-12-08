@@ -2,6 +2,7 @@
   "id": "dandan",
   "short": "Dan dan",
   "cat": "Main dishes",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Noodles","Pork","Beef"],
   "col": "#9E3B2A",

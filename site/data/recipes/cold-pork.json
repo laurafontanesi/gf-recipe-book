@@ -2,6 +2,7 @@
   "id": "cold-pork",
   "short": "Cold pork, garlicky sauce",
   "cat": "Starters",
+  "also": ["Main dishes"],
   "cuisine": "Chinese",
   "main": ["Pork"],
   "col": "#9A4A32",

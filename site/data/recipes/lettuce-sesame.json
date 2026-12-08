@@ -2,6 +2,7 @@
   "id": "lettuce-sesame",
   "short": "Lettuce in sesame sauce",
   "cat": "Sides",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Vegetables"],
   "col": "#7A9A3A",

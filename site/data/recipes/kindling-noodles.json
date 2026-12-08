@@ -2,6 +2,7 @@
   "id": "kindling-noodles",
   "short": "Kindling noodles",
   "cat": "Main dishes",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Noodles"],
   "col": "#8E3B2A",

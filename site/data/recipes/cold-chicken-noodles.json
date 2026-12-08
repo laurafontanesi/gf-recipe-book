@@ -2,6 +2,7 @@
   "id": "cold-chicken-noodles",
   "short": "Cold chicken noodles",
   "cat": "Main dishes",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Noodles","Chicken"],
   "col": "#C0502E",

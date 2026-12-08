@@ -2,6 +2,7 @@
   "id": "ginger-beans",
   "short": "Green beans in ginger sauce",
   "cat": "Starters",
+  "also": ["Sides"],
   "cuisine": "Chinese",
   "main": ["Vegetables"],
   "col": "#7A9A3A",

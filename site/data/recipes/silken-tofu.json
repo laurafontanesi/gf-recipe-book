@@ -2,6 +2,7 @@
   "id": "silken-tofu",
   "short": "Silken tofu",
   "cat": "Sides",
+  "also": ["Breakfast"],
   "cuisine": "Chinese",
   "main": ["Tofu"],
   "col": "#B7893A",

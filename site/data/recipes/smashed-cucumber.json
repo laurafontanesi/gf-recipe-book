@@ -2,6 +2,7 @@
   "id": "smashed-cucumber",
   "short": "Smashed cucumber",
   "cat": "Sides",
+  "also": ["Starters"],
   "cuisine": "Chinese",
   "main": ["Vegetables"],
   "col": "#4E7A3A",

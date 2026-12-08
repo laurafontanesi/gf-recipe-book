@@ -2,6 +2,7 @@
   "id": "congee",
   "short": "Chicken congee",
   "cat": "Soups",
+  "also": ["Breakfast"],
   "cuisine": "Chinese",
   "main": ["Rice"],
   "col": "#D8C9A3",
