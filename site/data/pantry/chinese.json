@@ -1,0 +1,579 @@
+[
+  {
+    "id": "doubanjiang",
+    "s": "Sauces and pastes",
+    "n": "Doubanjiang",
+    "native": {"t":"豆瓣酱","r":"dòubànjiàng"},
+    "guide": {
+      "t": "Doubanjiang guide and homemade recipe (China Sichuan Food)",
+      "url": "https://www.chinasichuanfood.com/doubanjiang/"
+    },
+    "what": "Fermented broad bean and chili paste, the base of many Sichuan dishes.",
+    "how": "In stir-fried and stewed dishes.",
+    "gn": "varies",
+    "gtext": "Even homemade recipes can use a little wheat flour to spread the starter.",
+    "brands": [
+      {
+        "n": "Youki Sichuan Doubanjiang Hot Chili Bean Sauce, 130 g (made in Japan)",
+        "gf": "pending",
+        "why": "The Japanese label lists chili, broad beans, salt and alcohol, but the Swiss importer's sticker declares wheat.",
+        "shops": [
+          {"t":"YumiHana, near Zurich HB","url":"https://share.google/nXOjxSCzrFo08KvWg"},
+          {"t":"Amazon (US)","url":"https://www.amazon.com/gp/product/B002PH1UIC/","online":1}
+        ]
+      }
+    ],
+    "note": "Youki is often suggested as a gluten-free doubanjiang, although it is not the original Pixian paste.",
+    "c": ["doubanjiang"],
+    "look": "Read the ingredients: the paste should be made with broad (fava) beans, not soybeans. The freshest paste is bright red and the most mature dark purple; it is most often used deep maroon-red. Other brands, sold as chili bean sauce, chili bean paste, toban djan or toban jhan, tend to be fresher and more orange than the best Pixian paste; saltiness and heat vary, so adjust the salt in the dish (Dunlop, Land of Plenty)."
+  },
+  {
+    "id": "chili-crisp",
+    "s": "Sauces and pastes",
+    "n": "Chili crisp",
+    "native": {"t":"油辣椒","r":"yóu làjiāo"},
+    "what": "Crispy fried chili and aromatics in oil, often with fermented soybeans: a condiment rather than a cooking oil.",
+    "gn": "varies",
+    "gtext": "Check for soy sauce or wheat.",
+    "brands": [
+      {
+        "n": "Lao Gan Ma Crispy Chilli in Oil (老干妈 香辣脆油辣椒), 210 g",
+        "gf": "listed",
+        "why": "The label (article code 743030) lists soybean oil (45%), chili (25%), onion (15%), fermented soybeans (soybeans, water), flavour enhancer E621, salt, sugar and Sichuan pepper powder.",
+        "shops": [
+          {
+            "t": "Hello Asia",
+            "url": "https://helloasia.ch/en/products/piment-croustillant-dans-lhuile-lgm-210g",
+            "online": 1
+          }
+        ]
+      },
+      {
+        "n": "FLYBYJING Original Sichuan Chili Crisp",
+        "gf": "cert",
+        "why": "Also vegan; the fermented soybeans are made with rice flour, not wheat. Not tried in this book's recipes yet.",
+        "shops": [{"t":"Amazon (US)","url":"https://www.amazon.com/gp/product/B0849Q133Y/","online":1}]
+      }
+    ],
+    "note": "FLYBYJING is close to Lao Gan Ma Crispy Chilli but more numbing. The homemade chili oil can replace either.",
+    "c": ["lgmcrispy"]
+  },
+  {
+    "id": "black-beans-oil",
+    "s": "Sauces and pastes",
+    "n": "Black beans in chili oil",
+    "native": {"t":"风味豆豉","r":"fēngwèi dòuchǐ"},
+    "rec": "black-bean-sauce",
+    "what": "Fermented black soybeans in chili oil.",
+    "gn": "varies",
+    "gtext": "Check for soy sauce or wheat.",
+    "brands": [
+      {
+        "n": "Lao Gan Ma black beans in chili oil (老干妈 风味豆豉)",
+        "gf": "listed",
+        "why": "The label (article code 745010) lists soybean oil (45%), fermented soybeans (soybeans, water, salt; 29.5%), chili (22.5%), flavour enhancer E621 and sugar.",
+        "shops": [
+          {
+            "t": "Hello Asia",
+            "url": "https://helloasia.ch/en/products/chilli-sauce-mit-sojabohnen-preserved-black-beans-in-chilli-oil-laoganma-280g",
+            "online": 1
+          }
+        ]
+      }
+    ],
+    "note": "Unlike chili crisp, the beans are about 30% of the jar.",
+    "c": ["bbsauce"]
+  },
+  {
+    "id": "chili-garlic",
+    "s": "Sauces and pastes",
+    "n": "Chili garlic sauce",
+    "native": {"t":"蒜蓉辣椒酱","r":"suànróng làjiāojiàng"},
+    "rec": "chili-garlic-sauce",
+    "what": "Salted chilies and garlic with vinegar: a hot, tangy condiment.",
+    "how": "On noodles, in stir-fries and on steamed dishes, especially tofu, vegetables and seafood (China Sichuan Food).",
+    "gn": "varies",
+    "gtext": "Check for soy sauce or wheat thickeners.",
+    "brands": [
+      {
+        "n": "Lee Kum Kee Chilli Garlic Sauce (李锦记 蒜蓉辣椒酱), 368 g",
+        "gf": "listed",
+        "why": "The label lists salted chili peppers 59% (chili 80%, salt), water, sugar, dehydrated garlic 5%, rice vinegar, modified corn starch and acetic acid.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["chiligarlic"],
+    "note": "The guide's homemade sauce is richer and less tangy than the bottled one: chopped garlic and chilies simmered in aromatic oil, with oyster sauce and light soy sauce; use gluten-free ones. It keeps for a month in an airtight container."
+  },
+  {
+    "id": "pickled-chilies",
+    "s": "Sauces and pastes",
+    "n": "Sichuan pickled chilies",
+    "native": {"t":"泡海椒","r":"pào hǎijiāo"},
+    "what": "Red chilies, mostly the long, mild er jing tiao, pickled in salt, sugar, wine and spices: crimson, with a teasing heat (Dunlop, Land of Plenty).",
+    "how": "Finely minced or puréed in many Sichuan dishes, or whole to add colour (Dunlop, Land of Plenty).",
+    "look": "Pickles in water and salt, not vinegar; avoid the tiny pickled Thai chilies, which are viciously hot (Dunlop, Land of Plenty).",
+    "gn": "varies",
+    "gtext": "The brine can include wine; check the label.",
+    "note": "The Sichuan pickle jar makes them too. Without Sichuan pickled chilies: sambal oelek for the purée, or finely sliced red pepper with a little chili purée for whole or sliced ones (Dunlop, Land of Plenty).",
+    "c": ["pickledchili"]
+  },
+  {
+    "id": "chili-oil",
+    "s": "Sauces and pastes",
+    "n": "Chili oil",
+    "native": {"t":"红油","r":"hóngyóu"},
+    "rec": "chili-oil",
+    "guide": {
+      "t": "Making Sichuan chili oil (The Mala Market)",
+      "url": "https://blog.themalamarket.com/category/deep-dives/deep-dive-making-sichuan-chili-oil/"
+    },
+    "what": "Oil infused with chili flakes and spices, for cooking and dressings.",
+    "how": "As a condiment, in dumpling dips, and in sauces for noodles and Sichuan cold dishes.",
+    "gn": "free",
+    "gtext": "Only chili, oil and spices.",
+    "note": "Chili oil or chili crisp? The terms are used loosely: the difference is the amount of crispy bits. The Mala Market suggests about two thirds oil to one third crisp for sauces. Shop-bought chili oil often contains dried shrimps and is very hot, so use less of it than a recipe says (Dunlop, Land of Plenty).",
+    "c": [],
+    "keep": "In a cool, shady place, where it keeps for ages; the flakes settle as it cools, and the flavour improves after a couple of days (Dunlop, Land of Plenty)."
+  },
+  {
+    "id": "sesame-paste",
+    "s": "Sauces and pastes",
+    "n": "Chinese sesame paste",
+    "native": {"t":"芝麻酱","r":"zhīmajiàng"},
+    "guide": {
+      "t": "How to cook with sesame (The Mala Market)",
+      "url": "https://blog.themalamarket.com/category/pantry/sesame/"
+    },
+    "what": "A paste of roasted sesame seeds, darker and nuttier than tahini.",
+    "how": "In sauces for cold noodles and cold dishes, and in hot pot dips; thin it with water or oil first (The Woks of Life, The Mala Market).",
+    "keep": "Stir the oil back in, then keep it cool and dark; the fridge keeps it longer but stiffens it (The Mala Market, The Woks of Life).",
+    "gn": "free",
+    "gtext": "When it is pure sesame.",
+    "brands": [
+      {
+        "n": "Wangzhihe pure sesame paste (王致和 纯芝麻酱), 225 g",
+        "gf": "listed",
+        "why": "The label lists only sesame (SESAM 100%).",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["sesamepaste"]
+  },
+  {
+    "id": "oyster-sauce",
+    "s": "Sauces and pastes",
+    "n": "Oyster sauce",
+    "native": {"t":"蚝油","r":"háoyóu"},
+    "what": "A thick, sweet and savoury brown sauce made from oyster extract, sugar and salt, thickened with starch.",
+    "how": "In stir-fries, braises and marinades, and to glaze meat and vegetables at the end of cooking.",
+    "gn": "varies",
+    "gtext": "Many oyster sauces are thickened with wheat or contain soy sauce: use one labelled gluten-free.",
+    "brands": [
+      {
+        "n": "Dek Som Boon (Healthy Boy) Thick Oyster Sauce, gluten-free (ซอสหอยนางรม), 350 g (made in Thailand)",
+        "gf": "cert",
+        "why": "The front label says gluten-free. The ingredients are water, oyster 20%, sugar, fructose syrup, salt, modified tapioca starch, monosodium glutamate, caramel colour, citric acid, xanthan gum and sodium benzoate. The same brand's ordinary oyster sauce is a different product: look for the gluten-free label on the neck."
+      }
+    ],
+    "c": ["oyster"]
+  },
+  {
+    "id": "soy",
+    "s": "Soy sauce and vinegar",
+    "n": "Light and dark soy sauce",
+    "native": {"t":"酱油","r":"jiàngyóu"},
+    "what": "Brewed soybean sauce: light for seasoning, dark for colour.",
+    "gn": "contains",
+    "gtext": "Usually brewed with wheat.",
+    "sub": "Light and dark soy sauce labelled gluten-free; a gluten-free Chinese dark soy sauce is still to be found.",
+    "brands": [
+      {
+        "n": "Lee Kum Kee Gluten Free Light Soy Sauce (無麩質 鮮味生抽)",
+        "gf": "cert",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["gfsoy","gfdarksoy"]
+  },
+  {
+    "id": "rice-vinegar",
+    "s": "Soy sauce and vinegar",
+    "n": "Rice vinegar",
+    "native": {"t":"米醋","r":"mǐcù"},
+    "what": "A mild vinegar brewed from rice.",
+    "gn": "varies",
+    "gtext": "Check for wheat or barley.",
+    "brands": [
+      {
+        "n": "Pearl River Bridge rice vinegar (珠江桥牌 米醋), naturally brewed",
+        "gf": "listed",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["ricevinegar"]
+  },
+  {
+    "id": "sweet-soy",
+    "s": "Soy sauce and vinegar",
+    "n": "Sweet aromatic soy sauce",
+    "native": {"t":"复制酱油","r":"fùzhì jiàngyóu"},
+    "rec": "sweet-soy",
+    "what": "Soy sauce simmered with sugar and spices.",
+    "gn": "varies",
+    "gtext": "Only as gluten-free as the soy sauce it is made from.",
+    "brands": [
+      {
+        "n": "Megachef Premium Sweet Dark Soy Sauce (kecap manis)",
+        "gf": "cert",
+        "shops": [{"t":"YumiHana, near Zurich HB","url":"https://share.google/nXOjxSCzrFo08KvWg"}]
+      }
+    ],
+    "note": "Megachef is an Indonesian-style sweet soy sauce, without the spices of the homemade one.",
+    "c": []
+  },
+  {
+    "id": "black-vinegar",
+    "s": "Soy sauce and vinegar",
+    "n": "Chinese black vinegar (Chinkiang, Baoning)",
+    "native": {"t":"香醋","r":"xiāngcù"},
+    "rec": "vinegar-blend",
+    "guide": {
+      "t": "Is black vinegar gluten-free? (The Gluten Guide)",
+      "url": "https://gluten.guide/post/black-vinegar-gf/"
+    },
+    "what": "A dark, malty vinegar.",
+    "how": "In almost every Sichuan cold noodle dish, in sweet and sour dishes, and in dumpling dips (The Mala Market).",
+    "keep": "In a cool, dry cupboard; it does not need the fridge (The Mala Market).",
+    "gn": "contains",
+    "gtext": "Made with wheat or wheat bran: Fuchsia Dunlop notes that even Baoning, Sichuan's finest, is made from wheat bran and rice.",
+    "c": []
+  },
+  {
+    "id": "shaoxing",
+    "s": "Wines and spirits",
+    "n": "Shaoxing wine",
+    "native": {"t":"绍兴酒","r":"shàoxīng jiǔ"},
+    "what": "An amber rice wine for marinades and sauces.",
+    "gn": "contains",
+    "gtext": "Brewed with a wheat starter; a bottle sold in Switzerland declares wheat.",
+    "sub": "Dry sherry (fino or medium-dry).",
+    "c": ["sherry"],
+    "how": "In marinades and stir-fries, to enhance the flavour of the main ingredients; Sichuan cooks often use local cooking wines (料酒, liàojiǔ) in place of Shaoxing (Dunlop, Land of Plenty).",
+    "note": "Shaoxing, in Zhejiang, has made wine since about the fifth century BC; its wine is about 14.5% alcohol, and the best, made from glutinous rice, is drunk warm like sake. Some Chinese recipe writers suggest medium-dry sherry in its place (Dunlop, Land of Plenty)."
+  },
+  {
+    "id": "spirits",
+    "s": "Wines and spirits",
+    "n": "Baijiu, vodka or gin",
+    "native": {"t":"白酒","r":"báijiǔ"},
+    "what": "Strong distilled spirits, used in pickle brines.",
+    "gn": "free",
+    "gtext": "Even when made from wheat, because distillation leaves the gluten behind (Coeliac UK).",
+    "c": ["liquor"],
+    "how": "Rarely in cooking, but a slug is indispensable in homemade pickles; Kwangtung Mijiu rice wine or ordinary vodka work (Dunlop, Land of Plenty)."
+  },
+  {
+    "id": "lao-zao",
+    "s": "Wines and spirits",
+    "n": "Fermented glutinous rice wine",
+    "native": {"t":"醪糟","r":"láozāo"},
+    "what": "Sweet fermented glutinous rice in its own wine.",
+    "how": "In Sichuan cold dishes, such as Fuchsia Dunlop's cold chicken with fragrant rice wine.",
+    "gn": "varies",
+    "gtext": "The wine yeast ball (酒曲) may contain wheat; no ready-made jar sold in Switzerland is confirmed gluten-free yet.",
+    "c": []
+  },
+  {
+    "id": "sichuan-pepper",
+    "s": "Spices and chilies",
+    "n": "Sichuan pepper",
+    "native": {"t":"花椒","r":"huājiāo"},
+    "rec": "sichuan-pepper",
+    "guide": {
+      "t": "Sourcing Sichuan peppercorn (The Mala Market)",
+      "url": "https://blog.themalamarket.com/sourcing-sichuan-peppercorn/"
+    },
+    "what": "The dried husks of a prickly ash berry: citrusy and numbing.",
+    "kinds": [
+      {
+        "n": "Da hong pao",
+        "native": {"t":"大红袍","r":"dàhóngpáo"},
+        "tag": "Red",
+        "d": "From Gansu. Large and bright red, earthy and citrusy.",
+        "svg": "pantry-pepper-dahongpao.svg"
+      },
+      {
+        "n": "Hanyuan",
+        "native": {"t":"汉源花椒","r":"Hànyuán huājiāo"},
+        "tag": "Red",
+        "d": "From Hanyuan County, Sichuan. Smaller and darker, more lemony and tart.",
+        "svg": "pantry-pepper-hanyuan.svg"
+      },
+      {
+        "n": "Green Sichuan pepper",
+        "native": {"t":"青花椒","r":"qīng huājiāo"},
+        "tag": "Green",
+        "d": "From warmer regions, such as southern Sichuan. Fresh and vegetal, and more intense than red.",
+        "svg": "pantry-pepper-green.svg"
+      }
+    ],
+    "how": "Red suits pork and doubanjiang dishes; green suits fish, rabbit and Chongqing noodles. Whole peppercorns flavour oil and are not eaten. Numbing strength varies by harvest, so adjust the amount.",
+    "keep": "Whole peppercorns in the freezer. Grind small batches: the powder loses its punch within a few months.",
+    "look": "Vibrant red or green pods with visible oil bumps, not dull, brown or black, and a strong citrus smell when rubbed (Chill Crisp by Xueci). Few black seeds and twigs, and the most recent harvest: supermarket peppercorns are often old and have lost their aroma and numbing, so a spice shop or a dedicated seller is worth the price.",
+    "gn": "free",
+    "gtext": "Grind it yourself, in a grinder never used for anything with wheat.",
+    "brands": [
+      {
+        "gf": "listed",
+        "why": "The bag checked lists nothing else.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["sichpep"]
+  },
+  {
+    "id": "chilies",
+    "s": "Spices and chilies",
+    "n": "Dried chilies and Sichuan chili flakes",
+    "native": {"t":"干辣椒","r":"gān làjiāo"},
+    "guide": {
+      "t": "Sichuan dried chilies (The Mala Market)",
+      "url": "https://blog.themalamarket.com/category/dried-chilies/"
+    },
+    "what": "Dried red chilies, whole or as flakes.",
+    "kinds": [
+      {
+        "n": "Er jing tiao",
+        "native": {"t":"二荆条","r":"èrjīngtiáo"},
+        "tag": "Mild",
+        "d": "Long, mild and horn-shaped, with a very strong red colour; Dunlop's \"two golden strips\", the main chili for pickling.",
+        "svg": "pantry-chili-erjingtiao.svg"
+      },
+      {
+        "n": "Lantern chili",
+        "native": {"t":"灯笼椒","r":"dēnglongjiāo"},
+        "tag": "Mild",
+        "d": "Round. Strong fragrance and a strong red colour.",
+        "svg": "pantry-chili-lantern.svg"
+      },
+      {
+        "n": "Bullet chili",
+        "native": {"t":"子弹头","r":"zǐdàntóu"},
+        "tag": "Medium",
+        "d": "Short, plump and bullet-shaped, a kind of facing-heaven chili (朝天椒): the most common dried chili in Chengdu, moderately hot and very fragrant (Dunlop, Land of Plenty).",
+        "svg": "pantry-chili-bullet.svg"
+      },
+      {
+        "n": "Xiao mi la",
+        "native": {"t":"小米辣","r":"xiǎomǐlà"},
+        "tag": "Hot",
+        "d": "Small. Little fragrance or colour.",
+        "svg": "pantry-chili-xiaomila.svg"
+      }
+    ],
+    "how": "Snip whole chilies in half or into slivers and discard as many seeds as possible (Dunlop, Land of Plenty). The heat sits in the pith and seeds: whole chilies give colour and mild heat, snipped ones more, ground ones the most. Ground chili is best toasted gently in a wok with a touch of oil until crisp and fragrant, then ground (Dunlop, Land of Plenty).",
+    "keep": "Sealed, in a cool, dry and dark place; in the freezer for long storage.",
+    "look": "Sichuan chili flakes, not Italian red pepper flakes, and not tiny Thai chilies, which are far too hot in Sichuan quantities (Dunlop, Land of Plenty). Whole chilies deep red with no faded or yellow spots, soft and pliable rather than dry and crisp, with a hot but fruity smell.",
+    "gn": "free",
+    "gtext": "Flakes should be chili only.",
+    "brands": [
+      {
+        "n": "Nature's Best Harvest dried chili (自然之源 辣椒干), 100 g",
+        "gf": "listed",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["chili","chiliflakes"],
+    "note": "The Nature's Best Harvest chilies are short and pointed, like facing-heaven chilies, the kind Dunlop names as the most common. Without Sichuan ground chili, paprika works in dips and cooking; for chili oil any ground or flaked chili works, but Sichuan chilies give the ruby-red colour (Dunlop, Land of Plenty)."
+  },
+  {
+    "id": "five-spice",
+    "s": "Spices and chilies",
+    "n": "Five-spice powder",
+    "native": {"t":"五香粉","r":"wǔxiāng fěn"},
+    "rec": "five-spice",
+    "what": "A ground blend of warm spices such as star anise, cloves, cinnamon, fennel and Sichuan pepper.",
+    "gn": "varies",
+    "gtext": "The spices are naturally free of gluten, but shop-bought blends have not been checked.",
+    "c": ["fivespice"]
+  },
+  {
+    "id": "whole-spices",
+    "s": "Spices and chilies",
+    "n": "Whole spices",
+    "native": {"t":"八角","r":"bājiǎo"},
+    "what": "Star anise, cassia or cinnamon, cloves, fennel seeds, black cardamom and bay leaves.",
+    "gn": "free",
+    "c": ["anise","cinnamon","cloves","fennel","blackcardamom","bay"],
+    "how": "In aromatic stews: star anise, cao guo (草果, \"false cardamom\"), sand ginger (山奈, shān nài) and fennel seeds, which also go into five-spice (Dunlop, Land of Plenty)."
+  },
+  {
+    "id": "mustard-greens",
+    "s": "Other",
+    "n": "Preserved mustard greens",
+    "guide": {
+      "t": "Sourcing Yibin yacai (The Mala Market)",
+      "url": "https://blog.themalamarket.com/sourcing-yibin-yacai-2/"
+    },
+    "what": "Parts of mustard plants, preserved in three ways and sold as different products; in most recipes one cannot replace another.",
+    "kinds": [
+      {
+        "n": "Yibin yacai",
+        "native": {"t":"宜宾芽菜","r":"Yíbīn yácài"},
+        "tag": "Sweet",
+        "svg": "pantry-mustard-yacai.svg",
+        "d": "Mustard green stems from Yibin, fermented twice with salt, brown sugar and spices such as star anise and Sichuan pepper. Look for suimiyacai (碎米芽菜, rice-sized pieces) from the original Yibin producer; copies such as Spicy King are less tasty. Besides noodles, it is stir-fried with edamame or snap peas, garlic and fresh red chili. It keeps as long as it stays clean and well sealed."
+      },
+      {
+        "n": "Zhacai",
+        "native": {"t":"榨菜","r":"zhàcài"},
+        "tag": "Crunchy",
+        "svg": "pantry-mustard-zhacai.svg",
+        "d": "The swollen stem of a mustard plant, pickled: crunchier and spiced differently from yacai. With rice and congee, and in soups, stir-fries and noodles; it can stand in for yacai, especially in noodles (Sous Chef, The Mala Market)."
+      },
+      {
+        "n": "Suancai",
+        "native": {"t":"老坛酸菜","r":"lǎotán suāncài"},
+        "tag": "Sour",
+        "svg": "pantry-mustard-suancai.svg",
+        "d": "Mustard greens pickled in brine in old earthenware jars (老坛): sour and crunchy."
+      }
+    ],
+    "gn": "varies",
+    "gtext": "Check each brand for soy sauce or wheat; for yacai, The Mala Market lists neither.",
+    "brands": [
+      {
+        "n": "Yuquan preserved mustard stem, no added preservatives (魚泉榨菜 特等品), 80 g",
+        "gf": "listed",
+        "why": "The label lists mustard stem, salt, sugar, sesame and rapeseed oil, flavour enhancers, citric acid and unnamed spices.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      },
+      {
+        "n": "Yuquan preserved mustard stem in chili oil, less salt (鱼泉榨菜 红油 轻盐), 60 g",
+        "gf": "listed",
+        "why": "The label lists mustard, salt, rapeseed oil, sugar, chili, flavour enhancer and unnamed spices.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      },
+      {
+        "n": "Yuquan preserved mustard leaf, original (鱼泉 老坛酸菜 原味), 70 g",
+        "gf": "listed",
+        "why": "The label lists mustard, salt, rapeseed oil, sugar, garlic, ginger, flavour enhancer, chili, citric acid and unnamed spices.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["yacai","zhacai","suancai"]
+  },
+  {
+    "id": "black-beans",
+    "s": "Other",
+    "n": "Fermented black beans",
+    "native": {"t":"豆豉","r":"dòuchǐ"},
+    "guide": {
+      "t": "How to cook with douchi (The Mala Market)",
+      "url": "https://blog.themalamarket.com/category/pantry/douchi/"
+    },
+    "what": "Yellow soybeans soaked, steamed and fermented for several months, sometimes with salt, wine, ginger and spices: dry, dark and oily, tasting of good soy sauce (Dunlop, Land of Plenty).",
+    "how": "In twice-cooked pork, hot pot and stir-fries. Sichuan douchi is not rinsed; drier, saltier Cantonese-style beans usually are (The Mala Market).",
+    "keep": "Airtight, cool and dark; in the fridge for long storage (The Mala Market).",
+    "gn": "varies",
+    "gtext": "Some brands contain wheat, and the fermentation can include wine.",
+    "brands": [
+      {
+        "gf": "listed",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": ["blackbeans"],
+    "look": "Dry beans rather than beans in brine; the finest are plump and glossy, from Yongchuan (Dunlop, Land of Plenty)."
+  },
+  {
+    "id": "paocai",
+    "s": "Other",
+    "n": "Sichuan pickles",
+    "native": {"t":"泡菜","r":"pàocài"},
+    "rec": "paocai-jar",
+    "what": "Vegetables pickled in a spiced brine.",
+    "gn": "free",
+    "gtext": "Salt, sugar, spices and a distilled spirit.",
+    "note": "The Sichuan quick pickles are a faster alternative.",
+    "c": []
+  },
+  {
+    "id": "tofu-skin",
+    "s": "Other",
+    "n": "Tofu skin",
+    "native": {"t":"腐竹","r":"fǔzhú"},
+    "what": "The skin that forms on heated soy milk, sold dried as sticks or fried into rolls.",
+    "how": "The rolls are sold for hot pot (火锅 on the pack).",
+    "gn": "free",
+    "gtext": "Made from soy milk; flavoured or fried products can add other ingredients.",
+    "brands": [
+      {
+        "n": "Yu Dou dried bean curd sticks (御豆 腐竹), 200 g",
+        "gf": "listed",
+        "why": "The label lists only soy.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      },
+      {
+        "n": "Magic Cook hot pot bean curd rolls (火锅响铃卷), 120 g",
+        "gf": "listed",
+        "why": "The label lists only soy.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "c": []
+  },
+  {
+    "id": "cooking-oils",
+    "s": "Other",
+    "n": "Cooking oils and fats",
+    "native": {"t":"菜油","r":"càiyóu"},
+    "what": "Rapeseed oil, deep amber, is the traditional Sichuan cooking oil; pork lard and, occasionally, chicken fat are also used (Dunlop, Land of Plenty).",
+    "how": "Lard often goes into stir-fries and some sweets, and beef dripping into hot pot; restaurants increasingly use refined oils for their lightness (Dunlop, Land of Plenty).",
+    "gn": "free",
+    "gtext": "Plain oils and animal fats.",
+    "note": "Peanut or corn oil can replace the animal fats in most dishes, and coconut oil is a good substitute for lard in some pastry dishes (Dunlop, Land of Plenty).",
+    "c": ["caiziyou","lard"]
+  },
+  {
+    "id": "dried-mushrooms",
+    "s": "Other",
+    "n": "Dried mushrooms and fungi",
+    "what": "Mushrooms and fungi sold dried, prized for their flavour or their texture.",
+    "kinds": [
+      {
+        "n": "Wood ear",
+        "native": {"t":"木耳","r":"mù'ěr"},
+        "tag": "Crunchy",
+        "d": "Slithery and crunchy, with very little flavour, in many wok-cooked dishes. Avoid the thick, coarse kind sold as \"wood ear\"; the small, frilly \"cloud ears\" or \"black fungus\" are much better and close to the Sichuan kind. Soak in very hot water for 15 to 20 minutes.",
+        "svg": "pantry-mush-woodear.svg"
+      },
+      {
+        "n": "Shiitake",
+        "native": {"t":"香菇","r":"xiānggū"},
+        "tag": "Fragrant",
+        "d": "Intense flavour and fragrance; the best have pale crisscross fissures over their brown caps. Soak in hot water for about half an hour, and add the tasty soaking water to soups and sauces.",
+        "svg": "pantry-mush-shiitake.svg"
+      },
+      {
+        "n": "Bamboo pith fungus",
+        "native": {"t":"竹荪","r":"zhúsūn"},
+        "tag": "Lacy",
+        "d": "A lacy Sichuan specialty with a marvellous texture, sold as \"bamboo fungus\"; mostly in rich chicken soups, sometimes stir-fried. Soak in hot water for about 15 minutes.",
+        "svg": "pantry-mush-bamboo.svg"
+      },
+      {
+        "n": "Silver ear",
+        "native": {"t":"银耳","r":"yín'ěr"},
+        "tag": "Sweet soups",
+        "d": "Also called white wood ear: pale yellow, papery frills that swell into nearly transparent waves, both crunchy and gelatinous. In Sichuan mainly in the sweet soups that end a banquet.",
+        "svg": "pantry-mush-silverear.svg"
+      }
+    ],
+    "keep": "Dried, they keep indefinitely in a cool, dry place (Dunlop, Land of Plenty).",
+    "gn": "free",
+    "gtext": "Plain dried mushrooms and fungi.",
+    "c": ["driedshiitake"]
+  }
+]

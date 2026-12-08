@@ -1,0 +1,90 @@
+{
+  "id": "sichuan-pepper",
+  "short": "Ground Sichuan pepper",
+  "cat": "Sauces and condiments",
+  "cuisine": "Chinese",
+  "main": [],
+  "col": "#8F4426",
+  "title": "Ground roasted Sichuan pepper",
+  "native": {"t":"花椒面","r":"huājiāo miàn","m":"\"Sichuan pepper powder\""},
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 1,
+  "yu": ["batch (about 2½ tbsp)","batches (about 2½ tbsp each)"],
+  "opts": [
+    {
+      "id": "make",
+      "n": "What to make",
+      "c": [
+        {"id":"plain","n":"Ground pepper","d":"To sprinkle on dishes, such as the bang bang chicken."},
+        {
+          "id": "dip",
+          "n": "Salt-and-pepper dip",
+          "d": "Some of the ground pepper mixed with salt, for dipping fried or roasted food. Called 椒盐 (jiāoyán)."
+        }
+      ]
+    }
+  ],
+  "source": {"t":"Ground roasted Sichuan pepper (Land of Plenty)","by":"Fuchsia Dunlop"},
+  "intro": "Toasted and ground Sichuan pepper, much more fragrant than the ready-ground kind. Make small batches: the fragrance fades within weeks.",
+  "facts": [["Makes","about 2½ tbsp"]],
+  "ahead": [],
+  "equip": [
+    "wok or dry frying pan",
+    "spice grinder or mortar that has never ground anything with wheat",
+    "fine sieve",
+    "airtight jar"
+  ],
+  "groups": ["Pepper","Dip"],
+  "I": {
+    "pepper": {
+      "q": 6,
+      "u": "tbsp",
+      "n": "Whole Sichuan pepper",
+      "note": "good, pinkish-red husks",
+      "g": "Pepper",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",18]
+    },
+    "salt": {"q":3,"u":"tbsp","n":"Salt","g":"Dip","t":"# salt","buy":["salt",9],"when":{"make":"dip"}}
+  },
+  "scaleNote": "",
+  "steps": [
+    {"id":"g0","t":"Pick over the pepper","a":3,"w":0,"x":"Pick the black seeds and twigs out of {pepper}."},
+    {
+      "id": "g1",
+      "t": "Toast the pepper",
+      "a": 5,
+      "w": 10,
+      "wl": "cooling",
+      "dep": ["g0"],
+      "x": "Toast the pepper in a dry wok over low heat for about 5 minutes, stirring, until richly fragrant and just smoking. Do not let it burn, or it turns bitter. Let it cool."
+    },
+    {
+      "id": "g2",
+      "t": "Grind and sift",
+      "a": 5,
+      "w": 0,
+      "dep": ["g1"],
+      "x": "Grind to a powder, sift out the husks that will not grind, and store airtight."
+    },
+    {
+      "id": "g3",
+      "t": "Mix the dip",
+      "a": 1,
+      "w": 0,
+      "dep": ["g2"],
+      "when": {"make":"dip"},
+      "x": "Mix 1 tbsp of the ground pepper with {salt}. Keep the rest of the pepper for other dishes."
+    }
+  ],
+  "notes": [
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The toasting time comes from Fuchsia Dunlop; the other step times are estimates."
+    }
+  ],
+  "history": [["1","7 Dec 2026","From the recipe card (Fuchsia Dunlop)","Not yet tested"]],
+  "svg": "sichuan-pepper.svg"
+}

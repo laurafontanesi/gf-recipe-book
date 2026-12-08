@@ -1,0 +1,140 @@
+{
+  "id": "sea-flavor-noodles",
+  "short": "Sea-flavour noodles",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Noodles","Fish and seafood","Pork"],
+  "col": "#6E5A3A",
+  "title": "Sea-flavour noodles",
+  "native": {"t":"海味面","r":"hǎiwèi miàn","m":"\"sea-flavour noodles\", for the dried shrimp"},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Mr. Xie's sea-flavor noodles","by":"Fuchsia Dunlop, Land of Plenty, pp. 93–95"},
+  "intro": "Noodles in a soupy stew of pork, dried shrimp, dried and fresh mushrooms and bamboo shoots, simmered for an hour, after a noodle shop near Sichuan University. Dried seafood from the coast has long been prized in inland Sichuan.",
+  "facts": [["Base recipe","2 to 4 people, depending on appetite"]],
+  "ahead": ["The stew can be made in advance and reheated."],
+  "equip": ["wok or saucepan","large pot for the noodles","4 bowls"],
+  "groups": ["Stew","Noodles"],
+  "I": {
+    "dmush": {
+      "q": 28,
+      "u": "g",
+      "n": "Dried shiitake mushrooms",
+      "g": "Stew",
+      "t": "# dried shiitake",
+      "buy": ["driedshiitake",28]
+    },
+    "shrimp": {"q":28,"u":"g","n":"Dried shrimp","g":"Stew","t":"# dried shrimp","buy":["driedshrimp",28]},
+    "pork": {
+      "q": 225,
+      "u": "g",
+      "n": "Pork loin, boneless, with some fat",
+      "g": "Stew",
+      "t": "# pork loin",
+      "buy": ["porkloinfat",225]
+    },
+    "fmush": {"q":115,"u":"g","n":"Button mushrooms","g":"Stew","t":"# button mushrooms","buy":["buttonmush",115]},
+    "bamboo": {"q":170,"u":"g","n":"Bamboo shoots, drained","g":"Stew","t":"# bamboo shoots","buy":["bamboo",170]},
+    "fat": {"q":3,"u":"tbsp","n":"Lard, or neutral oil","g":"Stew","t":"# lard or oil","buy":["lard",9]},
+    "sherry": {"q":2,"u":"tbsp","n":"Medium-dry sherry","g":"Stew","t":"# medium-dry sherry","buy":["sherry",30]},
+    "stock": {"q":1200,"u":"ml","n":"Chicken stock","g":"Stew","t":"# chicken stock","buy":["chickenstock",1200]},
+    "salt": {"q":0.5,"u":"tsp","n":"Salt","note":"to taste","g":"Stew","t":"salt","buy":["salt",0.5]},
+    "pepper": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Ground white pepper",
+      "note": "to taste",
+      "g": "Stew",
+      "t": "pepper",
+      "buy": ["whitepepper",0.25]
+    },
+    "noodles": {
+      "q": 340,
+      "u": "g",
+      "n": "Gluten-free noodles",
+      "note": "rice or 100% buckwheat",
+      "t": "# gluten-free noodles",
+      "g": "Noodles",
+      "buy": ["noodles",340]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "s0",
+      "t": "Soak the dried mushrooms and shrimp",
+      "a": 2,
+      "w": 30,
+      "wl": "soaking",
+      "x": "Soak {dmush} and {shrimp} for 30 minutes in enough hot water to cover them generously."
+    },
+    {
+      "id": "s1",
+      "t": "Slice the pork, mushrooms and bamboo",
+      "a": 10,
+      "w": 0,
+      "x": "Cut {pork} into slices about 3 mm thick. Slice {fmush} and {bamboo} to match. Blanch the bamboo slices in boiling water to refresh them."
+    },
+    {
+      "id": "s2",
+      "t": "Slice the soaked mushrooms",
+      "a": 3,
+      "w": 0,
+      "dep": ["s0"],
+      "x": "When the dried mushrooms are soft, slice them too, keeping the soaking water."
+    },
+    {
+      "id": "s3",
+      "t": "Start the stew",
+      "a": 5,
+      "w": 0,
+      "dep": ["s1","s2"],
+      "x": "Heat {fat} in a wok or saucepan over a high flame. Add the pork and stir-fry until it whitens. Splash {sherry} around the edges and let it sizzle. Add the fresh mushrooms and bamboo and stir-fry for 20 to 30 seconds more, until the mushrooms are just cooked. Add the shrimp, the soaked mushrooms, their soaking water and {stock}. Bring to a boil and season with a little of {salt}."
+    },
+    {
+      "id": "s4",
+      "t": "Simmer",
+      "a": 1,
+      "w": 60,
+      "wl": "simmering",
+      "dep": ["s3"],
+      "x": "Leave to simmer over a low flame for about an hour, until the pork is very tender."
+    },
+    {
+      "id": "s5",
+      "t": "Season and boil the noodle water",
+      "a": 2,
+      "w": 10,
+      "wl": "water boiling",
+      "dep": ["s4"],
+      "last": 1,
+      "x": "When the stew is nearly ready, season it with the rest of the salt and {pepper}. Bring a separate pan of water to a boil for the noodles."
+    },
+    {
+      "id": "s6",
+      "t": "Cook the noodles and serve",
+      "a": 3,
+      "w": 5,
+      "wl": "noodles cooking",
+      "dep": ["s5"],
+      "last": 1,
+      "x": "Cook {noodles} for a few minutes, until just done, drain them in a colander and divide them among 4 bowls. Spoon over each a share of the meat mixture, then fill the bowls up with the soupy stock."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses dried Chinese wheat noodles, everyday stock or chicken stock, Shaoxing wine or medium-dry sherry, and lard, chicken fat or peanut oil. She notes that the dish usually includes a little dried seafood, such as shrimp or mussels, as well as pork and mushrooms."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 30 minutes of soaking, the 20 to 30 seconds of stir-frying and the hour of simmering come from the book; the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "sea-flavor-noodles.svg"
+}

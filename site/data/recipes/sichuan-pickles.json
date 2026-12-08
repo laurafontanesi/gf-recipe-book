@@ -1,0 +1,330 @@
+{
+  "id": "sichuan-pickles",
+  "short": "Pickles",
+  "cat": "Sides",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#C8384F",
+  "title": "Sichuan quick pickles",
+  "native": {
+    "t": "洗澡泡菜",
+    "r": "xǐzǎo pàocài",
+    "m": "\"bath pickles\": the vegetables only take a short bath in the brine instead of fermenting for weeks"
+  },
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 0.5,
+  "yu": ["jar","jars"],
+  "opts": [
+    {
+      "id": "mix",
+      "n": "Which vegetables?",
+      "c": [
+        {
+          "id": "radish",
+          "n": "Pink and white radishes",
+          "d": "Red radishes (樱桃萝卜, yīngtáo luóbo, \"cherry radish\") and daikon (白萝卜, bái luóbo). The red skins turn the brine and the daikon pink, as in the restaurant.",
+          "svg": "sichuan-pickles-radish.svg"
+        },
+        {
+          "id": "kohl",
+          "n": "Radishes and kohlrabi",
+          "d": "Red radishes with kohlrabi (苤蓝, piělán), which is easy to find in Switzerland and stays very crunchy.",
+          "svg": "sichuan-pickles-kohlrabi.svg"
+        },
+        {
+          "id": "classic",
+          "n": "Cucumber, carrot and celery",
+          "d": "The classic mix: cucumber (黄瓜, huánggua), carrot (胡萝卜, húluóbo) and celery (西芹, xīqín). Fresh and mild.",
+          "svg": "sichuan-pickles-classic.svg"
+        },
+        {
+          "id": "cabbage",
+          "n": "Cabbage and carrot",
+          "d": "White cabbage (莲花白, liánhuābái, its Sichuan name) is the most typical paocai vegetable. Eat it within 2 days.",
+          "svg": "sichuan-pickles-cabbage.svg"
+        }
+      ]
+    },
+    {
+      "id": "spice",
+      "n": "Spices",
+      "c": [
+        {"id":"pepper","n":"Sichuan pepper only","d":"Like the restaurant pickles: numbing and citrusy."},
+        {
+          "id": "full",
+          "n": "With star anise and bay",
+          "d": "As in the Red House Spice recipe: warmer and more aromatic."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "t": "Overnight Pickled Vegetables (洗澡泡菜)",
+    "by": "Red House Spice",
+    "url": "https://redhousespice.com/overnight-pickled-vegetables/"
+  },
+  "intro": "Crunchy, lightly sour and numbing pickles, served in Sichuan restaurants as a side that cools the palate between rich dishes. The vegetables are salted, then left overnight in a spiced brine. Compared with the original, the vegetable mix and the spices are versions to choose, and the brine uses mineral water and wine vinegar.",
+  "facts": [
+    ["Base recipe","1 jar of about 1 litre (about 6 servings)"],
+    ["Ready","the next day; keeps 5 days in the fridge"]
+  ],
+  "ahead": [
+    "Start the day before: the pickles need a night in the fridge.",
+    "Use a clean glass jar and keep oil out of it, since oil makes the brine go off."
+  ],
+  "equip": ["clean glass jar of about 1 litre, with a lid","large bowl","clean chopsticks or spoon (no oil)"],
+  "groups": ["Vegetables","Salting","Brine","To serve"],
+  "I": {
+    "radish": {
+      "q": 200,
+      "u": "g",
+      "n": "Red radishes",
+      "note": "about 1 bunch",
+      "g": "Vegetables",
+      "t": "# red radishes",
+      "buy": ["redradish",200],
+      "when": {"mix":["radish","kohl"]}
+    },
+    "daikon": {
+      "q": 250,
+      "u": "g",
+      "n": "Daikon (white radish)",
+      "g": "Vegetables",
+      "t": "# daikon",
+      "buy": ["daikon",250],
+      "when": {"mix":"radish"}
+    },
+    "kohlrabi": {
+      "q": 250,
+      "u": "g",
+      "n": "Kohlrabi",
+      "note": "about 1 small",
+      "g": "Vegetables",
+      "t": "# kohlrabi",
+      "buy": ["kohlrabi",250],
+      "when": {"mix":"kohl"}
+    },
+    "cucumber": {
+      "q": 200,
+      "u": "g",
+      "n": "Cucumber",
+      "g": "Vegetables",
+      "t": "# cucumber",
+      "buy": ["cucumber",200],
+      "when": {"mix":"classic"}
+    },
+    "celery": {
+      "q": 100,
+      "u": "g",
+      "n": "Celery",
+      "note": "about 2 stalks",
+      "g": "Vegetables",
+      "t": "# celery",
+      "buy": ["celery",100],
+      "when": {"mix":"classic"}
+    },
+    "cabbage": {
+      "q": 300,
+      "u": "g",
+      "n": "White cabbage",
+      "g": "Vegetables",
+      "t": "# white cabbage",
+      "buy": ["cabbage",300],
+      "when": {"mix":"cabbage"}
+    },
+    "carrot": {
+      "q": 150,
+      "u": "g",
+      "n": "Carrots",
+      "g": "Vegetables",
+      "t": "# carrots",
+      "buy": ["carrots",150],
+      "when": {"mix":["classic","cabbage"]}
+    },
+    "salt1": {"q":1,"u":"tsp","n":"Salt, for the vegetables","g":"Salting","t":"# salt","buy":["salt",1]},
+    "hotwater": {"q":4,"u":"tbsp","n":"Just-boiled water","g":"Brine","t":"# just-boiled water"},
+    "salt2": {"q":2,"u":"tsp","n":"Salt, for the brine","g":"Brine","t":"# salt","buy":["salt",2]},
+    "sugar": {
+      "q": 25,
+      "u": "g",
+      "n": "White sugar",
+      "note": "about 2 tbsp",
+      "g": "Brine",
+      "t": "# white sugar",
+      "buy": ["whitesugar",25]
+    },
+    "sichpep": {"q":1,"u":"tsp","n":"Sichuan pepper","g":"Brine","t":"# Sichuan pepper","buy":["sichpep",1]},
+    "bay": {
+      "q": 2,
+      "u": "",
+      "n": "Bay leaves",
+      "g": "Brine",
+      "t": "# bay leaf|# bay leaves",
+      "buy": ["bay",2],
+      "when": {"spice":"full"}
+    },
+    "anise": {"q":1,"u":"","n":"Star anise","g":"Brine","t":"# star anise","buy":["anise",1],"when":{"spice":"full"}},
+    "water": {
+      "q": 300,
+      "u": "ml",
+      "n": "Still mineral water, cold",
+      "note": "plus more to cover",
+      "g": "Brine",
+      "t": "# cold still mineral water",
+      "buy": ["minwater",300]
+    },
+    "vinegar": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "White wine vinegar",
+      "note": "or a gluten-free rice vinegar; never Chinkiang black vinegar, which contains wheat",
+      "g": "Brine",
+      "t": "# white wine vinegar",
+      "buy": ["wvinegar",30]
+    },
+    "ginger": {
+      "q": 5,
+      "u": "",
+      "n": "Fresh ginger, thin slices",
+      "note": "about 10 g",
+      "g": "Brine",
+      "t": "# thin slice of ginger|# thin slices of ginger",
+      "buy": ["ginger",10]
+    },
+    "chili": {
+      "q": 1,
+      "u": "",
+      "n": "Fresh red chili",
+      "note": "optional",
+      "g": "Brine",
+      "t": "# fresh red chili, halved|# fresh red chilies, halved",
+      "buy": ["freshchili",1],
+      "opt": 1
+    },
+    "sesoil": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Toasted sesame oil or chili oil",
+      "note": "optional, on the plate only",
+      "g": "To serve",
+      "t": "# toasted sesame oil or chili oil",
+      "buy": ["sesoil",5],
+      "opt": 1,
+      "rec": "chili-oil"
+    }
+  },
+  "scaleNote": "For 2 jars, make the brine twice or use one jar of about 2 litres.",
+  "steps": [
+    {
+      "id": "p0",
+      "t": "Wash and cut the vegetables",
+      "a": 10,
+      "w": 0,
+      "x": "Wash and dry {radish} and {daikon}. Halve the red radishes (quarter large ones) and leave the skins on, since they colour the brine pink. Peel the daikon and cut it into sticks about 1 cm thick and 6 cm long.",
+      "by": {
+        "mix": {
+          "kohl": {
+            "x": "Wash and dry {radish}. Halve them (quarter large ones) and leave the skins on, since they colour the brine pink. Peel {kohlrabi} and cut it into sticks about 1 cm thick and 6 cm long."
+          },
+          "classic": {
+            "x": "Wash and dry {cucumber}, {celery} and {carrot}, and peel the carrots. Quarter the cucumber lengthwise and scrape out the seeds, then cut everything into chunky sticks about 6 cm long."
+          },
+          "cabbage": {
+            "x": "Tear {cabbage} into pieces about 4 cm across, leaving out the hard core. Peel {carrot} and cut them into sticks about 1 cm thick and 6 cm long. Make sure everything is dry."
+          }
+        }
+      }
+    },
+    {
+      "id": "p1",
+      "t": "Salt the vegetables",
+      "a": 1,
+      "w": 20,
+      "wl": "salting",
+      "dep": ["p0"],
+      "x": "Toss the vegetables with {salt1} in a large bowl and leave them for 20 minutes, then pour off the water they release."
+    },
+    {
+      "id": "p2",
+      "t": "Make the brine",
+      "a": 3,
+      "w": 10,
+      "wl": "dissolving",
+      "x": "In the clean jar, stir {salt2}, {sugar} and {sichpep} into {hotwater} and leave for 10 minutes to dissolve. Then add {water}, {vinegar}, {ginger} and {chili}.",
+      "by": {
+        "spice": {
+          "full": {
+            "x": "In the clean jar, stir {salt2}, {sugar}, {sichpep}, {bay} and {anise} into {hotwater} and leave for 10 minutes to dissolve. Then add {water}, {vinegar}, {ginger} and {chili}."
+          }
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "t": "Pack and chill overnight",
+      "a": 2,
+      "w": 720,
+      "wl": "in the fridge",
+      "dep": ["p1","p2"],
+      "x": "Add the drained vegetables to the jar and top up with cold mineral water until they are fully covered. Close the jar and refrigerate overnight (about 12 hours)."
+    },
+    {
+      "id": "p4",
+      "t": "Serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["p3"],
+      "x": "Lift the pickles out with clean, dry chopsticks. Serve them as they are, or drizzle {sesoil} over them on the plate; never add oil to the jar."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "How Sichuan restaurants do it",
+      "d": "Fuchsia Dunlop calls them \"water-shower\" pickles: fresh, crunchy vegetables steeped for a few hours in clear water with a splash of the mother brine (老盐水, lǎo yánshuǐ) from a fermented pickle jar. They taste a little salty and aromatic. A fresh home brine is not sour, so this recipe adds a little vinegar instead."
+    },
+    {
+      "k": "tip",
+      "t": "With your own mother brine",
+      "d": "Once a \"Sichuan pickle jar\" is going, steep the cut vegetables for a few hours in clear water with a splash of its brine instead of making this vinegar brine."
+    },
+    {
+      "k": "tip",
+      "t": "A fermented version",
+      "d": "For pickles that ferment and keep going, see the Sichuan pickle jar; Fuchsia Dunlop's small jar is the easiest start, and its pickles can be eaten after 24 hours."
+    },
+    {
+      "k": "tip",
+      "t": "Radish pickles the Chengdu way",
+      "d": "In winter, small dishes of pickled radish are served with a scattering of white sugar and chili oil (Fuchsia Dunlop)."
+    },
+    {
+      "k": "why",
+      "t": "Why the vegetables are salted first",
+      "d": "The salt draws water out of the vegetables, so they stay crunchy and do not dilute the brine."
+    },
+    {
+      "k": "tip",
+      "t": "Keeping them",
+      "d": "Up to 5 days in the fridge, crunchiest in the first 2. Throw them away if the brine turns cloudy or smells off."
+    },
+    {
+      "k": "tip",
+      "t": "Baijiu is optional",
+      "d": "Many Chinese recipes add a splash of baijiu (白酒, báijiǔ) to keep the brine clean; an overnight pickle in the fridge does not need it. If you add it, it is safe: distilled spirits are gluten-free even when made from wheat, unlike Shaoxing wine, which is brewed."
+    },
+    {
+      "k": "tip",
+      "t": "Other vegetables to try",
+      "d": "Celtuce stem (莴笋, wōsǔn), lotus root (莲藕, lián'ǒu), cauliflower and fresh chilies also work. Keep leafy vegetables such as cabbage for no more than 2 days."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated amounts and times",
+      "d": "The weight of each vegetable in the mixes and the 10 minutes for washing and cutting are estimates."
+    }
+  ],
+  "history": [["1","7 Dec 2026","First version, adapted from Red House Spice","Not yet tested"]],
+  "svg": "sichuan-pickles.svg"
+}

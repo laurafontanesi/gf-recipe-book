@@ -1,0 +1,212 @@
+{
+  "id": "homestyle-tofu",
+  "short": "Homestyle tofu",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Tofu","Pork"],
+  "col": "#B0472C",
+  "title": "Homestyle tofu",
+  "native": {
+    "t": "家常豆腐",
+    "r": "jiācháng dòufu",
+    "m": "\"home-cooking tofu\", after the salty, moderately hot Sichuan flavour of the same name"
+  },
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Homestyle bean curd","by":"Fuchsia Dunlop, Land of Plenty, pp. 315–316"},
+  "intro": "Fried tofu that turns juicy in a hot sauce of chili bean paste, garlic and ginger, with leeks for colour. Restaurants often add pork, but it is just as good without, and good cold too.",
+  "facts": [["Base recipe","4 people, with two or three other dishes"]],
+  "ahead": ["The tofu can be fried in advance; the rest then takes only a few minutes."],
+  "equip": ["wok","slotted spoon","kitchen paper"],
+  "groups": ["Tofu","Sauce"],
+  "opts": [
+    {
+      "id": "fry",
+      "n": "How is the tofu fried?",
+      "c": [
+        {"id":"deep","n":"Deep-fried","d":"Puffy and golden, still white and juicy inside."},
+        {
+          "id": "paw",
+          "n": "Bear's paw",
+          "d": "Fried in a little oil until toasty and golden in places, puckered like a bear's paw. Slower, unless the pan is very wide and flat."
+        },
+        {"id":"bought","n":"Ready-fried","d":"Tofu bought already deep-fried: the quickest."}
+      ]
+    },
+    {"id":"green","n":"Green onion","c":[{"id":"leek","n":"Baby leeks"},{"id":"spring","n":"Spring onions"}]}
+  ],
+  "I": {
+    "tofu": {
+      "q": 450,
+      "u": "g",
+      "n": "Tender plain white tofu",
+      "note": "1 block",
+      "g": "Tofu",
+      "t": "# tofu",
+      "buy": ["tofu",450],
+      "by": {
+        "fry": {"bought":{"q":300,"n":"Deep-fried tofu","note":"","t":"# deep-fried tofu","buy":["friedtofu",300]}}
+      }
+    },
+    "fryoil": {
+      "q": 500,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Tofu",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",500],
+      "when": {"fry":["deep","paw"]},
+      "by": {"fry":{"paw":{"q":4,"u":"tbsp","n":"Neutral oil, for frying","t":"# oil","buy":["oil",60]}}}
+    },
+    "bacon": {"q":115,"u":"g","n":"Lean bacon","g":"Sauce","t":"# lean bacon","buy":["bacon",115],"opt":1},
+    "oil": {"q":2,"u":"tbsp","n":"Neutral oil","g":"Sauce","t":"# oil","buy":["oil",30]},
+    "doubanjiang": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Sichuan chili bean paste (doubanjiang)",
+      "g": "Sauce",
+      "t": "# chili bean paste",
+      "buy": ["doubanjiang",2]
+    },
+    "garlic": {
+      "q": 3,
+      "u": "",
+      "n": "Garlic cloves, sliced",
+      "g": "Sauce",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",3]
+    },
+    "ginger": {
+      "q": 10,
+      "u": "g",
+      "n": "Fresh ginger, sliced",
+      "note": "as much as the garlic",
+      "g": "Sauce",
+      "t": "# ginger",
+      "buy": ["ginger",10]
+    },
+    "leek": {
+      "q": 3,
+      "u": "",
+      "n": "Baby leeks, white and green parts",
+      "g": "Sauce",
+      "t": "# baby leek|# baby leeks",
+      "buy": ["babyleek",3],
+      "when": {"green":"leek"}
+    },
+    "spring": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onions, white and green parts",
+      "g": "Sauce",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",3],
+      "when": {"green":"spring"}
+    },
+    "stock": {"q":315,"u":"ml","n":"Chicken stock","g":"Sauce","t":"# chicken stock","buy":["chickenstock",315]},
+    "sugar": {"q":0.5,"u":"tsp","n":"White sugar","g":"Sauce","t":"# sugar","buy":["whitesugar",2]},
+    "soy": {
+      "q": 0.75,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "note": "½ to 1 tsp",
+      "g": "Sauce",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",0.25]
+    },
+    "starch": {
+      "q": 0.75,
+      "u": "tsp",
+      "n": "Cornstarch (Maizena), mixed with 1½ tsp cold water",
+      "g": "Sauce",
+      "t": "# cornstarch mixed with 1½ tsp cold water",
+      "buy": ["cornstarch",2]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "h0",
+      "t": "Cut the tofu",
+      "a": 4,
+      "w": 0,
+      "x": "Cut {tofu} into square slices 5 cm long and about 1 cm thick. Thinly slice {bacon}.",
+      "by": {"fry":{"bought":{"t":"Slice the bacon","a":1,"x":"Thinly slice {bacon}."}}}
+    },
+    {
+      "id": "h1",
+      "t": "Prepare the aromatics",
+      "a": 4,
+      "w": 0,
+      "x": "Slice {garlic} and {ginger}, slice {leek} diagonally into \"horse ear\" slices, and mix {starch}.",
+      "by": {
+        "green": {
+          "spring": {
+            "x": "Slice {garlic} and {ginger}, slice {spring} diagonally into \"horse ear\" slices, and mix {starch}."
+          }
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "t": "Heat the oil",
+      "a": 1,
+      "w": 8,
+      "wl": "heating",
+      "when": {"fry":"deep"},
+      "x": "Heat {fryoil} in a wok to a very high temperature."
+    },
+    {
+      "id": "h3",
+      "t": "Deep-fry the tofu",
+      "a": 10,
+      "w": 0,
+      "dep": ["h0","h2"],
+      "when": {"fry":["deep","paw"]},
+      "x": "Deep-fry the tofu slices in batches of 7 or 8 for a few minutes, until puffy and golden but still white and juicy inside. Drain well and set aside.",
+      "by": {
+        "fry": {
+          "paw": {
+            "t": "Fry the tofu",
+            "a": 15,
+            "dep": ["h0"],
+            "x": "Heat {fryoil} in a very wide, flat frying pan and fry the tofu slices in batches, turning once, until toasty and golden in places and puckered. Set aside."
+          }
+        }
+      }
+    },
+    {
+      "id": "h4",
+      "t": "Cook the sauce",
+      "a": 9,
+      "w": 0,
+      "dep": ["h1","h3"],
+      "last": 1,
+      "x": "Heat {oil} in a seasoned wok over a moderate heat. If using the bacon, stir-fry it until it smells delicious. Add {doubanjiang} and stir-fry until the oil is red and richly fragrant. Add the garlic and ginger and fry until they too are cooked and fragrant. Add {stock} and the tofu and bring to a boil. Turn the heat down slightly, season with {sugar} and {soy} to taste, and simmer for 3 to 4 minutes, until the liquid is reduced and the tofu has absorbed some of the flavours. Add the leeks or spring onions and stir briefly until just cooked. Finally, scatter the cornstarch mixture into the centre of the wok, stir until the sauce thickens, and turn out onto a serving plate.",
+      "by": {
+        "fry": {
+          "bought": {
+            "dep": ["h0","h1"],
+            "x": "Heat {oil} in a seasoned wok over a moderate heat. If using the bacon, stir-fry it until it smells delicious. Add {doubanjiang} and stir-fry until the oil is red and richly fragrant. Add the garlic and ginger and fry until they too are cooked and fragrant. Add {stock} and {tofu} and bring to a boil. Turn the heat down slightly, season with {sugar} and {soy} to taste, and simmer for 3 to 4 minutes, until the liquid is reduced and the tofu has absorbed some of the flavours. Add the leeks or spring onions and stir briefly until just cooked. Finally, scatter the cornstarch mixture into the centre of the wok, stir until the sauce thickens, and turn out onto a serving plate."
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses ordinary light soy sauce and everyday stock or chicken stock, and peanut oil."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The few minutes of deep-frying and the 3 to 4 minutes of simmering come from the book. The heating of the oil, the bear's paw frying, the amount of oil for it, the 300 g of ready-fried tofu and the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "homestyle-tofu.svg"
+}

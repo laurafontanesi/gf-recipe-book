@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gluten-free Recipe Book</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <h1><a href="#choose">Gluten-free Recipe Book</a></h1>
+  <nav class="steps" aria-label="Steps">
+    <a href="#choose" data-v="choose"><b>1</b>Choose <small id="n-chosen"></small></a>
+    <a href="#shopping" data-v="shopping"><b>2</b>Shopping list <small id="n-shop"></small></a>
+    <a href="#cook" data-v="cook"><b>3</b>Cooking plan</a>
+    <a href="#pantry" data-v="pantry" class="pantry">Pantry</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+<section data-view="choose" hidden>
+  <div class="sheet">
+    <h2>What are you cooking today?</h2>
+    <p class="lede">Tick the recipes you want to make and set how much of each. The shopping list and the cooking plan follow from this choice.</p>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients">
+      <label class="sortl">Sort by <select id="sort">
+        <option value="cuisine">Cuisine</option>
+        <option value="name">Name</option>
+        <option value="total">Total time</option>
+        <option value="hands">Hands-on time</option>
+        <option value="cat">Course</option>
+        <option value="tested">Status</option>
+        <option value="newest">Date added</option>
+      </select></label>
+      <button type="button" class="dirbtn" id="sortdir" title="Flip the order"></button>
+    </div>
+    <div class="filters" id="filt" role="group" aria-label="Filters"></div>
+    <div class="grid" id="cards"></div>
+    <p class="empty" id="nomatch" hidden>No recipe matches this search.</p>
+    <div class="go"><span id="gosum"></span><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="startover" title="Untick all recipes and clear the shopping and step ticks; your version choices stay">Start over</button><a class="btn" href="#shopping">Shopping list</a><a class="btn main" href="#cook">Cooking plan</a></span></div>
+  </div>
+</section>
+
+<section data-view="shopping" hidden>
+  <div class="sheet">
+    <h2>Shopping list</h2>
+    <div class="shoptop"><span class="havehint" id="shopsum"></span><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span id="copied" aria-live="polite"></span><button class="btn" type="button" id="copy">Copy what I still need</button><button class="btn" type="button" id="clearhave">Clear ticks</button></span></div>
+    <p class="havehint" style="margin:0 0 18px">Tick what you already have at home; the rest is what to buy.</p>
+    <div class="shop" id="shop"></div>
+  </div>
+</section>
+
+<section data-view="cook" hidden>
+  <div class="sheet">
+    <h2>Cooking plan</h2>
+    <div id="cookempty" class="empty" hidden>Choose at least one recipe first. <a href="#choose">Go to step 1</a>.</div>
+    <div id="cookbody">
+      <p class="lede">Set a start time, prepare what is listed in advance, then follow the columns from top to bottom. The plan assumes one cook and one oven: hands-on steps never overlap, and recipes that need different temperatures take turns in the oven. Step times are estimates and ovens differ, so trust the doneness checks in each step over the clock.</p>
+      <div class="ctl"><label>Start at <input type="time" id="start"></label><button class="btn main" type="button" id="nowbtn">Start now</button><button class="btn" type="button" id="clearticks">Clear step ticks</button></div>
+      <div class="tiles" id="tiles"></div>
+      <div class="adv" id="adv"></div>
+      <details class="ov" open><summary>Overview timeline</summary>
+        <div class="gantt" id="gantt" role="img" aria-label="Timeline of the chosen recipes"></div>
+        <div class="legend"><span><i style="background:#B5653F"></i>hands-on</span><span><i style="background:repeating-linear-gradient(135deg,#E6C2AE 0 4px,transparent 4px 8px)"></i>hands-off (soaking, baking, cooling)</span><span><i style="background:#FFFCF7;box-shadow:inset 0 -4px 0 #6B3428;border-color:#6B3428"></i>uses the oven</span><span>Numbers are step numbers.</span></div>
+      </details>
+      <div class="cols" id="cols"></div>
+    </div>
+  </div>
+</section>
+
+<section data-view="pantry" hidden>
+  <div class="sheet">
+    <h2>Pantry</h2>
+    <p class="lede">The shop-bought basics of each cuisine and whether they are safe for a coeliac: what contains gluten, what to check on the label, and what this book makes at home instead. Each card links to the recipes that use it.</p>
+    <div id="pantry"></div>
+  </div>
+</section>
+
+<section data-view="recipe" hidden><div class="sheet" id="recipe"></div></section>
+<p class="voicepick" id="voicepick" hidden><label>Chinese voice <select id="voice"></select></label></p>
+<p style="font:300 13px var(--font-label);color:var(--muted);text-align:center">Last updated 8 December 2026</p>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/planner.js"></script>
+<script src="js/pantry.js"></script>
+<script src="js/util.js"></script>
+<script src="js/core.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/lists.js"></script>
+<script src="js/cook.js"></script>
+<script src="js/recipe.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

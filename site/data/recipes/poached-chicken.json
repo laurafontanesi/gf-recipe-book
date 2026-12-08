@@ -1,0 +1,379 @@
+{
+  "id": "poached-chicken",
+  "short": "Poached chicken",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Chicken"],
+  "col": "#B7893A",
+  "title": "Poached chicken with two sauces",
+  "native": {
+    "t": "棒棒鸡",
+    "r": "bàngbàng jī",
+    "m": "\"stick chicken\", after the wooden stick once used to beat the meat loose"
+  },
+  "status": ["ok","Tested"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "opts": [
+    {
+      "id": "sauce",
+      "n": "Which sauce?",
+      "c": [
+        {
+          "id": "bangbang",
+          "n": "Bang bang",
+          "d": "Sichuan, served cold: sesame paste, chili oil and Sichuan pepper over shredded chicken. Fuchsia Dunlop's, made milder.",
+          "svg": "poached-chicken-bangbang.svg"
+        },
+        {
+          "id": "woks",
+          "n": "Scallion and ginger",
+          "d": "Cantonese style, warm or at room temperature: sizzled spring onion, ginger and soy sauce. The Woks of Life's.",
+          "svg": "poached-chicken-woks.svg"
+        }
+      ]
+    }
+  ],
+  "by": {
+    "sauce": {
+      "woks": {
+        "native": {"t":"葱油鸡","r":"cōngyóu jī","m":"\"spring onion oil chicken\""},
+        "source": {
+          "t": "Poached Chicken with Scallion-Ginger Sauce",
+          "by": "The Woks of Life",
+          "url": "https://thewoksoflife.com/poached-chicken-scallion-ginger-sauce/"
+        },
+        "ahead": [
+          "Put a bowl of ice water in the fridge.",
+          "The chicken can be poached ahead and served at room temperature."
+        ]
+      }
+    }
+  },
+  "source": {"t":"Bang bang chicken (Land of Plenty), made milder","by":"Fuchsia Dunlop"},
+  "intro": "Gently poached chicken, cooled in ice water so it stays juicy, with a choice of two sauces: the Sichuan bang bang sauce of sesame paste, chili oil and Sichuan pepper, or a Cantonese-style sauce of sizzled spring onion, ginger and soy sauce.",
+  "facts": [["Base recipe","4 people, with rice and other dishes"]],
+  "ahead": [
+    "Put a bowl of ice water in the fridge.",
+    "Cut the spring onion slivers and make the sauce while the chicken simmers."
+  ],
+  "equip": ["large pot with a lid","bowl of ice water"],
+  "groups": ["Chicken","Bang bang sauce","Topping","Scallion-ginger sauce"],
+  "I": {
+    "chicken": {
+      "q": 4,
+      "u": "",
+      "n": "Chicken legs, bone-in, skin-on",
+      "note": "about 1 kg",
+      "g": "Chicken",
+      "t": "# chicken leg|# chicken legs",
+      "buy": ["chicken",1000],
+      "by": {
+        "sauce": {
+          "woks": {
+            "n": "Chicken thighs, bone-in, skin-on",
+            "note": "or 5 drumsticks",
+            "t": "# chicken thigh|# chicken thighs",
+            "buy": ["chicken",800]
+          }
+        }
+      }
+    },
+    "water": {
+      "q": 2000,
+      "u": "ml",
+      "n": "Water",
+      "note": "enough to cover the chicken",
+      "g": "Chicken",
+      "t": "a pot of water",
+      "by": {"sauce":{"woks":{"q":950,"note":"","t":"# water"}}}
+    },
+    "pginger": {
+      "q": 20,
+      "u": "g",
+      "n": "Fresh ginger, crushed",
+      "note": "a thumb-sized piece",
+      "g": "Chicken",
+      "t": "a thumb of ginger, crushed",
+      "buy": ["ginger",20],
+      "by": {
+        "sauce": {
+          "woks": {
+            "q": 3,
+            "u": "",
+            "n": "Fresh ginger, thin slices",
+            "note": "",
+            "t": "# ginger slice|# ginger slices",
+            "buy": ["ginger",6]
+          }
+        }
+      }
+    },
+    "pwhites": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onion whites",
+      "g": "Chicken",
+      "t": "# spring onion white|# spring onion whites",
+      "buy": ["springonion",2],
+      "by": {
+        "sauce": {"woks":{"q":1,"n":"Spring onion","t":"# spring onion|# spring onions","buy":["springonion",1]}}
+      }
+    },
+    "slivers": {
+      "q": 7,
+      "u": "",
+      "n": "Spring onion whites, in fine slivers",
+      "note": "6 to 8",
+      "g": "Bang bang sauce",
+      "t": "# spring onion white|# spring onion whites",
+      "buy": ["springonion",7],
+      "when": {"sauce":"bangbang"}
+    },
+    "bsugar": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "White sugar",
+      "g": "Bang bang sauce",
+      "t": "# sugar",
+      "buy": ["whitesugar",12],
+      "when": {"sauce":"bangbang"}
+    },
+    "bsalt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "a good pinch",
+      "g": "Bang bang sauce",
+      "t": "a pinch of salt",
+      "buy": ["salt",0.25],
+      "when": {"sauce":"bangbang"}
+    },
+    "bsoy": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Bang bang sauce",
+      "t": "# soy sauce",
+      "buy": ["gfsoy",1],
+      "when": {"sauce":"bangbang"}
+    },
+    "vinegar": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Rice or apple cider vinegar",
+      "g": "Bang bang sauce",
+      "t": "# vinegar",
+      "buy": ["acvinegar",1],
+      "when": {"sauce":"bangbang"}
+    },
+    "paste": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Chinese sesame paste",
+      "g": "Bang bang sauce",
+      "t": "# sesame paste",
+      "buy": ["sesamepaste",3],
+      "when": {"sauce":"bangbang"}
+    },
+    "sesoil": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Toasted sesame oil",
+      "g": "Bang bang sauce",
+      "t": "# sesame oil",
+      "buy": ["sesoil",15],
+      "when": {"sauce":"bangbang"}
+    },
+    "chilioil": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Chili oil",
+      "note": "homemade, or the oil from Lao Gan Ma Crispy Chilli; more at the table",
+      "g": "Bang bang sauce",
+      "t": "# chili oil",
+      "buy": ["lgmcrispy",1],
+      "when": {"sauce":"bangbang"},
+      "rec": "chili-oil"
+    },
+    "seeds": {
+      "q": 3,
+      "u": "tsp",
+      "n": "Toasted sesame seeds",
+      "g": "Topping",
+      "t": "# sesame seeds",
+      "buy": ["sesame",3],
+      "when": {"sauce":"bangbang"}
+    },
+    "pepper": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Sichuan pepper, toasted and crushed",
+      "g": "Topping",
+      "t": "# crushed Sichuan pepper",
+      "buy": ["sichpep",0.5],
+      "when": {"sauce":"bangbang"},
+      "rec": "sichuan-pepper"
+    },
+    "scallions": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onions, whites and greens separated",
+      "g": "Scallion-ginger sauce",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",3],
+      "when": {"sauce":"woks"}
+    },
+    "woil": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "g": "Scallion-ginger sauce",
+      "t": "# oil",
+      "buy": ["oil",45],
+      "when": {"sauce":"woks"}
+    },
+    "wsoy": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Scallion-ginger sauce",
+      "t": "# soy sauce",
+      "buy": ["gfsoy",2],
+      "when": {"sauce":"woks"}
+    },
+    "wsugar": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "White sugar",
+      "g": "Scallion-ginger sauce",
+      "t": "# sugar",
+      "buy": ["whitesugar",2],
+      "when": {"sauce":"woks"}
+    },
+    "pwater": {
+      "q": 120,
+      "u": "ml",
+      "n": "Poaching water, kept from the chicken",
+      "g": "Scallion-ginger sauce",
+      "t": "# poaching water",
+      "when": {"sauce":"woks"}
+    },
+    "mginger": {
+      "q": 15,
+      "u": "g",
+      "n": "Fresh ginger, minced",
+      "note": "about 1½ tbsp",
+      "g": "Scallion-ginger sauce",
+      "t": "# minced ginger",
+      "buy": ["ginger",15],
+      "when": {"sauce":"woks"}
+    }
+  },
+  "scaleNote": "Keep enough water to cover the chicken.",
+  "steps": [
+    {
+      "id": "p0",
+      "t": "Poach the chicken",
+      "a": 5,
+      "w": 30,
+      "wl": "simmering",
+      "x": "Cut 2 slashes to the bone in each of the {chicken}. Lower them into {water} at a rolling boil and skim off the foam, then add {pginger} and {pwhites}. Simmer gently for 30 minutes.",
+      "by": {
+        "sauce": {
+          "woks": {
+            "w": 25,
+            "wl": "simmering, then resting off the heat",
+            "x": "Bring {water} to the boil with {pginger} and {pwhites}. Lower in {chicken} and bring back to the boil, then cover and simmer on low for 10 minutes: the water should move, without big bubbles. Turn off the heat and leave the chicken in the covered pot for 15 minutes."
+          }
+        }
+      }
+    },
+    {
+      "id": "p1",
+      "t": "Check and cool the chicken",
+      "a": 2,
+      "w": 15,
+      "wl": "cooling in ice water",
+      "dep": ["p0"],
+      "x": "Pierce the thickest part at the bone: the juices should run clear, with no pink (75 °C or more). If not, simmer 5 minutes more. Move the chicken to the ice water for 15 minutes.",
+      "by": {
+        "sauce": {
+          "woks": {
+            "w": 5,
+            "x": "Pierce the thickest part: the juices should run clear. Keep {pwater} for the sauce, then move the chicken to the ice water for 5 minutes, to stop the cooking and firm the meat."
+          }
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "t": "Cut the spring onion slivers",
+      "a": 5,
+      "w": 0,
+      "when": {"sauce":"bangbang"},
+      "x": "Cut {slivers} into fine slivers and soak them in cold water."
+    },
+    {
+      "id": "p3",
+      "t": "Make the bang bang sauce",
+      "a": 5,
+      "w": 0,
+      "when": {"sauce":"bangbang"},
+      "x": "Dissolve {bsugar} and {bsalt} in {bsoy} and {vinegar}. Stir in {paste} until smooth, then {sesoil} and {chilioil}."
+    },
+    {
+      "id": "p4",
+      "t": "Shred and dress the chicken",
+      "a": 8,
+      "w": 0,
+      "dep": ["p1","p2","p3"],
+      "x": "Shred the meat with its skin, lay it on the drained spring onion slivers and pour the sauce over.",
+      "by": {"sauce":{"woks":{"t":"Shred the chicken","x":"Shred the meat onto a serving plate."}}}
+    },
+    {
+      "id": "p5",
+      "t": "Top the bang bang chicken",
+      "a": 1,
+      "w": 0,
+      "dep": ["p4"],
+      "last": 1,
+      "when": {"sauce":"bangbang"},
+      "x": "Scatter {seeds} and {pepper} on top just before serving."
+    },
+    {
+      "id": "p6",
+      "t": "Make the scallion-ginger sauce",
+      "a": 8,
+      "w": 0,
+      "dep": ["p4"],
+      "when": {"sauce":"woks"},
+      "x": "Mince the ginger for the sauce, chop the greens of {scallions} and cut the whites into pieces. Heat {woil} in a small pan over medium-low and fry the whites until crisp and lightly browned; lift them out onto the chicken. Add {wsoy}, {wsugar} and the poaching water to the oil and bring to the boil. Add {mginger} and the chopped greens, taste, adding soy sauce or salt if needed, and bring back to the boil. Pour over the chicken."
+    }
+  ],
+  "notes": [
+    {
+      "k": "why",
+      "t": "Why the ice water",
+      "d": "It stops the cooking and firms the meat and skin, so the chicken stays juicy and shreds cleanly."
+    },
+    {
+      "k": "tip",
+      "t": "Chili oil for the bang bang sauce",
+      "d": "Use your homemade chili oil, or the oil from a jar of Lao Gan Ma Crispy Chilli."
+    },
+    {
+      "k": "tip",
+      "t": "Chicken breast instead",
+      "d": "The Woks of Life simmers boneless breast for only 5 minutes, then rests it 15 minutes off the heat. Breast dries out easily, so they prefer legs or thighs."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The poaching and cooling times come from the sources; the other step times and the weight of the thighs are estimates."
+    }
+  ],
+  "history": [["1","24 Nov 2026","Bang bang version, as in the recipe card","Good"]],
+  "svg": "poached-chicken.svg"
+}

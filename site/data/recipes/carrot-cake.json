@@ -1,0 +1,270 @@
+{
+  "id": "carrot-cake",
+  "short": "Carrot cake",
+  "cat": "Cakes",
+  "main": [],
+  "col": "#B5653F",
+  "title": "Buckwheat almond carrot cake",
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 0.5,
+  "yu": ["cake","cakes"],
+  "opts": [
+    {
+      "id": "flour",
+      "n": "Flour mix",
+      "c": [
+        {"id":"std","n":"Standard","d":"More buckwheat: nutty and earthy."},
+        {"id":"mild","n":"Milder","d":"Less buckwheat and more oats: a milder taste."}
+      ]
+    },
+    {
+      "id": "spice",
+      "n": "Spices",
+      "c": [{"id":"no","n":"No spices"},{"id":"yes","n":"Spiced","d":"Cinnamon, ginger or nutmeg in the dry mix."}]
+    },
+    {
+      "id": "glaze",
+      "n": "Glaze",
+      "c": [
+        {"id":"yes","n":"Honey and lemon glaze","d":"Brushed over the warm cake; it keeps the cake moist."},
+        {"id":"no","n":"No glaze","d":"Two steps fewer."}
+      ]
+    }
+  ],
+  "intro": "A moist, nutty carrot cake with buckwheat flour, ground almonds, oats and lemon. Version 2 has more sugar and liquid than version 1.",
+  "facts": [["Base recipe","one 20–22 cm round cake (about 10 slices)"],["Oven","175 °C (160 °C fan)"]],
+  "ahead": [
+    "Take the eggs out of the fridge 30 minutes ahead: they beat up foamier at room temperature.",
+    "Bake it the day before you serve it, since it gets moister overnight."
+  ],
+  "equip": ["20–22 cm round pan","fine grater","electric whisk","small pan","skewer"],
+  "groups": ["Soak first","Dry","Wet","Carrots","Glaze"],
+  "I": {
+    "oats": {
+      "q": 80,
+      "u": "g",
+      "n": "Rolled oats",
+      "g": "Soak first",
+      "t": "# rolled oats",
+      "buy": ["oats",80],
+      "by": {"flour":{"mild":{"q":110,"buy":["oats",110]}}}
+    },
+    "soy": {"q":100,"u":"ml","n":"Soy milk","g":"Soak first","t":"# soy milk","buy":["soy",100]},
+    "flour": {
+      "q": 100,
+      "u": "g",
+      "n": "Buckwheat flour (Buchweizenmehl)",
+      "g": "Dry",
+      "t": "# buckwheat flour",
+      "buy": ["buck",100],
+      "by": {"flour":{"mild":{"q":70,"buy":["buck",70]}}}
+    },
+    "alm": {"q":100,"u":"g","n":"Ground almonds","g":"Dry","t":"# ground almonds","buy":["alm",100]},
+    "bp": {
+      "q": 2.5,
+      "u": "tsp",
+      "n": "Baking powder (Backpulver)",
+      "g": "Dry",
+      "t": "# baking powder",
+      "buy": ["bp",2.5],
+      "hint": {"per":2.5,"round":"quarter","text":"{n} Swiss sachet of 10 g|{n} Swiss sachets of 10 g"}
+    },
+    "salt": {"q":0.25,"u":"tsp","n":"Salt","g":"Dry","t":"# salt","buy":["salt",0.25]},
+    "spice": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Ground spices",
+      "note": "cinnamon, ginger or nutmeg, alone or mixed",
+      "g": "Dry",
+      "t": "# ground spices",
+      "buy": ["spice",1.5],
+      "when": {"spice":"yes"}
+    },
+    "eggs": {
+      "q": 3,
+      "u": "",
+      "n": "Eggs",
+      "note": "plus 1 spare yolk, if you have one",
+      "g": "Wet",
+      "t": "# egg|# eggs",
+      "buy": ["eggs",3]
+    },
+    "sugar": {"q":130,"u":"g","n":"Brown sugar","g":"Wet","t":"# brown sugar","buy":["sugar",130]},
+    "maple": {"q":80,"u":"ml","n":"Maple syrup","g":"Wet","t":"# maple syrup","buy":["maple",80]},
+    "oil": {
+      "q": 130,
+      "u": "ml",
+      "n": "Oil, or melted and cooled butter",
+      "g": "Wet",
+      "t": "# oil (or melted, cooled butter)",
+      "buy": ["oil",130]
+    },
+    "van": {"q":1,"u":"tsp","n":"Vanilla extract","g":"Wet","t":"# vanilla extract","buy":["van",1]},
+    "lemon": {
+      "q": 1,
+      "u": "",
+      "n": "Lemon",
+      "note": "zest and juice for the batter and the glaze",
+      "g": "Wet",
+      "t": "# lemon|# lemons",
+      "buy": ["lemon",1],
+      "by": {"glaze":{"no":{"note":"zest and juice for the batter"}}}
+    },
+    "juice1": {"q":1,"u":"tbsp","t":"# lemon juice"},
+    "carrots": {
+      "q": 300,
+      "u": "g",
+      "n": "Carrots, finely grated",
+      "g": "Carrots",
+      "t": "# carrots",
+      "buy": ["carrots",300],
+      "hint": {"per":75,"round":"round","min":1,"text":"about {n} medium"}
+    },
+    "honey": {"q":2,"u":"tbsp","n":"Honey","g":"Glaze","t":"# honey","buy":["honey",30],"when":{"glaze":"yes"}},
+    "juice2": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Lemon juice",
+      "note": "from the same lemon",
+      "g": "Glaze",
+      "t": "# lemon juice",
+      "when": {"glaze":"yes"}
+    }
+  },
+  "scaleNote": "For 2 cakes, use two pans rather than one deep one.",
+  "steps": [
+    {
+      "id": "c0",
+      "t": "Get ready",
+      "a": 10,
+      "w": 0,
+      "x": "Finely grate {carrots}. Zest {lemon} and squeeze it, keeping {juice1} for the batter and {juice2} for the glaze. Grease and line the pan.",
+      "by": {
+        "glaze": {
+          "no": {
+            "x": "Finely grate {carrots}. Zest {lemon} and squeeze it, keeping {juice1} for the batter. Grease and line the pan."
+          }
+        }
+      }
+    },
+    {
+      "id": "c1",
+      "t": "Soak the oats",
+      "a": 2,
+      "w": 10,
+      "wl": "soaking",
+      "x": "Stir {oats} into {soy} and leave them to soak (soaked oats do not pull moisture out of the cake)."
+    },
+    {
+      "id": "c2",
+      "t": "Preheat the oven",
+      "a": 1,
+      "w": 15,
+      "wl": "oven heating",
+      "pre": 1,
+      "temp": 175,
+      "x": "Heat the oven to 175 °C (160 °C with the fan)."
+    },
+    {
+      "id": "c3",
+      "t": "Mix the dry ingredients",
+      "a": 3,
+      "w": 0,
+      "x": "Whisk together {flour}, {alm}, {bp} and {salt} in a bowl.",
+      "by": {"spice":{"yes":{"x":"Whisk together {flour}, {alm}, {bp}, {salt} and {spice} in a bowl."}}}
+    },
+    {
+      "id": "c4",
+      "t": "Beat the eggs and sugar",
+      "a": 4,
+      "w": 0,
+      "x": "Beat {eggs} (and the spare yolk, if you have one) with {sugar} for about 3 minutes, until pale and foamy. The air beaten in here is what makes the cake light."
+    },
+    {
+      "id": "c5",
+      "t": "Add the wet ingredients",
+      "a": 3,
+      "w": 0,
+      "dep": ["c0","c1","c4"],
+      "x": "Whisk in {maple}, {oil}, {van}, the lemon zest, {juice1} and the soaked oats with their milk."
+    },
+    {
+      "id": "c6",
+      "t": "Fold and fill the pan",
+      "a": 3,
+      "w": 0,
+      "dep": ["c3","c5"],
+      "x": "Fold the dry mix into the wet mix, then fold in the grated carrots, just until combined. Scrape the batter into the pan."
+    },
+    {
+      "id": "c7",
+      "t": "Bake",
+      "a": 1,
+      "w": 40,
+      "wl": "in the oven",
+      "ov": 1,
+      "rel": 1,
+      "dep": ["c2","c6"],
+      "x": "Bake straight away (the baking powder starts working once it is wet) for 35–45 minutes. Start checking at 35 minutes: the cake is done when a toothpick comes out with a few moist crumbs. If the top browns too fast, cover it loosely with foil."
+    },
+    {
+      "id": "c8",
+      "t": "Make the glaze",
+      "a": 3,
+      "w": 0,
+      "dep": ["c0"],
+      "when": {"glaze":"yes"},
+      "x": "Warm {honey} with {juice2} in a small pan until runny."
+    },
+    {
+      "id": "c9",
+      "t": "Glaze the warm cake",
+      "a": 3,
+      "w": 0,
+      "dep": ["c7","c8"],
+      "when": {"glaze":"yes"},
+      "x": "Poke the warm cake all over with a skewer and brush the glaze over it."
+    },
+    {
+      "id": "c10",
+      "t": "Cool in the pan",
+      "a": 0,
+      "w": 15,
+      "wl": "cooling in the pan",
+      "dep": ["c9"],
+      "x": "Leave the cake in the pan for 15 minutes, since it is fragile while warm."
+    },
+    {
+      "id": "c11",
+      "t": "Cool fully and wrap",
+      "a": 2,
+      "w": 60,
+      "wl": "cooling",
+      "dep": ["c10"],
+      "x": "Lift the cake onto a rack and let it cool completely (about 1 hour), then wrap it well."
+    }
+  ],
+  "notes": [
+    {
+      "k": "rescue",
+      "t": "A dry or bland cake",
+      "d": "Warm 3 tbsp honey or maple syrup with 2 tbsp lemon juice and 2 tbsp water. Poke the cake all over, spoon the syrup over it, wrap it and leave it for a few hours."
+    }
+  ],
+  "history": [
+    [
+      "2",
+      "3 Dec 2026",
+      "Brown sugar 130 g, soy milk 100 ml, oil 130 ml, carrots 300 g, oats soaked first, checked from 35 min",
+      "Not yet tested"
+    ],
+    [
+      "1",
+      "2 Dec 2026",
+      "Brown sugar 80 g, soy milk 60 ml, oil 100 ml, carrots 250 g, oats stirred in dry, baked 40–50 min, no glaze",
+      "Not sweet or moist enough"
+    ]
+  ],
+  "svg": "carrot-cake.svg"
+}

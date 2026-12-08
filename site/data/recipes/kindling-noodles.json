@@ -1,0 +1,173 @@
+{
+  "id": "kindling-noodles",
+  "short": "Kindling noodles",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Noodles"],
+  "col": "#8E3B2A",
+  "title": "Yibin \"kindling\" noodles",
+  "native": {
+    "t": "宜宾燃面",
+    "r": "Yíbīn ránmiàn",
+    "m": "\"Yibin igniting noodles\": the oily noodles are said to look like lamp wicks, or to crackle like kindling when hot oil is poured over"
+  },
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Yibin \"kindling\" noodles","by":"Fuchsia Dunlop, Land of Plenty, pp. 91–92"},
+  "intro": "A specialty of Yibin, in southern Sichuan: noodles in a dry sauce of chili oil and soy sauce over blanched greens, topped with little heaps of chopped nuts, toasted sesame, fried yacai and spring onion, and mixed at the table. Simple, punchy and vegetarian.",
+  "facts": [["Base recipe","4 people as a starter or snack, or 2 for a hearty lunch"]],
+  "ahead": ["The nuts, sesame seeds and yacai can be prepared in advance."],
+  "equip": ["oven and baking tray","wok","large pot","4 serving bowls"],
+  "groups": ["Noodles and greens","Topping","Sauce"],
+  "I": {
+    "greens": {
+      "q": 115,
+      "u": "g",
+      "n": "Pea shoots or baby spinach leaves",
+      "g": "Noodles and greens",
+      "t": "# pea shoots or baby spinach",
+      "buy": ["softgreens",115]
+    },
+    "fat": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Neutral oil, or lard",
+      "note": "2 to 3 tbsp",
+      "g": "Noodles and greens",
+      "t": "# oil or lard",
+      "buy": ["oil",38]
+    },
+    "noodles": {
+      "q": 285,
+      "u": "g",
+      "n": "Gluten-free noodles",
+      "note": "rice or 100% buckwheat",
+      "t": "# gluten-free noodles",
+      "g": "Noodles and greens",
+      "buy": ["noodles",285]
+    },
+    "walnuts": {"q":2,"u":"tbsp","n":"Walnuts","g":"Topping","t":"# walnuts","buy":["walnuts",15]},
+    "peanuts": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Roasted peanuts, unsalted",
+      "note": "or raw ones, roasted with the walnuts",
+      "g": "Topping",
+      "t": "# peanuts",
+      "buy": ["peanuts",18]
+    },
+    "sesame": {"q":2,"u":"tbsp","n":"Sesame seeds","g":"Topping","t":"# sesame seeds","buy":["sesame",6]},
+    "oil": {"q":1,"u":"tbsp","n":"Neutral oil","g":"Topping","t":"# oil","buy":["oil",15]},
+    "yacai": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Yibin yacai",
+      "note": "or Tianjin preserved vegetable",
+      "g": "Topping",
+      "t": "# yacai",
+      "buy": ["yacai",4]
+    },
+    "spring": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onions, green parts only",
+      "g": "Topping",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",3]
+    },
+    "chilioil": {"q":3,"u":"tbsp","n":"Chili oil","g":"Sauce","t":"# chili oil","buy":["lgmcrispy",3],"rec":"chili-oil"},
+    "sesoil": {"q":2,"u":"tsp","n":"Toasted sesame oil","g":"Sauce","t":"# sesame oil","buy":["sesoil",10]},
+    "dark": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Sauce",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",20]
+    },
+    "soy": {"q":4,"u":"tsp","n":"Light soy sauce","g":"Sauce","t":"# light soy sauce","buy":["gfsoy",1.33]}
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "y0",
+      "t": "Preheat the oven",
+      "a": 1,
+      "w": 10,
+      "wl": "oven heating",
+      "pre": 1,
+      "temp": 120,
+      "x": "Heat the oven to 120 °C (100 °C fan)."
+    },
+    {
+      "id": "y1",
+      "t": "Roast the nuts",
+      "a": 2,
+      "w": 20,
+      "wl": "in the oven",
+      "ov": 1,
+      "rel": 1,
+      "dep": ["y0"],
+      "x": "Spread {walnuts} and {peanuts} on a baking tray and roast for 20 minutes, until crisp and fragrant."
+    },
+    {
+      "id": "y2",
+      "t": "Chop the nuts and toast the sesame",
+      "a": 6,
+      "w": 0,
+      "dep": ["y1"],
+      "x": "Chop the nuts into tiny pieces, \"like rice grains\". Toast {sesame} in a dry wok over a gentle flame for 3 to 4 minutes, until fragrant, and set aside."
+    },
+    {
+      "id": "y3",
+      "t": "Fry the yacai",
+      "a": 1,
+      "w": 0,
+      "x": "Heat {oil} in a wok over a high flame, add {yacai} and stir-fry for about half a minute, until fragrant. Set aside."
+    },
+    {
+      "id": "y4",
+      "t": "Slice the spring onions and mix the sauce",
+      "a": 3,
+      "w": 0,
+      "x": "Finely slice {spring}. Combine {chilioil}, {sesoil}, {dark} and {soy} in a small bowl."
+    },
+    {
+      "id": "y5",
+      "t": "Blanch the greens",
+      "a": 4,
+      "w": 10,
+      "wl": "water boiling",
+      "dep": ["y4"],
+      "last": 1,
+      "x": "Bring a large pot of water to a boil. Blanch {greens} briefly, refresh them under the cold tap, drain well and divide them among 4 bowls. Add 1 to 1½ tsp of {fat} to each bowl."
+    },
+    {
+      "id": "y6",
+      "t": "Cook the noodles and serve",
+      "a": 3,
+      "w": 6,
+      "wl": "noodles cooking",
+      "dep": ["y2","y3","y5"],
+      "last": 1,
+      "x": "Cook {noodles} in the same water as the packet says, drain well and divide among the bowls. Drizzle each with a quarter of the sauce, and top with a spoonful each of chopped nuts, sesame seeds, yacai and spring onion, in separate piles: the dark yacai, pale nuts and green onion make a checkerboard. Serve at once, for everyone to mix at the table."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses dried Chinese wheat noodles, ordinary light and dark soy sauce, and lard or peanut oil."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 20 minutes of roasting, the 3 to 4 minutes for the sesame and the half minute for the yacai come from the book; the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "kindling-noodles.svg"
+}

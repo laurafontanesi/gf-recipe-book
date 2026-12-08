@@ -1,0 +1,137 @@
+{
+  "id": "spicy-potatoes",
+  "short": "Spicy baby potatoes",
+  "cat": "Sides",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#C88A2E",
+  "title": "Spicy baby potatoes",
+  "status": ["ok","Tested"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Spicy Baby Potatoes",
+    "by": "Souped Up Recipes",
+    "url": "https://curatedkitchenware.com/blogs/soupeduprecipes/spicy-baby-potatoes"
+  },
+  "intro": "Boiled baby potatoes, smashed and pan-fried until golden, then tossed with garlic, onion and a spice mix of toasted cumin, Sichuan pepper, black pepper, paprika and chili.",
+  "facts": [["Base recipe","600 g potatoes, about 4 people as a side"]],
+  "ahead": ["The spice mix can be made in advance, and the potatoes boiled ahead."],
+  "equip": ["large pot","cast-iron or heavy frying pan","spice grinder or mortar"],
+  "groups": ["Potatoes","Spice mix","To fry"],
+  "I": {
+    "pot": {
+      "q": 600,
+      "u": "g",
+      "n": "Baby potatoes, in their skins",
+      "note": "or larger ones, cut into big chunks",
+      "g": "Potatoes",
+      "t": "# baby potatoes",
+      "buy": ["babypotatoes",600]
+    },
+    "cumin": {"q":1,"u":"tsp","n":"Cumin seeds","g":"Spice mix","t":"# cumin seeds","buy":["cumin",1]},
+    "sichpep": {"q":1,"u":"tsp","n":"Sichuan pepper","g":"Spice mix","t":"# Sichuan pepper","buy":["sichpep",1]},
+    "bpep": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Ground black pepper",
+      "g": "Spice mix",
+      "t": "# black pepper",
+      "buy": ["blackpepper",0.5]
+    },
+    "paprika": {"q":1,"u":"tsp","n":"Paprika","note":"for colour","g":"Spice mix","t":"# paprika","buy":["paprika",1]},
+    "chili": {
+      "q": 0.33,
+      "u": "tsp",
+      "n": "Hot chili powder or cayenne",
+      "note": "¼ to ½ tsp, to taste",
+      "g": "Spice mix",
+      "t": "# chili powder",
+      "buy": ["cayenne",0.33]
+    },
+    "sugar": {"q":0.75,"u":"tsp","n":"White sugar","g":"Spice mix","t":"# sugar","buy":["whitesugar",3]},
+    "salt": {"q":1.25,"u":"tsp","n":"Salt","note":"or to taste","g":"Spice mix","t":"# salt","buy":["salt",1.25]},
+    "oil": {"q":2,"u":"tbsp","n":"Neutral oil, to fry the potatoes","g":"To fry","t":"# oil","buy":["oil",30]},
+    "oil2": {"q":1,"u":"tbsp","n":"Neutral oil, for the garlic and onion","g":"To fry","t":"# oil","buy":["oil",15]},
+    "onion": {
+      "q": 40,
+      "u": "g",
+      "n": "Onion, finely diced",
+      "note": "½ small onion",
+      "g": "To fry",
+      "t": "# finely diced onion",
+      "buy": ["onion",40]
+    },
+    "garlic": {
+      "q": 15,
+      "u": "",
+      "n": "Garlic cloves, grated",
+      "g": "To fry",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",15]
+    },
+    "spring": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions, diced, to garnish",
+      "g": "To fry",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",2]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "q0",
+      "t": "Make the spice mix",
+      "a": 5,
+      "w": 0,
+      "x": "Toast {cumin} and {sichpep} in a dry pan until fragrant, then grind them to a fine powder with {bpep}. Mix the powder in a bowl with {paprika}, {chili}, {sugar} and {salt}."
+    },
+    {
+      "id": "q1",
+      "t": "Boil the potatoes",
+      "a": 2,
+      "w": 25,
+      "wl": "boiling",
+      "x": "Boil {pot} for 20 to 30 minutes, depending on size, until a fork passes through easily. Drain and cool them under running water."
+    },
+    {
+      "id": "q2",
+      "t": "Smash the potatoes",
+      "a": 4,
+      "w": 0,
+      "dep": ["q1"],
+      "x": "Smash each potato lightly with the handle of a knife or your fist, just to open it up. Grate {garlic} and finely dice {onion}."
+    },
+    {
+      "id": "q3",
+      "t": "Fry the potatoes",
+      "a": 4,
+      "w": 12,
+      "wl": "frying",
+      "dep": ["q2"],
+      "last": 1,
+      "x": "Heat the pan, add {oil} and fry the potatoes over a medium-high heat for 5 to 8 minutes on each side, until golden brown, in batches if needed."
+    },
+    {
+      "id": "q4",
+      "t": "Season and serve",
+      "a": 5,
+      "w": 0,
+      "dep": ["q0","q3"],
+      "last": 1,
+      "x": "Add {oil2} to the pan and stir in the garlic and onion until the onion is translucent. Return the potatoes and toss, then sprinkle in the spice mix in batches, to taste. Off the heat, taste, add more spice mix if you like, toss a few more times and garnish with {spring}."
+    }
+  ],
+  "notes": [
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 20 to 30 minutes of boiling and the 5 to 8 minutes of frying on each side come from the source; the other step times and the second spoon of oil are estimates. The source gives no servings."
+    }
+  ],
+  "history": [["1","before Dec 2026","As in the recipe","Great"]],
+  "svg": "spicy-potatoes.svg"
+}

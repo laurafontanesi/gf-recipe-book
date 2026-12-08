@@ -1,0 +1,222 @@
+{
+  "id": "daikon-slivers",
+  "short": "Daikon slivers",
+  "cat": "Starters",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#C0392B",
+  "title": "Daikon slivers in a spicy dressing",
+  "native": {"t":"凉拌萝卜丝","r":"liángbàn luóbosī","m":"\"cold-dressed radish slivers\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Daikon slivers in a spicy dressing","by":"Fuchsia Dunlop, Land of Plenty, pp. 158–159"},
+  "intro": "A rare raw dish on the Sichuan table, from a Chengdu fish restaurant: fine slivers of salted daikon under a sweet, sour and spicy dressing, mixed in at the table. Asian radishes are larger and milder than Western ones.",
+  "facts": [["Base recipe","4 to 6 people as a starter, with two or three other dishes"]],
+  "ahead": ["The slivers can be salted in advance; mix the dressing just before serving."],
+  "equip": ["cleaver, mandoline or food processor","colander","small bowl"],
+  "opts": [
+    {
+      "id": "veg",
+      "n": "Vegetable",
+      "c": [
+        {"id":"daikon","n":"Daikon"},
+        {
+          "id": "carrot",
+          "n": "Carrot",
+          "d": "Either dressing also suits carrot or other raw vegetables, cut into slivers."
+        }
+      ]
+    },
+    {
+      "id": "dr",
+      "n": "Dressing",
+      "c": [
+        {
+          "id": "chili",
+          "n": "Pickled chili and garlic",
+          "d": "Sweet and sour, with pickled chili paste, garlic, chili oil, spring onion and cilantro."
+        },
+        {
+          "id": "soy",
+          "n": "Soy and chili oil",
+          "d": "The book's alternative: soy sauce, a little black vinegar, chili oil, sesame oil and Sichuan pepper oil."
+        }
+      ]
+    }
+  ],
+  "groups": ["Vegetable","Dressing"],
+  "I": {
+    "veg": {
+      "q": 500,
+      "u": "g",
+      "n": "Daikon (white radish)",
+      "g": "Vegetable",
+      "t": "# daikon",
+      "buy": ["daikon",500],
+      "by": {"veg":{"carrot":{"n":"Carrots","t":"# carrots","buy":["carrots",500]}}}
+    },
+    "salt": {"q":1,"u":"tsp","n":"Salt","g":"Vegetable","t":"# salt","buy":["salt",1]},
+    "sugar": {
+      "q": 4,
+      "u": "tsp",
+      "n": "White sugar",
+      "g": "Dressing",
+      "t": "# sugar",
+      "buy": ["whitesugar",16],
+      "by": {"dr":{"soy":{"q":0.5,"buy":["whitesugar",2]}}}
+    },
+    "vinegar": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Black vinegar blend",
+      "g": "Dressing",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",1.33],
+      "rec": "vinegar-blend",
+      "by": {"dr":{"soy":{"q":0.5,"buy":["ricevinegar",0.17]}}}
+    },
+    "pickled": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Sichuan pickled chilies, finely chopped to a paste",
+      "g": "Dressing",
+      "t": "# pickled chili paste",
+      "buy": ["pickledchili",1],
+      "when": {"dr":"chili"}
+    },
+    "garlic": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Garlic, crushed",
+      "note": "1 to 2 tsp",
+      "g": "Dressing",
+      "t": "# crushed garlic",
+      "buy": ["garlic",2],
+      "when": {"dr":"chili"}
+    },
+    "soy": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Dressing",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",0.67],
+      "when": {"dr":"soy"}
+    },
+    "chilioil": {
+      "q": 3.5,
+      "u": "tbsp",
+      "n": "Chili oil",
+      "note": "3 to 4 tbsp, to taste; dilute with neutral oil for less heat",
+      "g": "Dressing",
+      "t": "# chili oil",
+      "buy": ["lgmcrispy",3.5],
+      "rec": "chili-oil",
+      "by": {"dr":{"soy":{"q":4,"note":"","buy":["lgmcrispy",4]}}}
+    },
+    "sesoil": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Toasted sesame oil",
+      "g": "Dressing",
+      "t": "# sesame oil",
+      "buy": ["sesoil",10],
+      "when": {"dr":"soy"}
+    },
+    "peppoil": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Sichuan pepper oil",
+      "note": "if you have it",
+      "g": "Dressing",
+      "t": "# Sichuan pepper oil",
+      "buy": ["sichpepoil",1],
+      "opt": 1,
+      "when": {"dr":"soy"}
+    },
+    "spring": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions, green parts only",
+      "g": "Dressing",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",2],
+      "when": {"dr":"chili"}
+    },
+    "cilantro": {
+      "q": 1,
+      "u": "",
+      "n": "Cilantro",
+      "note": "a handful",
+      "g": "Dressing",
+      "t": "a handful of cilantro",
+      "buy": ["cilantro",0.5],
+      "when": {"dr":"chili"}
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "d0",
+      "t": "Cut and salt the daikon",
+      "a": 10,
+      "w": 30,
+      "wl": "draining",
+      "x": "Wash and trim {veg} and cut it into very fine slivers, about 3 mm thick, with a cleaver, mandoline or food processor. Sprinkle with {salt}, mix well, and spread out in a colander for about 30 minutes, to let some of the water drain away.",
+      "by": {"veg":{"carrot":{"t":"Cut and salt the carrots"}}}
+    },
+    {
+      "id": "d1",
+      "t": "Slice the spring onions",
+      "a": 3,
+      "w": 0,
+      "when": {"dr":"chili"},
+      "x": "Very finely slice {spring}."
+    },
+    {
+      "id": "d2",
+      "t": "Mix the dressing",
+      "a": 4,
+      "w": 0,
+      "dep": ["d1"],
+      "last": 1,
+      "when": {"dr":"chili"},
+      "x": "Just before serving, stir {sugar} into {vinegar} in a small bowl until it dissolves. Add {pickled} and {garlic} and mix well, then pour in {chilioil}. Add the spring onions, then finely chop {cilantro} and stir it in."
+    },
+    {
+      "id": "d2s",
+      "t": "Mix the dressing",
+      "a": 2,
+      "w": 0,
+      "last": 1,
+      "when": {"dr":"soy"},
+      "x": "Just before serving, stir {sugar} into {soy} and {vinegar}, then add {chilioil}, {sesoil} and {peppoil}."
+    },
+    {
+      "id": "d3",
+      "t": "Dress and serve",
+      "a": 1,
+      "w": 0,
+      "dep": ["d0","d2"],
+      "last": 1,
+      "x": "Shake the slivers dry and drizzle them with the dressing. Let everyone mix the dressing in at the table.",
+      "by": {"dr":{"soy":{"dep":["d0","d2s"]}}}
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses Chinkiang or Chinese black vinegar and, for the second dressing, ordinary light soy sauce."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 30 minutes of draining come from the book; the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "daikon-slivers.svg"
+}

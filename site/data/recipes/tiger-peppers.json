@@ -1,0 +1,126 @@
+{
+  "id": "tiger-peppers",
+  "short": "Tiger-skin peppers",
+  "cat": "Sides",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#5F8B3A",
+  "title": "Tiger-skin green peppers",
+  "native": {
+    "t": "虎皮青椒",
+    "r": "hǔpí qīngjiāo",
+    "m": "\"tiger-skin green peppers\", for their wrinkled, streaky golden skins"
+  },
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Tiger-skin green peppers","by":"Fuchsia Dunlop, Land of Plenty, pp. 288–289"},
+  "intro": "Green peppers fried until blistered and streaked with gold, like a tiger's skin, then seasoned with salt and a little black vinegar to balance their soft, rich flesh. Also good cold.",
+  "facts": [["Base recipe","4 people with three other dishes"]],
+  "ahead": [],
+  "equip": ["wok","heatproof dish for the oil","serving dish"],
+  "opts": [
+    {
+      "id": "pep",
+      "n": "Peppers",
+      "c": [
+        {"id":"bell","n":"Green bell peppers"},
+        {
+          "id": "thin",
+          "n": "Thin-skinned peppers",
+          "d": "Small, thin-skinned green peppers, such as Turkish ones, closest to the mild Sichuan chilies. Green chilies sold in the West are usually far too hot."
+        }
+      ]
+    }
+  ],
+  "groups": ["Peppers","Seasoning"],
+  "I": {
+    "pep": {
+      "q": 340,
+      "u": "g",
+      "n": "Green bell peppers",
+      "g": "Peppers",
+      "t": "# green peppers",
+      "buy": ["greenpepper",340],
+      "by": {"pep":{"thin":{"n":"Thin-skinned green peppers, such as Turkish ones","buy":["turkishpepper",340]}}}
+    },
+    "oil": {
+      "q": 240,
+      "u": "ml",
+      "n": "Neutral oil",
+      "note": "most of it is poured off at the end",
+      "g": "Peppers",
+      "t": "# oil",
+      "buy": ["oil",240]
+    },
+    "salt": {
+      "q": 0.33,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "¼ to ½ tsp, to taste",
+      "g": "Seasoning",
+      "t": "salt to taste",
+      "buy": ["salt",0.33]
+    },
+    "vinegar": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Black vinegar blend",
+      "note": "1 to 2 tsp",
+      "g": "Seasoning",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",0.5],
+      "rec": "vinegar-blend"
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "k0",
+      "t": "Prepare the peppers",
+      "a": 5,
+      "w": 0,
+      "x": "Wash {pep}, quarter them and discard the seeds and stems.",
+      "by": {
+        "pep": {
+          "thin": {
+            "x": "Wash {pep}, squash them slightly with the palm of your hand or the side of a cleaver, and leave the stems on."
+          }
+        }
+      }
+    },
+    {
+      "id": "k1",
+      "t": "Fry the peppers",
+      "a": 7,
+      "w": 0,
+      "dep": ["k0"],
+      "last": 1,
+      "x": "Heat {oil} in a wok until just smoking, then add the peppers and fry over a medium heat for 5 to 6 minutes, stirring constantly and pressing the skins onto the surface of the wok. They are ready when the flesh is completely tender and the skins are streaky. Do not let the heat get too high, or they burn before they soften; turn it up at the end to colour them slightly if needed."
+    },
+    {
+      "id": "k2",
+      "t": "Season and serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["k1"],
+      "last": 1,
+      "x": "Pour most of the oil off into a heatproof dish. Sprinkle the peppers with {salt} and toss until evenly seasoned. Pile them onto a serving dish and drizzle with {vinegar}: the vinegar should be light, so do not souse them. Mix gently with chopsticks and serve."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses peanut oil and Chinkiang or Chinese black vinegar."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 5 to 6 minutes of frying come from the book; the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "tiger-peppers.svg"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sumac",
+    "s": "Spices and chilies",
+    "n": "Sumac",
+    "what": "Dried, ground sumac berries: tart and lemony.",
+    "how": "On salads, roasted vegetables, meat and eggs, for a tart, lemony note.",
+    "gn": "free",
+    "gtext": "Some brands add salt or other ingredients, or warn of traces of gluten.",
+    "c": []
+  },
+  {
+    "id": "zaatar",
+    "s": "Spices and chilies",
+    "n": "Za'atar",
+    "what": "A blend of thyme or wild za'atar, sumac, sesame and salt.",
+    "how": "On flatbread, labneh, eggs, roasted vegetables and meat.",
+    "gn": "varies",
+    "gtext": "Some blends contain wheat or roasted wheat, some warn of traces of gluten, and some are labelled gluten-free.",
+    "c": []
+  },
+  {
+    "id": "wheat-grains",
+    "s": "Other",
+    "n": "Bulgur, freekeh, couscous and maftoul",
+    "what": "Wheat: cracked (bulgur), young and roasted (freekeh), or rolled into small pellets (couscous, maftoul).",
+    "gn": "contains",
+    "gtext": "All four are wheat.",
+    "sub": "Quinoa, buckwheat, millet or rice.",
+    "c": []
+  }
+]

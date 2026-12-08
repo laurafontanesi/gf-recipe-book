@@ -1,0 +1,255 @@
+{
+  "id": "chicken-balls-soup",
+  "short": "Chicken balls in clear soup",
+  "cat": "Soups",
+  "cuisine": "Chinese",
+  "main": ["Chicken","Pork"],
+  "col": "#B8A86A",
+  "title": "Chicken balls in clear soup",
+  "native": {"t":"清汤鸡圆","r":"qīngtāng jīyuán","m":"\"clear-soup chicken balls\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Chicken balls in clear soup","by":"Fuchsia Dunlop, Land of Plenty, pp. 335–337"},
+  "intro": "A Sichuan banquet soup: very smooth, pale chicken balls and a few green leaves in clear stock. The balls are chicken breast, egg white and a little cornstarch, made here in a food processor rather than with the traditional cleaver.",
+  "facts": [["Base recipe","4 to 6 people as a starter, or 6 as the soup at the end of a Sichuan meal"]],
+  "ahead": [
+    "The balls can be cooked in advance, kept in cold water in the fridge, and reheated in the soup; they also freeze very well."
+  ],
+  "equip": ["food processor","large mixing bowl","2 pots","slotted spoon","deep serving bowl"],
+  "opts": [
+    {
+      "id": "v",
+      "n": "Version",
+      "c": [
+        {
+          "id": "chicken",
+          "n": "Chicken balls",
+          "d": "The banquet soup, with balls of chicken breast and egg white."
+        },
+        {
+          "id": "pork",
+          "n": "Pork meatball soup",
+          "d": "丸子汤 (wánzi tāng), the everyday soup: pork with whole egg and ginger, cooked in the stock, with more vegetables."
+        }
+      ]
+    }
+  ],
+  "groups": ["Balls","Soup"],
+  "I": {
+    "chicken": {
+      "q": 225,
+      "u": "g",
+      "n": "Chicken breasts, boneless and skinless",
+      "note": "2",
+      "g": "Balls",
+      "t": "# chicken breast",
+      "buy": ["chickenbreast",225],
+      "when": {"v":"chicken"}
+    },
+    "pork": {"q":225,"u":"g","n":"Minced pork","g":"Balls","t":"# minced pork","buy":["pork",225],"when":{"v":"pork"}},
+    "whites": {
+      "q": 120,
+      "u": "ml",
+      "n": "Egg whites",
+      "note": "3 to 4",
+      "g": "Balls",
+      "t": "# egg whites",
+      "buy": ["eggs",3.5],
+      "when": {"v":"chicken"}
+    },
+    "egg": {
+      "q": 1,
+      "u": "",
+      "n": "Eggs",
+      "note": "1 to 2",
+      "g": "Balls",
+      "t": "# egg|# eggs",
+      "buy": ["eggs",1],
+      "when": {"v":"pork"}
+    },
+    "ginger": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Fresh ginger, finely chopped",
+      "g": "Balls",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",5],
+      "when": {"v":"pork"}
+    },
+    "fat": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Lard, or chicken fat",
+      "g": "Balls",
+      "t": "# lard or chicken fat",
+      "buy": ["lard",3],
+      "when": {"v":"chicken"}
+    },
+    "bsalt": {"q":0.33,"u":"tsp","n":"Salt","note":"¼ to ½ tsp","g":"Balls","t":"# salt","buy":["salt",0.33]},
+    "starch": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Cornstarch (Maizena), mixed with 2 to 3 tsp cold water",
+      "g": "Balls",
+      "t": "# cornstarch mixed with 2 to 3 tsp cold water",
+      "buy": ["cornstarch",12]
+    },
+    "stock": {
+      "q": 1100,
+      "u": "ml",
+      "n": "Chicken stock",
+      "note": "clear; 1 to 1.2 l",
+      "g": "Soup",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",1100]
+    },
+    "greens": {
+      "q": 100,
+      "u": "g",
+      "n": "Pak choi or napa cabbage leaves",
+      "note": "a handful",
+      "g": "Soup",
+      "t": "# green leaves",
+      "buy": ["pakchoi",100]
+    },
+    "salt": {"q":0.5,"u":"tsp","n":"Salt","note":"to taste","g":"Soup","t":"salt","buy":["salt",0.5]},
+    "pepper": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Ground white pepper",
+      "note": "to taste",
+      "g": "Soup",
+      "t": "white pepper",
+      "buy": ["whitepepper",0.25]
+    },
+    "spring": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions, green parts, sliced",
+      "g": "Soup",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",2],
+      "when": {"v":"pork"}
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "b0",
+      "t": "Make the chicken paste",
+      "a": 6,
+      "w": 0,
+      "when": {"v":"chicken"},
+      "x": "Remove and discard the large tendons and any visible fat from {chicken}. Put the meat into a food processor with 60 ml of {stock} and whizz to a really smooth paste."
+    },
+    {
+      "id": "b0p",
+      "t": "Make the pork paste",
+      "a": 4,
+      "w": 0,
+      "when": {"v":"pork"},
+      "x": "Whizz {pork} with 60 ml of {stock} and {ginger} to a smooth paste."
+    },
+    {
+      "id": "b1",
+      "t": "Beat in the egg white",
+      "a": 10,
+      "w": 0,
+      "dep": ["b0"],
+      "when": {"v":"chicken"},
+      "x": "Transfer the paste to a mixing bowl and add {whites} in several stages, mixing in one direction and stirring each batch in thoroughly before adding the next; your fingers, spread like a whisk, work best. Then add {fat} and {bsalt}, still stirring in one direction. Finally add {starch} and stir for 3 to 5 minutes more, until the mixture has stiffened slightly, like cake batter."
+    },
+    {
+      "id": "b1p",
+      "t": "Mix in the egg",
+      "a": 6,
+      "w": 0,
+      "dep": ["b0p"],
+      "when": {"v":"pork"},
+      "x": "Transfer the paste to a mixing bowl and stir in {egg}, {bsalt} and then {starch}, always in one direction, until the mixture has stiffened slightly."
+    },
+    {
+      "id": "b2",
+      "t": "Blanch the greens",
+      "a": 3,
+      "w": 0,
+      "x": "Blanch {greens} in a little boiling water, then refresh them in cold water to keep their colour."
+    },
+    {
+      "id": "b3",
+      "t": "Heat the water and the stock",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "when": {"v":"chicken"},
+      "x": "Bring a large pot of clean water to a boil, and heat the remaining stock in another."
+    },
+    {
+      "id": "b3p",
+      "t": "Heat the stock",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "when": {"v":"pork"},
+      "x": "Bring the remaining stock to a boil."
+    },
+    {
+      "id": "b4",
+      "t": "Shape and poach the balls",
+      "a": 12,
+      "w": 0,
+      "dep": ["b1","b2","b3"],
+      "last": 1,
+      "when": {"v":"chicken"},
+      "x": "Dip the greens in the hot stock for a few seconds and lay them in a deep serving bowl; leave the stock to simmer gently. Turn the water down to a gentle simmer. Take a small handful of paste in one hand and make a gentle fist, thumb side up; squeeze the paste up through the hole between thumb and index finger into a blob the size of a cherry tomato. Scoop it off with your other hand, palm up, and drop it very gently into the water, holding your hand close to the surface so it keeps its shape. Poach the balls in two or three batches for about 3 minutes, until just cooked, and lift them into the serving bowl with a slotted spoon."
+    },
+    {
+      "id": "b4p",
+      "t": "Shape and cook the meatballs",
+      "a": 12,
+      "w": 0,
+      "dep": ["b1p","b2","b3p"],
+      "last": 1,
+      "when": {"v":"pork"},
+      "x": "Shape the paste into balls the size of a cherry tomato as for chicken balls, squeezing it up between thumb and index finger, and drop them gently into the simmering stock. Cook them in the stock, skimming off any scum that rises, for about 3 minutes, until just cooked. Lay the greens in a deep serving bowl."
+    },
+    {
+      "id": "b5",
+      "t": "Season and serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["b4"],
+      "last": 1,
+      "x": "Season the stock with {salt} and {pepper}, pour it over the balls and greens, and serve at once.",
+      "by": {
+        "v": {
+          "pork": {
+            "dep": ["b4p"],
+            "x": "Season the soup with {salt} and {pepper}, pour it gently into the serving bowl and scatter with {spring}."
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "tip",
+      "t": "The traditional paste, by hand",
+      "d": "Sichuan chefs beat the chicken with the back of a cleaver (or two) until pulpy, removing every bit of tendon, then smear it flat with the blade. It takes time, but gives the smoothest paste."
+    },
+    {
+      "k": "tip",
+      "t": "More vegetables for the meatball soup",
+      "d": "Pea shoots, soaked lily buds, soaked cloud ear mushrooms or sliced tomatoes also suit the pork version."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 3 to 5 minutes of stirring and the 3 minutes of poaching come from the book; the other step times, the amount of greens and the ginger and cooking of the pork version are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "chicken-balls-soup.svg"
+}

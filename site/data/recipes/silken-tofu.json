@@ -1,0 +1,137 @@
+{
+  "id": "silken-tofu",
+  "short": "Silken tofu",
+  "cat": "Sides",
+  "cuisine": "Chinese",
+  "main": ["Tofu"],
+  "col": "#B7893A",
+  "title": "Sour-and-hot silken tofu",
+  "native": {"t":"豆花","r":"dòuhuā","m":"\"tofu flowers\": silken tofu, also called tofu brain"},
+  "status": ["new","To test"],
+  "base": 2,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Hot and sour, vegetarian mapo and in spicy sauce: Fuchsia Dunlop's tofu recipes",
+    "by": "Fuchsia Dunlop, The Guardian, 14 September 2026"
+  },
+  "intro": "Warm silken tofu under a smooth sauce of sesame, vinegar and chili oil, with preserved vegetables, spring onion and something crunchy: a gentle Sichuan-style breakfast.",
+  "facts": [["Base recipe","1 or 2 people"]],
+  "ahead": ["Make the chili oil and the black vinegar blend in advance if you do not have them."],
+  "equip": ["saucepan","slotted spoon"],
+  "groups": ["Tofu","Sauce","Toppings"],
+  "I": {
+    "tofu": {"q":300,"u":"g","n":"Silken tofu","g":"Tofu","t":"# silken tofu","buy":["silkentofu",300]},
+    "sesame": {"q":2,"u":"tsp","n":"Chinese sesame paste","g":"Sauce","t":"# sesame paste","buy":["sesamepaste",0.67]},
+    "vinegar": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Black vinegar blend",
+      "note": "or rice vinegar",
+      "g": "Sauce",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",0.33],
+      "rec": "vinegar-blend"
+    },
+    "soy": {"q":2,"u":"tsp","n":"Light soy sauce","g":"Sauce","t":"# light soy sauce","buy":["gfsoy",0.67]},
+    "sugar": {"q":1,"u":"tsp","n":"White sugar","g":"Sauce","t":"# white sugar","buy":["whitesugar",4]},
+    "chilioil": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Chili oil",
+      "g": "Sauce",
+      "t": "# chili oil",
+      "buy": ["lgmcrispy",1.5],
+      "rec": "chili-oil"
+    },
+    "sediment": {
+      "q": 0.75,
+      "u": "tbsp",
+      "n": "Chili sediment from the chili oil jar",
+      "note": "½ to 1 tbsp",
+      "g": "Sauce",
+      "t": "# chili sediment",
+      "rec": "chili-oil"
+    },
+    "pepoil": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Sichuan pepper oil, red or green",
+      "g": "Sauce",
+      "t": "# Sichuan pepper oil",
+      "buy": ["sichpepoil",0.5]
+    },
+    "zhacai": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Preserved mustard stem (zhacai), finely chopped",
+      "note": "or yacai",
+      "g": "Toppings",
+      "t": "# finely chopped zhacai",
+      "buy": ["zhacai",2]
+    },
+    "spring": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Spring onion greens, finely sliced",
+      "note": "from 1 or 2 spring onions",
+      "g": "Toppings",
+      "t": "# sliced spring onion greens",
+      "buy": ["springonion",1]
+    },
+    "crunch": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Roasted peanuts, or Bombay mix labelled gluten-free",
+      "note": "a small handful",
+      "g": "Toppings",
+      "t": "# roasted peanuts",
+      "buy": ["peanuts",18]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {"id":"s0","t":"Boil water","a":1,"w":6,"wl":"heating","x":"Bring a saucepan of water to a boil."},
+    {
+      "id": "s1",
+      "t": "Mix the sauce",
+      "a": 4,
+      "w": 0,
+      "x": "Smooth {sesame} in a small bowl with the back of a spoon. Gradually stir in {vinegar} and {soy} to make a satiny emulsion, then add {sugar}. Stir in {chilioil} with {sediment}, and {pepoil}."
+    },
+    {"id":"s2","t":"Prepare the toppings","a":3,"w":0,"x":"Finely chop {zhacai} and finely slice {spring}."},
+    {
+      "id": "s3",
+      "t": "Heat the tofu",
+      "a": 1,
+      "w": 4,
+      "wl": "simmering",
+      "dep": ["s0"],
+      "last": 1,
+      "x": "Tip {tofu} into the boiling water and simmer gently for a few minutes, until heated through. Gently break it into large, cloud-like clumps, but do not stir or it will disintegrate."
+    },
+    {
+      "id": "s4",
+      "t": "Assemble",
+      "a": 2,
+      "w": 0,
+      "dep": ["s1","s2","s3"],
+      "last": 1,
+      "x": "Gently lift the tofu from the water into a bowl. Pour the sauce over the top, then sprinkle with the preserved vegetable, spring onion greens and {crunch}. Mix well before eating."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses Chinkiang vinegar and light soy sauce, and Bombay mix in place of the traditional deep-fried soybeans and noodles. Many Bombay mixes say they may contain wheat or gluten, so roasted peanuts are used here unless the pack is labelled gluten-free."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The step times are estimates; the source gives 10 minutes' preparation and 5 minutes' cooking."
+    }
+  ],
+  "history": null,
+  "svg": "silken-tofu.svg"
+}

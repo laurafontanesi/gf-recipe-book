@@ -1,0 +1,6 @@
+[
+  {"id":"vegetarian","n":"Vegetarian","no":["meat","fish"]},
+  {"id":"vegan","n":"Vegan","no":["meat","fish","dairy","egg","honey"]},
+  {"id":"dairy-free","n":"Dairy-free","no":["dairy"]},
+  {"id":"nut-free","n":"Nut-free","no":["nuts"]}
+]

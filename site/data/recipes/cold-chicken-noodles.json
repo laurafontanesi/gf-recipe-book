@@ -1,0 +1,174 @@
+{
+  "id": "cold-chicken-noodles",
+  "short": "Cold chicken noodles",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Noodles","Chicken"],
+  "col": "#C0502E",
+  "title": "Spicy cold noodles with chicken slivers",
+  "native": {"t":"鸡丝凉面","r":"jīsī liángmiàn","m":"\"chicken-sliver cold noodles\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Spicy cold noodles with chicken slivers","by":"Fuchsia Dunlop, Land of Plenty, pp. 95–97"},
+  "intro": "Simple and very Sichuanese: cold noodles over blanched bean sprouts, with slivers of cooked chicken and a sauce of sesame paste, soy, black vinegar, garlic, Sichuan pepper and chili oil, tossed at the table. Leave out the chicken for a vegetarian version.",
+  "facts": [["Base recipe","4 people as a snack, or 2 to 3 as a main lunch dish"]],
+  "ahead": ["Use leftover chicken, or poach a small chicken breast in advance and let it cool."],
+  "equip": ["large pot","colander","rolling pin","serving bowl, or 4 small ones"],
+  "groups": ["Noodles","Seasonings","To finish"],
+  "I": {
+    "noodles": {
+      "q": 150,
+      "u": "g",
+      "n": "Gluten-free noodles",
+      "note": "dried, about as much as 225 g fresh; a little thicker than spaghetti",
+      "g": "Noodles",
+      "t": "# gluten-free noodles",
+      "buy": ["noodles",150]
+    },
+    "oil": {"q":1.5,"u":"tbsp","n":"Neutral oil","g":"Noodles","t":"# oil","buy":["oil",23]},
+    "sprouts": {"q":85,"u":"g","n":"Bean sprouts","g":"Noodles","t":"# bean sprouts","buy":["sprouts",85]},
+    "chicken": {
+      "q": 150,
+      "u": "g",
+      "n": "Chicken breast, cooked",
+      "note": "1 small, or leftover chicken",
+      "g": "To finish",
+      "t": "# cooked chicken breast",
+      "buy": ["chickenbreast",150],
+      "opt": 1
+    },
+    "spring": {
+      "q": 4,
+      "u": "",
+      "n": "Spring onions, white and green parts, thinly sliced",
+      "g": "To finish",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",4]
+    },
+    "seeds": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Toasted sesame seeds",
+      "g": "To finish",
+      "t": "# toasted sesame seeds",
+      "buy": ["sesame",3],
+      "opt": 1
+    },
+    "paste": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Chinese sesame paste, thinned with 1 tbsp water",
+      "g": "Seasonings",
+      "t": "# sesame paste thinned with 1 tbsp water",
+      "buy": ["sesamepaste",2]
+    },
+    "dark": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Seasonings",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",23]
+    },
+    "soy": {"q":1.5,"u":"tsp","n":"Light soy sauce","g":"Seasonings","t":"# light soy sauce","buy":["gfsoy",0.5]},
+    "vinegar": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Black vinegar blend",
+      "g": "Seasonings",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",1.5],
+      "rec": "vinegar-blend"
+    },
+    "sugar": {"q":1,"u":"tbsp","n":"White sugar","g":"Seasonings","t":"# sugar","buy":["whitesugar",12]},
+    "garlic": {
+      "q": 2.5,
+      "u": "",
+      "n": "Garlic cloves, crushed",
+      "note": "2 to 3",
+      "g": "Seasonings",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",2.5]
+    },
+    "pepper": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Ground roasted Sichuan pepper",
+      "g": "Seasonings",
+      "t": "# ground roasted Sichuan pepper",
+      "buy": ["sichpep",0.5],
+      "rec": "sichuan-pepper"
+    },
+    "chilioil": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Chili oil with its chili flakes",
+      "note": "2 to 3 tbsp",
+      "g": "Seasonings",
+      "t": "# chili oil with its flakes",
+      "buy": ["lgmcrispy",2.5],
+      "rec": "chili-oil"
+    },
+    "sesoil": {"q":1,"u":"tbsp","n":"Toasted sesame oil","g":"Seasonings","t":"# sesame oil","buy":["sesoil",15]}
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "c0",
+      "t": "Cook and cool the noodles",
+      "a": 4,
+      "w": 8,
+      "wl": "noodles cooking",
+      "x": "Cook {noodles} in plenty of boiling water until just al dente; do not overcook them. Rinse them with hot water from the kettle, shake them in a colander, and quickly spread them out to dry. Sprinkle with {oil} and mix it in with chopsticks, so the noodles do not stick together."
+    },
+    {
+      "id": "c1",
+      "t": "Blanch the bean sprouts",
+      "a": 3,
+      "w": 0,
+      "x": "Blanch {sprouts} for a few seconds in boiling water, then refresh them in cold water and drain well."
+    },
+    {
+      "id": "c2",
+      "t": "Sliver the chicken",
+      "a": 4,
+      "w": 0,
+      "x": "Squash {chicken} slightly or whack it with a rolling pin to loosen the fibres, then tear or cut it into slivers about 5 mm thick. Thinly slice {spring}."
+    },
+    {
+      "id": "c3",
+      "t": "Assemble",
+      "a": 3,
+      "w": 15,
+      "wl": "cooling",
+      "dep": ["c0","c1","c2"],
+      "x": "When the noodles and bean sprouts are completely cold, lay the bean sprouts in the bottom of the serving bowl or bowls and add the noodles."
+    },
+    {
+      "id": "c4",
+      "t": "Season and serve",
+      "a": 3,
+      "w": 0,
+      "dep": ["c3"],
+      "last": 1,
+      "x": "Combine {paste}, {dark}, {soy}, {vinegar}, {sugar}, {garlic}, {pepper}, {chilioil} and {sesoil} in a bowl and pour over the noodles, or scatter them over one by one. Top with a small pile of chicken slivers, the spring onions and {seeds}, and let everyone toss it all together at the table."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses fresh Shanghai-style wheat or egg noodles, ordinary light and dark soy sauce, and Chinkiang or Chinese black vinegar."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The book gives no times; the step times, the cooling and the weight of dried noodles are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "cold-chicken-noodles.svg"
+}

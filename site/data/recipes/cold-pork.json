@@ -1,0 +1,248 @@
+{
+  "id": "cold-pork",
+  "short": "Cold pork, garlicky sauce",
+  "cat": "Starters",
+  "cuisine": "Chinese",
+  "main": ["Pork"],
+  "col": "#9A4A32",
+  "title": "Cold pork in hot and garlicky sauce",
+  "native": {"t":"蒜泥白肉","r":"suànní báiròu","m":"\"garlic-paste white meat\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Cold pork in hot and garlicky sauce","by":"Fuchsia Dunlop, Land of Plenty, pp. 146–148"},
+  "intro": "Poached pork, sliced thin and served cold over blanched bean sprouts, with a dark dressing that is sweet, hot and full of raw garlic.",
+  "facts": [["Base recipe","4 people as a starter, with one other dish"]],
+  "ahead": [
+    "Make the sweet aromatic soy sauce in advance if you do not have it.",
+    "The pork can be cooked a day ahead and kept in the fridge."
+  ],
+  "by": {"sauce":{"quick":{"ahead":["The pork can be cooked a day ahead and kept in the fridge."]}}},
+  "equip": ["pot that holds the pork","skewer","small bowl","serving dish"],
+  "groups": ["Pork","Bean sprouts","Sauce","To garnish"],
+  "opts": [
+    {
+      "id": "cut",
+      "n": "Which pork?",
+      "c": [
+        {"id":"lean","n":"Lean tenderloin","d":"The cut in the book's ingredient list."},
+        {
+          "id": "fatty",
+          "n": "Half fat, half lean",
+          "d": "Skin-on pork shoulder (pork butt), the cut Sichuanese cooks choose and the most delicious version."
+        }
+      ]
+    },
+    {
+      "id": "sauce",
+      "n": "Sauce",
+      "c": [
+        {"id":"sweet","n":"Sweet aromatic soy","d":"With the homemade sweet aromatic soy sauce."},
+        {"id":"quick","n":"Instant","d":"Light soy sauce and sugar in its place: nothing to make in advance."}
+      ]
+    }
+  ],
+  "I": {
+    "pork": {
+      "q": 500,
+      "u": "g",
+      "n": "Pork tenderloin, in one piece",
+      "g": "Pork",
+      "t": "# pork tenderloin",
+      "buy": ["porkloin",500],
+      "by": {
+        "cut": {
+          "fatty": {
+            "n": "Skin-on pork shoulder, half fat and half lean, in one piece",
+            "t": "# skin-on pork",
+            "buy": ["porkshoulder",500]
+          }
+        }
+      }
+    },
+    "ginger": {"q":20,"u":"g","n":"Fresh ginger","note":"a 4 cm piece","g":"Pork","t":"# ginger","buy":["ginger",20]},
+    "spring": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions",
+      "note": "the whites to cook the pork, the greens to garnish",
+      "g": "Pork",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",2]
+    },
+    "sprouts": {"q":225,"u":"g","n":"Bean sprouts","g":"Bean sprouts","t":"# bean sprouts","buy":["sprouts",225],"opt":1},
+    "sweetsoy": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Sweet aromatic soy sauce",
+      "g": "Sauce",
+      "t": "# sweet aromatic soy sauce",
+      "rec": "sweet-soy",
+      "when": {"sauce":"sweet"}
+    },
+    "qsoy": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Sauce",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",4],
+      "when": {"sauce":"quick"}
+    },
+    "qsugar": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "White sugar",
+      "g": "Sauce",
+      "t": "# white sugar",
+      "buy": ["whitesugar",25],
+      "when": {"sauce":"quick"}
+    },
+    "chilioil": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Chili oil",
+      "note": "2 to 4 tbsp, to taste",
+      "g": "Sauce",
+      "t": "# chili oil",
+      "buy": ["lgmcrispy",3],
+      "rec": "chili-oil"
+    },
+    "sesoil": {"q":2,"u":"tsp","n":"Toasted sesame oil","g":"Sauce","t":"# sesame oil","buy":["sesoil",10]},
+    "garlic": {
+      "q": 2.5,
+      "u": "tsp",
+      "n": "Garlic, crushed",
+      "note": "2 to 3 tsp, about 3 cloves",
+      "g": "Sauce",
+      "t": "# crushed garlic",
+      "buy": ["garlic",3]
+    },
+    "cilantro": {
+      "q": 1,
+      "u": "",
+      "n": "Cilantro, chopped",
+      "note": "a small handful, in place of the spring onion greens",
+      "g": "To garnish",
+      "t": "chopped cilantro",
+      "buy": ["cilantro",0.5],
+      "opt": 1
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "c0",
+      "t": "Prepare the aromatics",
+      "a": 2,
+      "w": 0,
+      "x": "Crush {ginger} slightly with the side of a cleaver or a heavy object. Separate the whites of {spring} from the greens, and slice the greens finely for the garnish."
+    },
+    {
+      "id": "c1",
+      "t": "Boil the water",
+      "a": 1,
+      "w": 10,
+      "wl": "water boiling",
+      "x": "Bring enough water to cover the pork to a fierce boil in a pot."
+    },
+    {
+      "id": "c2",
+      "t": "Poach the pork",
+      "a": 3,
+      "w": 30,
+      "wl": "simmering",
+      "dep": ["c0","c1"],
+      "x": "Add {pork} and skim the surface after a few seconds. Add the ginger and the spring onion whites, bring back to the boil, then turn the heat down and simmer for about 30 minutes, until just cooked: when a skewer pushed into the thickest part brings out no pink juices, it is ready.",
+      "by": {
+        "cut": {
+          "fatty": {
+            "w": 50,
+            "x": "Add {pork} and skim the surface after a few seconds. Add the ginger and the spring onion whites, bring back to the boil, then turn the heat down and simmer for 45 minutes to 1 hour, until just cooked: when a skewer pushed into the thickest part brings out no pink juices, it is ready."
+          }
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "t": "Cool and chill the pork",
+      "a": 2,
+      "w": 90,
+      "wl": "cooling and chilling",
+      "dep": ["c2"],
+      "x": "Put the pork in a bowl (skin side down, if it has skin), cover it with some of the cooking liquid and leave it to cool, then refrigerate it until needed: chilling firms the meat so it slices without falling apart. Keep the rest of the liquid as stock if you wish."
+    },
+    {
+      "id": "c4",
+      "t": "Mix the sauce",
+      "a": 2,
+      "w": 0,
+      "x": "Mix {sweetsoy}, {chilioil} and {sesoil} in a small bowl. Keep the garlic for the last minute.",
+      "by": {
+        "sauce": {
+          "quick": {
+            "a": 3,
+            "x": "Stir {qsugar} into {qsoy} until it dissolves, then add {chilioil} and {sesoil}. Keep the garlic for the last minute."
+          }
+        }
+      }
+    },
+    {
+      "id": "c5",
+      "t": "Slice the pork",
+      "a": 8,
+      "w": 0,
+      "dep": ["c3"],
+      "x": "Cut the pork as thinly and evenly as possible into large slices, about 5 by 10 cm.",
+      "by": {
+        "cut": {
+          "fatty": {
+            "x": "Cut the pork as thinly and evenly as possible into large slices, about 5 by 10 cm, each with a mixture of fat and lean."
+          }
+        }
+      }
+    },
+    {
+      "id": "c6",
+      "t": "Boil water for the bean sprouts",
+      "a": 1,
+      "w": 8,
+      "wl": "water boiling",
+      "last": 1,
+      "x": "Shortly before serving, bring plenty of water to the boil."
+    },
+    {
+      "id": "c7",
+      "t": "Blanch the bean sprouts",
+      "a": 3,
+      "w": 0,
+      "dep": ["c6"],
+      "last": 1,
+      "x": "Blanch {sprouts} for about 20 seconds, rinse them in cold water and drain them well."
+    },
+    {
+      "id": "c8",
+      "t": "Arrange and dress",
+      "a": 3,
+      "w": 0,
+      "dep": ["c4","c5","c7"],
+      "last": 1,
+      "x": "Pile the bean sprouts on a serving dish and lay the pork slices on top. Stir {garlic} into the sauce, drizzle it over the pork and garnish with the spring onion greens or {cilantro}."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "The instant sauce in the book uses ordinary light soy sauce."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The book gives 30 minutes to 1 hour of simmering, by thickness, and 20 seconds for the bean sprouts; the split of that range between the two cuts, the 1½ hours of cooling and chilling and the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "cold-pork.svg"
+}

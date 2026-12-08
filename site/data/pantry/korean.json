@@ -1,0 +1,40 @@
+[
+  {
+    "id": "gochujang",
+    "s": "Sauces and pastes",
+    "n": "Gochujang",
+    "native": {"t":"고추장","r":"gochujang"},
+    "what": "Korean fermented chili paste made with rice and soybeans: sweet, savoury and spicy.",
+    "gn": "varies",
+    "gtext": "Traditional and many commercial versions are made with barley malt or wheat (Beyond Celiac, Celiac.com).",
+    "brands": [
+      {
+        "n": "Sempio Gochujang (샘표 고추장), 250 g",
+        "gf": "cert",
+        "why": "Also vegan.",
+        "shops": [{"t":"YumiHana, near Zurich HB","url":"https://share.google/nXOjxSCzrFo08KvWg"}]
+      }
+    ],
+    "c": []
+  },
+  {
+    "id": "kimchi",
+    "s": "Other",
+    "n": "Kimchi",
+    "native": {"t":"김치","r":"gimchi"},
+    "what": "Fermented napa cabbage (or other vegetables) with chili, garlic and ginger: sour, spicy and crunchy.",
+    "gn": "varies",
+    "gtext": "Some kimchi is made with soy sauce, fish sauce or a wheat flour paste; others use rice flour (Celiac.com).",
+    "brands": [
+      {
+        "gf": "listed",
+        "why": "Gluten-free kimchi is sold at both shops below; check each jar.",
+        "shops": [
+          {"t":"YumiHana, near Zurich HB","url":"https://share.google/nXOjxSCzrFo08KvWg"},
+          {"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}
+        ]
+      }
+    ],
+    "c": ["kimchi"]
+  }
+]

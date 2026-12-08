@@ -1,0 +1,109 @@
+{
+  "id": "vinegar-blend",
+  "short": "Black vinegar blend",
+  "cat": "Sauces and condiments",
+  "cuisine": "Chinese",
+  "main": [],
+  "col": "#4A2A2A",
+  "title": "Black vinegar blend",
+  "native": {"t":"香醋","r":"xiāngcù","m":"\"fragrant vinegar\": Chinese black vinegar, which this blend replaces"},
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 1,
+  "yu": ["batch (about 4 tbsp)","batches (about 4 tbsp each)"],
+  "opts": [
+    {
+      "id": "style",
+      "n": "Which blend?",
+      "c": [
+        {
+          "id": "blend",
+          "n": "Rounded",
+          "d": "Rice vinegar and balsamic, with a little soy sauce and sugar for depth."
+        },
+        {
+          "id": "simple",
+          "n": "Simple",
+          "d": "Balsamic and rice vinegar in equal parts, as The Gluten Guide suggests."
+        }
+      ]
+    }
+  ],
+  "by": {
+    "style": {
+      "simple": {
+        "source": {
+          "t": "Is black vinegar gluten free?",
+          "by": "The Gluten Guide",
+          "url": "https://gluten.guide/post/black-vinegar-gf/"
+        }
+      }
+    }
+  },
+  "intro": "A gluten-free stand-in for Chinkiang and other Chinese black vinegars, for dressings and dipping sauces.",
+  "facts": [["Makes","about 4 tbsp"],["Keeps","for months, in a closed jar"]],
+  "ahead": [],
+  "equip": ["small jar"],
+  "groups": ["Blend"],
+  "I": {
+    "rice": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Rice kurozu (米黒酢) or plain rice vinegar",
+      "g": "Blend",
+      "t": "# rice vinegar",
+      "buy": ["ricevinegar",3],
+      "by": {"style":{"simple":{"q":2}}}
+    },
+    "balsamic": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Aceto balsamico di Modena",
+      "g": "Blend",
+      "t": "# balsamic vinegar",
+      "buy": ["balsamic",1],
+      "by": {"style":{"simple":{"q":2,"buy":["balsamic",2]}}}
+    },
+    "soy": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Blend",
+      "t": "# soy sauce",
+      "buy": ["gfsoy",0.33],
+      "when": {"style":"blend"}
+    },
+    "sugar": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Brown sugar",
+      "note": "a pinch",
+      "g": "Blend",
+      "t": "a pinch of brown sugar",
+      "buy": ["sugar",1],
+      "when": {"style":"blend"}
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "v0",
+      "t": "Mix and taste",
+      "a": 3,
+      "w": 0,
+      "x": "Stir {rice}, {balsamic}, {soy} and {sugar} until the sugar dissolves. Taste: add balsamic for depth or rice vinegar for sharpness.",
+      "by": {"style":{"simple":{"x":"Stir {balsamic} and {rice} together."}}}
+    }
+  ],
+  "notes": [
+    {
+      "k": "warning",
+      "t": "Chinese black vinegar and gluten",
+      "d": "Chinese black vinegars are made with wheat or wheat bran: Fuchsia Dunlop notes that even Baoning, Sichuan's finest, is made from wheat bran and rice."
+    },
+    {"k":"tip","t":"How to use it","d":"Use it wherever a recipe asks for Chinkiang or black vinegar."},
+    {"k":"estimate","t":"Untested blend","d":"The rounded blend is untested; taste and adjust."}
+  ],
+  "history": [["1","7 Dec 2026","Rounded blend and the simple 1:1 version","Not yet tested"]],
+  "svg": "vinegar-blend.svg"
+}

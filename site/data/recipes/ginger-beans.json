@@ -1,0 +1,135 @@
+{
+  "id": "ginger-beans",
+  "short": "Green beans in ginger sauce",
+  "cat": "Starters",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#7A9A3A",
+  "title": "Green beans in ginger sauce",
+  "native": {"t":"姜汁豇豆","r":"jiāngzhī jiāngdòu","m":"\"ginger-juice yard-long beans\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Haricots verts in ginger sauce","by":"Fuchsia Dunlop, Land of Plenty, pp. 150–151"},
+  "intro": "Crisp-tender beans in a light dressing of finely chopped ginger, stock, a little black vinegar and sesame oil. Sichuan cooks use yard-long beans; haricots verts or green beans work just as well. The dressing also suits snow peas, spinach or cold chicken.",
+  "facts": [["Base recipe","4 people as a starter with one other dish"]],
+  "ahead": ["The beans can be blanched and the sauce mixed in advance; pour the sauce over just before serving."],
+  "equip": ["large pot","colander","small bowl","serving dish"],
+  "opts": [
+    {
+      "id": "stock",
+      "n": "Sauce base",
+      "c": [
+        {"id":"stock","n":"Chicken stock"},
+        {"id":"water","n":"Water","d":"Vegetarian, at the expense of subtler flavours."}
+      ]
+    }
+  ],
+  "groups": ["Beans","Sauce"],
+  "I": {
+    "beans": {
+      "q": 500,
+      "u": "g",
+      "n": "Green beans",
+      "note": "or haricots verts or yard-long beans",
+      "g": "Beans",
+      "t": "# green beans",
+      "buy": ["greenbeans",500]
+    },
+    "wsalt": {"q":1,"u":"tbsp","n":"Salt, for the blanching water","g":"Beans","t":"# salt","buy":["salt",3]},
+    "ginger": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Fresh ginger, very finely chopped",
+      "note": "about 15 g",
+      "g": "Sauce",
+      "t": "# very finely chopped ginger",
+      "buy": ["ginger",15]
+    },
+    "stock": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Chicken stock",
+      "g": "Sauce",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",45],
+      "when": {"stock":"stock"}
+    },
+    "water": {"q":3,"u":"tbsp","n":"Water","g":"Sauce","t":"# water","when":{"stock":"water"}},
+    "vinegar": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Black vinegar blend",
+      "g": "Sauce",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",0.67],
+      "rec": "vinegar-blend"
+    },
+    "salt": {"q":0.25,"u":"tsp","n":"Salt","note":"to taste","g":"Sauce","t":"salt to taste","buy":["salt",0.25]},
+    "sesoil": {"q":4,"u":"tsp","n":"Toasted sesame oil","g":"Sauce","t":"# sesame oil","buy":["sesoil",20]}
+  },
+  "scaleNote": "",
+  "steps": [
+    {"id":"j0","t":"Trim the beans","a":5,"w":0,"x":"Trim {beans} and cut them into 5 cm sections."},
+    {
+      "id": "j1",
+      "t": "Bring the water to a boil",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "x": "Bring a large pot of water to a boil and salt it generously with {wsalt}."
+    },
+    {
+      "id": "j2",
+      "t": "Blanch the beans",
+      "a": 3,
+      "w": 3,
+      "wl": "boiling",
+      "dep": ["j0","j1"],
+      "x": "Add the beans, return quickly to a boil and cook for 2 to 3 minutes, until just crisp-tender. Rinse immediately under cold running water, shake dry in a colander and arrange neatly on a serving dish."
+    },
+    {
+      "id": "j3",
+      "t": "Mix the sauce",
+      "a": 4,
+      "w": 0,
+      "x": "Combine {ginger} with {stock} and {vinegar} in a small bowl. Season with {salt}, then add {sesoil}. The vinegar should give the sauce a light \"tea colour\" and a gentle sourness.",
+      "by": {
+        "stock": {
+          "water": {
+            "x": "Combine {ginger} with {water} and {vinegar} in a small bowl. Season with {salt}, then add {sesoil}. The vinegar should give the sauce a light \"tea colour\" and a gentle sourness."
+          }
+        }
+      }
+    },
+    {
+      "id": "j4",
+      "t": "Dress and serve",
+      "a": 1,
+      "w": 0,
+      "dep": ["j2","j3"],
+      "last": 1,
+      "x": "Pour the sauce over the beans and serve."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses Chinkiang or Chinese black vinegar and chicken stock."
+    },
+    {
+      "k": "tip",
+      "t": "Fresh ginger only",
+      "d": "Use only fresh, tender, fragrant ginger, or the dressing falls flat. Chop it very finely and evenly."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 2 to 3 minutes of boiling come from the book; the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "ginger-beans.svg"
+}

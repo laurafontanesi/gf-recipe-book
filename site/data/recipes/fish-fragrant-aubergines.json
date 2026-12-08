@@ -1,0 +1,425 @@
+{
+  "id": "fish-fragrant-aubergines",
+  "short": "Fish-fragrant aubergines",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#6B3A5E",
+  "title": "Fish-fragrant aubergines",
+  "native": {
+    "t": "鱼香茄子",
+    "r": "yúxiāng qiézi",
+    "m": "\"fish-fragrant aubergines\", cooked with the seasonings of Sichuan fish dishes: pickled chilies, garlic, ginger and spring onion"
+  },
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Fish-fragrant eggplants","by":"Fuchsia Dunlop, Land of Plenty, pp. 285–287"},
+  "intro": "Aubergines deep-fried until soft, then simmered in a sweet, sour and spicy sauce of chili bean paste, ginger, garlic and spring onion: the seasonings of Sichuan fish cooking, without any fish. Good hot or cold.",
+  "facts": [["Base recipe","4 people with three other dishes"]],
+  "ahead": [],
+  "equip": ["wok","colander","kitchen paper","serving dish"],
+  "by": {
+    "v": {
+      "egr": {
+        "source": {
+          "t": "Fuchsia Dunlop's fish-fragrant aubergines (from Every Grain of Rice)",
+          "by": "Fuchsia Dunlop, The Guardian, 28 September 2020"
+        },
+        "intro": "A later, simpler version: aubergine batons deep-fried and briefly simmered in the sauce, without soy sauce or sesame oil. Vegan.",
+        "facts": [["Base recipe","4 people as part of a Chinese meal, or 2 as a main dish"]],
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop uses Chinkiang vinegar (or a light balsamic) and Sichuan chili bean paste, Sichuan pickled chili paste or a mixture of the two. Without potato starch, use cornstarch, or no starch at all."
+          },
+          {
+            "k": "tip",
+            "t": "Also good",
+            "d": "Leftovers taste wonderful hot or cold. The same sauce, without the aubergines, can be poured over steamed or deep-fried seafood or chicken."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 30 minutes of salting, 3 to 4 minutes of deep-frying and the minute of simmering come from the source; the other step times are estimates."
+          }
+        ]
+      },
+      "roast": {
+        "source": {
+          "t": "Fuchsia Dunlop's fish-fragrant aubergines (from Every Grain of Rice)",
+          "by": "Fuchsia Dunlop, The Guardian, 28 September 2020"
+        },
+        "intro": "Without deep-frying: salted aubergine batons roasted in the oven, with the fish-fragrant sauce poured over. They take up a little less sauce but are still very good. Vegan.",
+        "facts": [["Base recipe","4 people as part of a Chinese meal, or 2 as a main dish"]],
+        "equip": ["wok","colander","baking tray","serving dish"],
+        "notes": [
+          {
+            "k": "why",
+            "t": "Why the sauce is poured over",
+            "d": "Roasted aubergines fall apart if they are cooked in the sauce, so the sauce goes over them on the dish."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The source gives no oven temperature or time: the 220 °C, the 25 minutes and the oil for brushing are estimates, and so are the other step times except the 30 minutes of salting."
+          }
+        ]
+      }
+    }
+  },
+  "opts": [
+    {
+      "id": "v",
+      "n": "Version",
+      "c": [
+        {
+          "id": "lop",
+          "n": "Braised in the sauce",
+          "d": "Land of Plenty: deep-fried, then simmered in the sauce. The aubergines can be fried in advance."
+        },
+        {
+          "id": "lop2",
+          "n": "Sauce poured over",
+          "d": "Land of Plenty, second method: deep-fried, laid on the dish, with the sauce poured over."
+        },
+        {
+          "id": "egr",
+          "n": "Every Grain of Rice",
+          "d": "The later, simpler version: batons, no soy sauce or sesame oil, vegan."
+        },
+        {"id":"roast","n":"Roasted, no deep-frying","d":"Oven-roasted batons with the sauce poured over."}
+      ]
+    }
+  ],
+  "groups": ["Aubergines","Sauce"],
+  "I": {
+    "aub": {
+      "q": 675,
+      "u": "g",
+      "n": "Aubergines",
+      "note": "600 to 750 g: 2 medium, or a generous handful of slender Asian ones",
+      "g": "Aubergines",
+      "t": "# aubergines",
+      "buy": ["aubergine",675],
+      "by": {
+        "v": {
+          "egr": {"q":600,"note":"","buy":["aubergine",600]},
+          "roast": {"q":600,"note":"","buy":["aubergine",600]}
+        }
+      }
+    },
+    "salt": {"q":1.5,"u":"tsp","n":"Salt, for the aubergines","g":"Aubergines","t":"# salt","buy":["salt",1.5]},
+    "fryoil": {
+      "q": 500,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Aubergines",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",500],
+      "when": {"v":["lop","lop2","egr"]},
+      "by": {"v":{"egr":{"q":400,"note":"enough in a round-bottomed wok","buy":["oil",400]}}}
+    },
+    "roastoil": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Neutral oil, for brushing",
+      "g": "Aubergines",
+      "t": "# oil",
+      "buy": ["oil",45],
+      "when": {"v":"roast"}
+    },
+    "oil": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "note": "2 to 3 tbsp",
+      "g": "Sauce",
+      "t": "# oil",
+      "buy": ["oil",38],
+      "by": {"v":{"egr":{"q":3,"note":"","buy":["oil",45]},"roast":{"q":3,"note":"","buy":["oil",45]}}}
+    },
+    "paste": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Sichuan chili bean paste (doubanjiang)",
+      "g": "Sauce",
+      "t": "# chili bean paste",
+      "buy": ["doubanjiang",1.5]
+    },
+    "ginger": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 10 g",
+      "g": "Sauce",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",10]
+    },
+    "garlic": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Garlic, finely chopped",
+      "note": "about 3 cloves",
+      "g": "Sauce",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",3]
+    },
+    "stock": {
+      "q": 120,
+      "u": "ml",
+      "n": "Chicken stock",
+      "g": "Sauce",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",120],
+      "by": {
+        "v": {
+          "egr": {"q":150,"n":"Vegetable stock","t":"# vegetable stock","buy":["vegstock",150]},
+          "roast": {"q":150,"n":"Vegetable stock","t":"# vegetable stock","buy":["vegstock",150]}
+        }
+      }
+    },
+    "sugar": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "White sugar",
+      "g": "Sauce",
+      "t": "# sugar",
+      "buy": ["whitesugar",6],
+      "by": {"v":{"egr":{"q":2,"buy":["whitesugar",8]},"roast":{"q":2,"buy":["whitesugar",8]}}}
+    },
+    "soy": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Sauce",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",0.17],
+      "when": {"v":["lop","lop2"]}
+    },
+    "salt2": {"q":0.25,"u":"tsp","n":"Salt","note":"to taste","g":"Sauce","t":"salt to taste","buy":["salt",0.25]},
+    "starch": {
+      "q": 1.33,
+      "u": "tsp",
+      "n": "Cornstarch (Maizena), mixed with 1 tbsp cold water",
+      "g": "Sauce",
+      "t": "# cornstarch mixed with 1 tbsp cold water",
+      "buy": ["cornstarch",4],
+      "by": {
+        "v": {
+          "egr": {
+            "q": 0.75,
+            "n": "Potato starch, mixed with 1 tbsp cold water",
+            "t": "# potato starch mixed with 1 tbsp cold water",
+            "buy": ["potatostarch",0.75]
+          },
+          "roast": {
+            "q": 0.75,
+            "n": "Potato starch, mixed with 1 tbsp cold water",
+            "t": "# potato starch mixed with 1 tbsp cold water",
+            "buy": ["potatostarch",0.75]
+          }
+        }
+      }
+    },
+    "vinegar": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Black vinegar blend",
+      "g": "Sauce",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",0.5],
+      "rec": "vinegar-blend",
+      "by": {"v":{"egr":{"q":2,"buy":["ricevinegar",0.67]},"roast":{"q":2,"buy":["ricevinegar",0.67]}}}
+    },
+    "spring": {
+      "q": 4,
+      "u": "",
+      "n": "Spring onions, green parts only",
+      "g": "Sauce",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",4],
+      "by": {
+        "v": {
+          "egr": {
+            "u": "tbsp",
+            "n": "Spring onion greens, finely sliced",
+            "note": "from about 3 spring onions",
+            "t": "# sliced spring onion greens",
+            "buy": ["springonion",3]
+          },
+          "roast": {
+            "u": "tbsp",
+            "n": "Spring onion greens, finely sliced",
+            "note": "from about 3 spring onions",
+            "t": "# sliced spring onion greens",
+            "buy": ["springonion",3]
+          }
+        }
+      }
+    },
+    "sesoil": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Toasted sesame oil",
+      "g": "Sauce",
+      "t": "# sesame oil",
+      "buy": ["sesoil",5],
+      "when": {"v":["lop","lop2"]}
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "e0",
+      "t": "Cut and salt the aubergines",
+      "a": 5,
+      "w": 30,
+      "wl": "draining",
+      "x": "Cut {aub} in half lengthwise and then crosswise, and cut each quarter lengthwise into 3 or 4 even chunks. Sprinkle with {salt}, mix and leave in a colander for at least 30 minutes to draw out some of the juices. Slender Asian aubergines need no salting: halve them lengthwise and cut them into 7.5 cm sections.",
+      "by": {
+        "v": {
+          "egr": {
+            "x": "Cut {aub} lengthwise into 3 thick slices, then into even batons. Sprinkle with {salt}, mix well and leave in a colander for at least 30 minutes to drain."
+          },
+          "roast": {
+            "x": "Cut {aub} lengthwise into 3 thick slices, then into even batons. Sprinkle with {salt}, mix well and leave in a colander for at least 30 minutes to drain."
+          }
+        }
+      }
+    },
+    {
+      "id": "e1",
+      "t": "Heat the oil",
+      "a": 1,
+      "w": 8,
+      "wl": "heating",
+      "when": {"v":["lop","lop2","egr"]},
+      "x": "Heat {fryoil} in a wok to 175 to 200 °C, when it is just beginning to smoke.",
+      "by": {"v":{"egr":{"x":"Heat {fryoil} in a wok to 180 °C."}}}
+    },
+    {
+      "id": "e1r",
+      "t": "Preheat the oven",
+      "a": 1,
+      "w": 15,
+      "wl": "oven heating",
+      "pre": 1,
+      "temp": 200,
+      "when": {"v":"roast"},
+      "x": "Heat the oven to 220 °C (200 °C fan) and line a baking tray with baking paper."
+    },
+    {
+      "id": "e2",
+      "t": "Deep-fry the aubergines",
+      "a": 12,
+      "w": 0,
+      "dep": ["e0","e1"],
+      "when": {"v":["lop","lop2","egr"]},
+      "x": "Deep-fry the aubergines in batches for 3 to 4 minutes, until slightly golden outside and soft and buttery within. Drain on kitchen paper."
+    },
+    {
+      "id": "e2r",
+      "t": "Roast the aubergines",
+      "a": 3,
+      "w": 25,
+      "wl": "in the oven",
+      "ov": 1,
+      "rel": 1,
+      "dep": ["e0","e1r"],
+      "when": {"v":"roast"},
+      "x": "Pat the aubergines dry, toss them with {roastoil}, spread them on the tray and roast for about 25 minutes, turning once, until soft and golden."
+    },
+    {
+      "id": "e3",
+      "t": "Prepare the seasonings",
+      "a": 5,
+      "w": 0,
+      "x": "Finely chop {ginger} and {garlic}, slice {spring} into fine rings, and mix {starch}.",
+      "by": {
+        "v": {
+          "egr": {"x":"Finely chop {ginger} and {garlic}, finely slice {spring}, and mix {starch}."},
+          "roast": {"x":"Finely chop {ginger} and {garlic}, finely slice {spring}, and mix {starch}."}
+        }
+      }
+    },
+    {
+      "id": "e4",
+      "t": "Fry the seasonings",
+      "a": 3,
+      "w": 0,
+      "dep": ["e2","e3"],
+      "last": 1,
+      "x": "Drain off the deep-frying oil, rinse the wok if necessary and return it to a high flame with {oil}. Add {paste} and stir-fry for about 20 seconds, until the oil is red and fragrant, then add the ginger and garlic and stir-fry for 20 to 30 seconds more, until fragrant. Do not let them burn: lift the wok off the heat for a few seconds if needed.",
+      "by": {
+        "v": {
+          "egr": {
+            "x": "Drain off the deep-frying oil, rinse the wok if necessary and return it to a medium flame. When it is hot again, add {oil} and {paste} and stir-fry until the oil is red and fragrant, then add the ginger and garlic and stir-fry until you can smell them. Keep to a gentle sizzle so they do not burn, lifting the wok off the heat for a few seconds if needed."
+          },
+          "roast": {
+            "dep": ["e2r","e3"],
+            "x": "Heat {oil} in a wok over a medium flame. Add {paste} and stir-fry until the oil is red and fragrant, then add the ginger and garlic and stir-fry until you can smell them. Keep to a gentle sizzle so they do not burn."
+          }
+        }
+      }
+    },
+    {
+      "id": "e5",
+      "t": "Make the sauce",
+      "a": 1,
+      "w": 0,
+      "dep": ["e4"],
+      "last": 1,
+      "x": "Add {stock}, {sugar} and {soy}, mix well and season with {salt2}.",
+      "by": {
+        "v": {
+          "egr": {"x":"Add {stock} and {sugar}, mix well and season with {salt2}."},
+          "roast": {"x":"Add {stock} and {sugar}, mix well and season with {salt2}."}
+        }
+      }
+    },
+    {
+      "id": "e6",
+      "t": "Finish and serve",
+      "a": 4,
+      "w": 0,
+      "dep": ["e5"],
+      "last": 1,
+      "x": "Add the fried aubergines and let them simmer gently for a few minutes to absorb the flavours. Sprinkle the starch mixture over and stir in gently to thicken the sauce. Stir in {vinegar} and the spring onions for a few seconds, until the onions have lost their rawness. Off the heat, stir in {sesoil} and serve.",
+      "by": {
+        "v": {
+          "lop2": {
+            "x": "Lay the fried aubergines neatly on a warmed serving dish. When the sauce is boiling again, add the starch mixture and stir as it thickens. Stir in {vinegar} and the spring onions until the onions have lost their rawness, then take the wok off the heat, stir in {sesoil} and pour the sauce over the aubergines."
+          },
+          "egr": {
+            "x": "Add the fried aubergines and let them simmer gently for a minute or so to absorb some of the flavours. Stir the starch mixture, pour it over the aubergines and stir in gently to thicken the sauce. Add {vinegar} and the spring onions, stir a few times and serve."
+          },
+          "roast": {
+            "x": "Lay the roasted aubergines on a serving dish. Stir the starch mixture into the boiling sauce to thicken it, add {vinegar} and the spring onions, stir a few times and pour the sauce over the aubergines."
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses ordinary light soy sauce, everyday stock or chicken stock, Chinkiang vinegar, and peanut or corn oil."
+    },
+    {
+      "k": "tip",
+      "t": "Also good",
+      "d": "The fish-fragrant sauce of the second method can be poured over prawns or squid, boiled, steamed or deep-fried."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 30 minutes of salting, the 3 to 4 minutes of deep-frying and the 20 to 30 seconds of stir-frying come from the book; the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "fish-fragrant-aubergines.svg"
+}

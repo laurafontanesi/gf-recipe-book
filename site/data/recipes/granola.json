@@ -1,0 +1,385 @@
+{
+  "id": "granola",
+  "short": "Granola",
+  "cat": "Breakfast",
+  "main": [],
+  "col": "#7A8450",
+  "title": "Maple nut granola with dried fruit and chocolate",
+  "status": ["ok","Tested"],
+  "base": 1,
+  "step": 0.5,
+  "yu": ["large tray","large trays"],
+  "opts": [
+    {
+      "id": "apr",
+      "n": "When to add the fruit",
+      "c": [
+        {"id":"after","n":"Stirred in after baking","d":"They stay soft and bright."},
+        {"id":"baked","n":"Baked in","d":"Chewier. The oven runs cooler, so they do not burn."}
+      ]
+    },
+    {
+      "id": "sweet",
+      "n": "Sweetness",
+      "c": [
+        {"id":"std","n":"Standard"},
+        {"id":"less","n":"Less sweet","d":"Without the brown sugar; best with a whole bag of dried fruit."}
+      ]
+    },
+    {
+      "id": "nut",
+      "n": "Nuts",
+      "c": [
+        {
+          "id": "mix",
+          "n": "Mixed nuts",
+          "d": "Hazelnuts, pecans, almonds and walnuts, 180 g in all.",
+          "svg": "granola-nuts-mix.svg"
+        },
+        {"id":"alm","n":"Almonds","d":"180 g plain almonds.","svg":"granola-nuts-alm.svg"},
+        {
+          "id": "almhaz",
+          "n": "Almonds and hazelnuts",
+          "d": "90 g plain almonds and 90 g plain hazelnuts.",
+          "svg": "granola-nuts-almhaz.svg"
+        },
+        {
+          "id": "walpec",
+          "n": "Walnuts and pecans",
+          "d": "90 g plain walnuts and 90 g plain pecans, softer and richer.",
+          "svg": "granola-nuts-walpec.svg"
+        }
+      ]
+    },
+    {
+      "id": "fruit",
+      "n": "Dried fruit",
+      "c": [
+        {
+          "id": "apr",
+          "n": "Apricots",
+          "d": "Shredded dried apricots, about one bag.",
+          "svg": "granola-fruit-apr.svg"
+        },
+        {
+          "id": "fig",
+          "n": "Figs",
+          "d": "Stalks cut off, then shredded like the apricots.",
+          "svg": "granola-fruit-fig.svg"
+        },
+        {
+          "id": "cran",
+          "n": "Cranberries",
+          "d": "Left whole; usually sweetened, so check the label.",
+          "svg": "granola-fruit-cran.svg"
+        }
+      ]
+    }
+  ],
+  "by": {
+    "apr": {"baked":{"facts":[["Base recipe","one large tray (about 12 servings)"],["Oven","150 °C (140 °C fan)"]]}}
+  },
+  "intro": "A crunchy, clustered granola with nuts, linseeds, dried fruit and dark chocolate swirled through it.",
+  "facts": [["Base recipe","one large tray (about 12 servings)"],["Oven","160 °C (150 °C fan)"]],
+  "ahead": ["The nuts, linseeds and dried fruit can be prepared a day ahead and kept in jars."],
+  "equip": ["large tray","baking paper","small pan","blender","mortar (optional)"],
+  "groups": ["Dry","Syrup","Binder","Near the end"],
+  "I": {
+    "oats": {"q":300,"u":"g","n":"Rolled oats","g":"Dry","t":"# rolled oats","buy":["oats",300]},
+    "nuts": {
+      "q": 180,
+      "u": "g",
+      "n": "Mixed nuts",
+      "note": "plain hazelnuts, pecans, almonds, walnuts",
+      "g": "Dry",
+      "t": "# mixed nuts",
+      "buy": ["nuts",180],
+      "when": {"nut":"mix"}
+    },
+    "almonds": {
+      "q": 180,
+      "u": "g",
+      "n": "Almonds, whole",
+      "note": "plain, not salted or coated",
+      "g": "Dry",
+      "t": "# almonds",
+      "buy": ["almonds",180],
+      "when": {"nut":["alm","almhaz"]},
+      "by": {"nut":{"almhaz":{"q":90,"buy":["almonds",90]}}}
+    },
+    "hazel": {
+      "q": 90,
+      "u": "g",
+      "n": "Hazelnuts",
+      "note": "plain, not salted or coated",
+      "g": "Dry",
+      "t": "# hazelnuts",
+      "buy": ["hazelnuts",90],
+      "when": {"nut":"almhaz"}
+    },
+    "walnuts": {
+      "q": 90,
+      "u": "g",
+      "n": "Walnuts",
+      "note": "plain, not salted or coated",
+      "g": "Dry",
+      "t": "# walnuts",
+      "buy": ["walnuts",90],
+      "when": {"nut":"walpec"}
+    },
+    "pecans": {
+      "q": 90,
+      "u": "g",
+      "n": "Pecans",
+      "note": "plain, not salted or coated",
+      "g": "Dry",
+      "t": "# pecans",
+      "buy": ["pecans",90],
+      "when": {"nut":"walpec"}
+    },
+    "lin": {"q":30,"u":"g","n":"Linseeds","g":"Dry","t":"# linseeds","buy":["lin",30]},
+    "salt": {"q":0.5,"u":"tsp","n":"Salt","g":"Dry","t":"# salt","buy":["salt",0.5]},
+    "maple": {"q":80,"u":"ml","n":"Maple syrup","g":"Syrup","t":"# maple syrup","buy":["maple",80]},
+    "honey": {"q":2.5,"u":"tbsp","n":"Honey","g":"Syrup","t":"# honey","buy":["honey",37.5]},
+    "sugar": {
+      "q": 30,
+      "u": "g",
+      "n": "Brown sugar",
+      "g": "Syrup",
+      "t": "# brown sugar",
+      "buy": ["sugar",30],
+      "when": {"sweet":"std"}
+    },
+    "oil": {"q":4,"u":"tbsp","n":"Oil, or melted butter","g":"Syrup","t":"# oil (or melted butter)","buy":["oil",60]},
+    "van": {"q":1,"u":"tsp","n":"Vanilla extract","g":"Syrup","t":"# vanilla extract","buy":["van",1]},
+    "zest": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Lemon zest",
+      "note": "optional, from half a lemon",
+      "g": "Syrup",
+      "t": "# lemon zest",
+      "buy": ["lemon",0.5],
+      "opt": 1
+    },
+    "egg": {"q":1,"u":"","n":"Egg white","g":"Binder","t":"# egg white|# egg whites","buy":["eggs",1]},
+    "choc": {
+      "q": 1,
+      "u": "bar",
+      "n": "Dark chocolate",
+      "note": "60–100 g a bar",
+      "g": "Near the end",
+      "t": "# of dark chocolate",
+      "buy": ["choc",1]
+    },
+    "fruit": {
+      "q": 225,
+      "u": "g",
+      "n": "Dried apricots",
+      "note": "about 1 bag of 200–250 g",
+      "g": "Near the end",
+      "t": "# dried apricots",
+      "buy": ["apr",1],
+      "by": {
+        "fruit": {
+          "fig": {"n":"Dried figs","note":"","t":"# dried figs","buy":["figs",225]},
+          "cran": {"n":"Dried cranberries","note":"","t":"# dried cranberries","buy":["cranberries",225]}
+        }
+      }
+    }
+  },
+  "scaleNote": "For 2 trays, use two trays rather than one thick layer, which steams instead of crisping.",
+  "steps": [
+    {
+      "id": "g0",
+      "t": "Get ready",
+      "a": 10,
+      "w": 0,
+      "x": "Roughly chop {nuts} and {choc}. Crush {lin} in a mortar or with a quick blitz (whole ones mostly pass through undigested). Zest the lemon for {zest}. Line a large tray with baking paper.",
+      "by": {
+        "nut": {
+          "alm": {
+            "x": "Roughly chop {almonds} and {choc}. Crush {lin} in a mortar or with a quick blitz (whole ones mostly pass through undigested). Zest the lemon for {zest}. Line a large tray with baking paper."
+          },
+          "almhaz": {
+            "x": "Roughly chop {almonds}, {hazel} and {choc}. Crush {lin} in a mortar or with a quick blitz (whole ones mostly pass through undigested). Zest the lemon for {zest}. Line a large tray with baking paper."
+          },
+          "walpec": {
+            "x": "Roughly chop {walnuts}, {pecans} and {choc}. Crush {lin} in a mortar or with a quick blitz (whole ones mostly pass through undigested). Zest the lemon for {zest}. Line a large tray with baking paper."
+          }
+        }
+      }
+    },
+    {
+      "id": "g1",
+      "t": "Preheat the oven",
+      "a": 1,
+      "w": 15,
+      "wl": "oven heating",
+      "pre": 1,
+      "temp": 160,
+      "x": "Heat the oven to 160 °C (150 °C with the fan). If it is still hot from another recipe, leave the door ajar for a few minutes to cool it down.",
+      "by": {
+        "apr": {
+          "baked": {
+            "temp": 150,
+            "x": "Heat the oven to 150 °C (140 °C with the fan), lower than usual so the dried fruit does not burn. If it is still hot from another recipe, leave the door ajar for a few minutes to cool it down."
+          }
+        }
+      }
+    },
+    {
+      "id": "g2",
+      "t": "Mix the dry ingredients",
+      "a": 2,
+      "w": 0,
+      "dep": ["g0"],
+      "x": "Mix {oats}, the chopped nuts, the crushed linseeds and {salt} in a big bowl."
+    },
+    {
+      "id": "g3",
+      "t": "Warm the syrup",
+      "a": 5,
+      "w": 0,
+      "dep": ["g0"],
+      "x": "In a small pan, warm {maple}, {honey}, {sugar} and {oil} until the sugar dissolves. Off the heat, stir in {van} and the lemon zest.",
+      "by": {
+        "sweet": {
+          "less": {
+            "x": "In a small pan, warm {maple}, {honey} and {oil} until runny. Off the heat, stir in {van} and the lemon zest."
+          }
+        }
+      }
+    },
+    {
+      "id": "g4",
+      "t": "Coat the oats",
+      "a": 4,
+      "w": 0,
+      "dep": ["g2","g3"],
+      "x": "Pour the warm syrup over the oat mix and stir until glossy. Whisk {egg} until frothy and stir it through (it glues the granola into clusters).",
+      "by": {
+        "apr": {
+          "baked": {
+            "a": 5,
+            "dep": ["g2","g3","g9"],
+            "x": "Pour the warm syrup over the oat mix and stir until glossy. Stir in the dried fruit, breaking up any clumps. Whisk {egg} until frothy and stir it through (it glues the granola into clusters)."
+          }
+        }
+      }
+    },
+    {
+      "id": "g5",
+      "t": "Press and bake",
+      "a": 3,
+      "w": 15,
+      "wl": "in the oven",
+      "ov": 1,
+      "dep": ["g1","g4"],
+      "x": "Spread the granola on the tray, press it down firmly and bake for 15 minutes. Do not stir, so the clusters stay whole."
+    },
+    {
+      "id": "g6",
+      "t": "Turn the tray",
+      "a": 1,
+      "w": 15,
+      "wl": "in the oven",
+      "ov": 1,
+      "dep": ["g5"],
+      "x": "Turn the tray around and bake for another 15 minutes, until golden.",
+      "by": {
+        "apr": {
+          "baked": {
+            "w": 10,
+            "x": "Turn the tray around and bake for another 10 minutes, until golden. Check the fruit at the edges, which burns first."
+          }
+        }
+      }
+    },
+    {
+      "id": "g7",
+      "t": "Add the chocolate",
+      "a": 1,
+      "w": 4,
+      "wl": "in the oven",
+      "ov": 1,
+      "rel": 1,
+      "dep": ["g6"],
+      "x": "Scatter the chopped chocolate on top and bake for the last 3–5 minutes only (a full bake scorches it)."
+    },
+    {
+      "id": "g8",
+      "t": "Swirl the chocolate",
+      "a": 2,
+      "w": 0,
+      "dep": ["g7"],
+      "x": "Take the tray out and, while the chocolate is soft, swirl it through with a spoon."
+    },
+    {
+      "id": "g9",
+      "t": "Shred the apricots",
+      "a": 5,
+      "w": 0,
+      "x": "Shred {fruit} on their own in a blender, pulsing with a spoonful of oats so they do not clump.",
+      "by": {
+        "fruit": {
+          "fig": {
+            "t": "Shred the figs",
+            "a": 7,
+            "x": "Cut the hard stalks off {fruit}, then shred the figs on their own in a blender, pulsing with a spoonful of oats so they do not clump."
+          },
+          "cran": {"t":"Weigh the cranberries","a":1,"x":"Weigh {fruit} and leave them whole."}
+        }
+      }
+    },
+    {
+      "id": "g10",
+      "t": "Cool completely",
+      "a": 0,
+      "w": 40,
+      "wl": "cooling",
+      "dep": ["g8"],
+      "x": "Leave the granola on the tray until it is completely cold (about 40 minutes): it crisps as it cools."
+    },
+    {
+      "id": "g11",
+      "t": "Finish and store",
+      "a": 5,
+      "w": 0,
+      "dep": ["g9","g10"],
+      "x": "Break the granola into chunks, mix in the dried fruit and store in an airtight jar for up to 3 weeks.",
+      "by": {
+        "apr": {
+          "baked": {"dep":["g10"],"x":"Break the granola into chunks and store in an airtight jar for up to 3 weeks."}
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "warning",
+      "t": "Check the dried fruit label",
+      "d": "Dried fruit can be dusted with flour, so check the label for wheat. Dried cranberries are usually sweetened and sometimes coated with oil, so check their label too."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated amounts and times",
+      "d": "The 180 g of nuts, the other nuts and the figs and cranberries are not yet tested. The times for cutting the figs and weighing the cranberries are estimates."
+    }
+  ],
+  "history": [
+    [
+      "2",
+      "7 Dec 2026",
+      "Nut choices added (mixed nuts, almonds, almonds and hazelnuts, walnuts and pecans; 180 g of nuts in each, up from 150 g) and dried fruit choices (apricots, figs, cranberries; 225 g, about one bag)",
+      "Not yet tested"
+    ],
+    [
+      "1",
+      "2 Dec 2026",
+      "150 g of four kinds of nuts (hazelnuts, pecans, almonds, walnuts) and shredded apricots",
+      "A keeper"
+    ]
+  ],
+  "svg": "granola.svg"
+}

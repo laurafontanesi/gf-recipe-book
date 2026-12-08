@@ -1,0 +1,60 @@
+{
+  "kinds": {
+    "tip": {"n":"Tip","icon":"note-tip.svg"},
+    "rescue": {"n":"Rescue","icon":"note-rescue.svg"},
+    "why": {"n":"Why it works","icon":"note-why.svg"},
+    "estimate": {"n":"Not yet tested","icon":"note-estimate.svg"},
+    "original": {"n":"Original recipe","icon":"note-original.svg"},
+    "warning": {"n":"Warning","icon":"note-warning.svg"}
+  },
+  "notes": [
+    {
+      "k": "warning",
+      "t": "Doubanjiang and gluten",
+      "d": "This book uses Youki Sichuan Doubanjiang Hot Chili Bean Sauce (130 g). The Japanese label lists no wheat, but the Swiss importer's sticker declares wheat: not safe for coeliacs until confirmed.",
+      "ing": ["doubanjiang"]
+    },
+    {
+      "k": "warning",
+      "t": "Lao Gan Ma Crispy Chilli and gluten",
+      "d": "The EU label lists no wheat (soybean oil, chili, onion, fermented soybeans, MSG, salt, sugar, Sichuan pepper), but the jar is not labelled gluten-free. Other Lao Gan Ma jars differ: the Spicy Paste in Chilli Oil contains wheat flour. Check the label of each jar.",
+      "ing": ["lgmcrispy"]
+    },
+    {
+      "k": "why",
+      "t": "Baking soda and baking powder are not interchangeable",
+      "d": "Baking soda is 3–4 times stronger and needs an acid (e.g., lemon juice, vinegar or yogurt) to rise. Baking powder already contains its acid.",
+      "ing": ["bp"]
+    },
+    {
+      "k": "tip",
+      "t": "Baking powder by weight",
+      "d": "One level teaspoon weighs about 4–5 g. A Swiss baking powder, Naturaplan Bio Backpulver (Coop), comes as 4 sachets of 10 g, so one sachet is about 2½ tsp.",
+      "ing": ["bp"]
+    },
+    {
+      "k": "why",
+      "t": "Yeast does not work in gluten-free batters",
+      "d": "Without gluten (from wheat flour), the gas escapes and the cake stays flat.",
+      "cats": ["Cakes"]
+    },
+    {
+      "k": "why",
+      "t": "Gluten-free flours are thirsty",
+      "d": "Buckwheat, oats and almonds absorb more liquid than wheat flour, so these batters need extra liquid and fat to stay moist.",
+      "ing": ["buck"]
+    },
+    {
+      "k": "warning",
+      "t": "Check the yacai label",
+      "d": "Yacai, Tianjin preserved vegetable and zhacai are not labelled gluten-free: check each packet for wheat and soy sauce.",
+      "ing": ["yacai"]
+    },
+    {
+      "k": "tip",
+      "t": "Fatty minced meat",
+      "d": "Minced pork should be very fatty, and minced beef even more so: buy it from a butcher and ask for fatty mince specifically.",
+      "ing": ["pork","mincebeef"]
+    }
+  ]
+}

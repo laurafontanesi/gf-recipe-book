@@ -1,0 +1,71 @@
+{
+  "id": "five-spice",
+  "short": "Five-spice",
+  "cat": "Sauces and condiments",
+  "cuisine": "Chinese",
+  "main": [],
+  "col": "#7A4A2A",
+  "title": "Five-spice powder",
+  "native": {"t":"五香粉","r":"wǔxiāng fěn","m":"\"five-fragrance powder\""},
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 1,
+  "yu": ["batch (about 3 tbsp)","batches (about 3 tbsp each)"],
+  "intro": "A homemade five-spice blend of star anise, Sichuan pepper, fennel, cloves and cassia, for the black bean sauce and other braises and marinades.",
+  "facts": [["Makes","about 3 tbsp"],["Keeps","2 to 3 months, airtight and dark"]],
+  "ahead": [],
+  "equip": [
+    "dry frying pan",
+    "spice grinder or mortar that has never ground anything with wheat",
+    "fine sieve",
+    "airtight jar"
+  ],
+  "groups": ["Spices"],
+  "I": {
+    "anise": {"q":6,"u":"","n":"Star anise","g":"Spices","t":"# star anise","buy":["anise",6]},
+    "pepper": {"q":1,"u":"tbsp","n":"Sichuan pepper","g":"Spices","t":"# Sichuan pepper","buy":["sichpep",3]},
+    "fennel": {"q":2,"u":"tsp","n":"Fennel seeds","g":"Spices","t":"# fennel seeds","buy":["fennel",2]},
+    "cloves": {"q":1,"u":"tsp","n":"Cloves","note":"about 12","g":"Spices","t":"# cloves","buy":["cloves",1]},
+    "cassia": {
+      "q": 1,
+      "u": "",
+      "n": "Cassia bark or cinnamon stick, about 8 cm",
+      "g": "Spices",
+      "t": "# piece of cassia|# pieces of cassia",
+      "buy": ["cinnamon",1]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "f0",
+      "t": "Toast the spices",
+      "a": 3,
+      "w": 15,
+      "wl": "cooling",
+      "x": "Toast {anise}, {pepper}, {fennel}, {cloves} and {cassia} in a dry pan over low heat for 2 to 3 minutes, shaking, until fragrant. Let them cool completely."
+    },
+    {
+      "id": "f1",
+      "t": "Grind and sift",
+      "a": 5,
+      "w": 0,
+      "dep": ["f0"],
+      "x": "Grind finely, sift, and store airtight and dark."
+    }
+  ],
+  "notes": [
+    {
+      "k": "why",
+      "t": "What goes in five-spice",
+      "d": "Fuchsia Dunlop gives no fixed recipe: five-spice usually mixes some of star anise, cassia, Sichuan pepper and fennel, sometimes with dried ginger, cloves or licorice root. This blend covers the classic five."
+    },
+    {
+      "k": "estimate",
+      "t": "Untested blend",
+      "d": "The blend is untested; the yield and the step times are estimates."
+    }
+  ],
+  "history": [["1","7 Dec 2026","From the recipe card","Not yet tested"]],
+  "svg": "five-spice.svg"
+}

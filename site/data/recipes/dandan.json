@@ -1,0 +1,779 @@
+{
+  "id": "dandan",
+  "short": "Dan dan",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Noodles","Pork","Beef"],
+  "col": "#9E3B2A",
+  "title": "Dan dan noodles",
+  "native": {
+    "t": "担担面",
+    "r": "dàndàn miàn",
+    "m": "\"carrying-pole noodles\", after the street sellers' bamboo shoulder poles"
+  },
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "opts": [
+    {
+      "id": "style",
+      "n": "Version",
+      "c": [
+        {"id":"trad","n":"Traditional","d":"Land of Plenty: pork, yacai and black vinegar"},
+        {"id":"xie","n":"Xie Laoban's beef","d":"Land of Plenty: beef, sesame paste, very spicy"},
+        {
+          "id": "guardian",
+          "n": "Sesame and greens",
+          "d": "The Guardian, 2020: pork, sesame paste and leafy greens"
+        }
+      ]
+    }
+  ],
+  "source": {"t":"Traditional dan dan noodles","by":"Fuchsia Dunlop, Land of Plenty, pp. 87–88"},
+  "intro": "Chengdu's best-known street snack: noodles in a hot, numbing sauce of yacai, chili oil, soy sauce and black vinegar, topped with a little crisp minced pork. Mix everything at the table.",
+  "facts": [["Base recipe","2 people for a hearty lunch in the book, doubled for 4"]],
+  "ahead": [
+    "Make the chili oil, the ground Sichuan pepper and the black vinegar blend in advance if you do not have them."
+  ],
+  "equip": ["wok","large pot","colander","large serving bowl"],
+  "groups": ["Noodles","Pork topping","Beef topping","Sauce in the bowl"],
+  "I": {
+    "t_noodles": {
+      "q": 450,
+      "u": "g",
+      "n": "Dried gluten-free noodles",
+      "note": "rice or 100% buckwheat",
+      "g": "Noodles",
+      "t": "# dried gluten-free noodles",
+      "buy": ["noodles",450],
+      "when": {"style":"trad"}
+    },
+    "t_oil": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Neutral oil, for the yacai",
+      "g": "Pork topping",
+      "t": "# oil",
+      "buy": ["oil",30],
+      "when": {"style":"trad"}
+    },
+    "t_oil2": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Neutral oil, for the pork",
+      "g": "Pork topping",
+      "t": "# oil",
+      "buy": ["oil",30],
+      "when": {"style":"trad"}
+    },
+    "t_yacai": {
+      "q": 8,
+      "u": "tbsp",
+      "n": "Yibin yacai",
+      "note": "or Tianjin preserved vegetable",
+      "g": "Pork topping",
+      "t": "# yacai",
+      "buy": ["yacai",8],
+      "when": {"style":"trad"}
+    },
+    "t_pork": {
+      "q": 225,
+      "u": "g",
+      "n": "Minced pork",
+      "g": "Pork topping",
+      "t": "# minced pork",
+      "buy": ["pork",225],
+      "when": {"style":"trad"}
+    },
+    "t_sherry": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Medium-dry sherry",
+      "g": "Pork topping",
+      "t": "# medium-dry sherry",
+      "buy": ["sherry",10],
+      "when": {"style":"trad"}
+    },
+    "t_tsoy": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Pork topping",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",1.33],
+      "when": {"style":"trad"}
+    },
+    "t_salt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Pork topping",
+      "t": "# salt, or to taste",
+      "buy": ["salt",0.25],
+      "when": {"style":"trad"}
+    },
+    "t_lard": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Lard, melted, or neutral oil",
+      "g": "Sauce in the bowl",
+      "t": "# melted lard",
+      "buy": ["lard",6],
+      "when": {"style":"trad"}
+    },
+    "t_spring": {
+      "q": 6,
+      "u": "",
+      "n": "Spring onions, green parts only, finely sliced",
+      "g": "Sauce in the bowl",
+      "t": "the greens of # spring onion|the greens of # spring onions",
+      "buy": ["springonion",6],
+      "when": {"style":"trad"}
+    },
+    "t_soy": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Sauce in the bowl",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",3],
+      "when": {"style":"trad"}
+    },
+    "t_dark": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Sauce in the bowl",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",15],
+      "when": {"style":"trad"}
+    },
+    "t_chili": {
+      "q": 5,
+      "u": "tbsp",
+      "n": "Chili oil",
+      "note": "4 to 6 tbsp, to taste",
+      "g": "Sauce in the bowl",
+      "t": "# chili oil",
+      "buy": ["lgmcrispy",5],
+      "rec": "chili-oil",
+      "when": {"style":"trad"}
+    },
+    "t_vinegar": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Black vinegar blend",
+      "note": "or rice vinegar",
+      "g": "Sauce in the bowl",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",1],
+      "rec": "vinegar-blend",
+      "when": {"style":"trad"}
+    },
+    "t_pepper": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Ground roasted Sichuan pepper",
+      "note": "1 to 2 tsp",
+      "g": "Sauce in the bowl",
+      "t": "# ground roasted Sichuan pepper",
+      "buy": ["sichpep",1.5],
+      "rec": "sichuan-pepper",
+      "when": {"style":"trad"}
+    },
+    "x_noodles": {
+      "q": 680,
+      "u": "g",
+      "n": "Dried gluten-free noodles",
+      "note": "rice or 100% buckwheat",
+      "g": "Noodles",
+      "t": "# dried gluten-free noodles",
+      "buy": ["noodles",680],
+      "when": {"style":"xie"}
+    },
+    "x_oil": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "g": "Beef topping",
+      "t": "# oil",
+      "buy": ["oil",30],
+      "when": {"style":"xie"}
+    },
+    "x_chilies": {
+      "q": 6,
+      "u": "",
+      "n": "Dried chilies, snipped in half, seeds discarded",
+      "note": "facing-heaven (bullet) chilies",
+      "g": "Beef topping",
+      "t": "# dried chili|# dried chilies",
+      "buy": ["chili",3],
+      "when": {"style":"xie"}
+    },
+    "x_sichpep": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Whole Sichuan pepper",
+      "g": "Beef topping",
+      "t": "# whole Sichuan pepper",
+      "buy": ["sichpep",1],
+      "when": {"style":"xie"}
+    },
+    "x_yacai": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Yibin yacai",
+      "note": "or Tianjin preserved vegetable",
+      "g": "Beef topping",
+      "t": "# yacai",
+      "buy": ["yacai",4],
+      "when": {"style":"xie"}
+    },
+    "x_beef": {
+      "q": 225,
+      "u": "g",
+      "n": "Minced beef",
+      "g": "Beef topping",
+      "t": "# minced beef",
+      "buy": ["mincebeef",225],
+      "when": {"style":"xie"}
+    },
+    "x_tsoy": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Beef topping",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",1.33],
+      "when": {"style":"xie"}
+    },
+    "x_tsalt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Beef topping",
+      "t": "# salt, or to taste",
+      "buy": ["salt",0.25],
+      "when": {"style":"xie"}
+    },
+    "x_pepper": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Ground roasted Sichuan pepper",
+      "note": "1 to 2 tsp",
+      "g": "Sauce in the bowl",
+      "t": "# ground roasted Sichuan pepper",
+      "buy": ["sichpep",1.5],
+      "rec": "sichuan-pepper",
+      "when": {"style":"xie"}
+    },
+    "x_salt": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Salt",
+      "g": "Sauce in the bowl",
+      "t": "# salt",
+      "buy": ["salt",0.5],
+      "when": {"style":"xie"}
+    },
+    "x_sesame": {
+      "q": 8,
+      "u": "tsp",
+      "n": "Chinese sesame paste",
+      "g": "Sauce in the bowl",
+      "t": "# sesame paste",
+      "buy": ["sesamepaste",2.67],
+      "when": {"style":"xie"}
+    },
+    "x_soy": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Sauce in the bowl",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",2],
+      "when": {"style":"xie"}
+    },
+    "x_dark": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Sauce in the bowl",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",30],
+      "when": {"style":"xie"}
+    },
+    "x_chili": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Chili oil with its chili flakes",
+      "g": "Sauce in the bowl",
+      "t": "# chili oil with its flakes",
+      "buy": ["lgmcrispy",4],
+      "rec": "chili-oil",
+      "when": {"style":"xie"}
+    },
+    "g_sesame": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Chinese sesame paste",
+      "g": "Sauce in the bowl",
+      "t": "# sesame paste",
+      "buy": ["sesamepaste",1.33],
+      "when": {"style":"guardian"}
+    },
+    "g_jaroil": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Oil from the top of the sesame paste jar",
+      "g": "Sauce in the bowl",
+      "t": "about # oil from the sesame paste jar",
+      "when": {"style":"guardian"}
+    },
+    "g_yacaioil": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "g": "Sauce in the bowl",
+      "t": "# neutral oil",
+      "buy": ["oil",30],
+      "when": {"style":"guardian"}
+    },
+    "g_yacai": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Yibin yacai, rinsed and squeezed dry",
+      "note": "or Tianjin preserved vegetable, or finely chopped zhacai",
+      "g": "Sauce in the bowl",
+      "t": "# yacai",
+      "buy": ["yacai",4],
+      "when": {"style":"guardian"}
+    },
+    "g_soy": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Sauce in the bowl",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",4],
+      "when": {"style":"guardian"}
+    },
+    "g_dark": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Dark soy sauce",
+      "g": "Sauce in the bowl",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",5],
+      "when": {"style":"guardian"}
+    },
+    "g_chilioil": {
+      "q": 120,
+      "u": "ml",
+      "n": "Chili oil",
+      "note": "homemade",
+      "g": "Sauce in the bowl",
+      "t": "# chili oil",
+      "buy": ["lgmcrispy",8],
+      "rec": "chili-oil",
+      "when": {"style":"guardian"}
+    },
+    "g_sediment": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Chili sediment from the chili oil jar",
+      "g": "Sauce in the bowl",
+      "t": "# chili sediment",
+      "rec": "chili-oil",
+      "when": {"style":"guardian"}
+    },
+    "g_vinegar": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Black vinegar blend",
+      "note": "or rice vinegar",
+      "g": "Sauce in the bowl",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",0.67],
+      "rec": "vinegar-blend",
+      "when": {"style":"guardian"}
+    },
+    "g_lard": {
+      "q": 4,
+      "u": "tsp",
+      "n": "Lard, melted",
+      "g": "Sauce in the bowl",
+      "t": "# melted lard",
+      "buy": ["lard",4],
+      "opt": 1,
+      "when": {"style":"guardian"}
+    },
+    "g_pepper": {
+      "q": 0.75,
+      "u": "tsp",
+      "n": "Ground roasted Sichuan pepper",
+      "note": "½ to 1 tsp",
+      "g": "Sauce in the bowl",
+      "t": "# ground roasted Sichuan pepper",
+      "buy": ["sichpep",0.75],
+      "rec": "sichuan-pepper",
+      "when": {"style":"guardian"}
+    },
+    "g_spring": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Spring onion greens, thinly sliced",
+      "note": "from about 3 spring onions",
+      "g": "Sauce in the bowl",
+      "t": "# sliced spring onion greens",
+      "buy": ["springonion",3],
+      "when": {"style":"guardian"}
+    },
+    "g_noodles": {
+      "q": 400,
+      "u": "g",
+      "n": "Dried gluten-free noodles",
+      "note": "rice or 100% buckwheat",
+      "g": "Noodles",
+      "t": "# dried gluten-free noodles",
+      "buy": ["noodles",400],
+      "when": {"style":"guardian"}
+    },
+    "g_greens": {
+      "q": 120,
+      "u": "g",
+      "n": "Leafy greens, such as pea shoots or spinach",
+      "note": "2 handfuls",
+      "g": "Noodles",
+      "t": "# leafy greens",
+      "buy": ["softgreens",120],
+      "when": {"style":"guardian"}
+    },
+    "g_toil": {
+      "q": 90,
+      "u": "ml",
+      "n": "Neutral oil",
+      "g": "Pork topping",
+      "t": "# neutral oil",
+      "buy": ["oil",90],
+      "when": {"style":"guardian"}
+    },
+    "g_ginger": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 10 g",
+      "g": "Pork topping",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",10],
+      "when": {"style":"guardian"}
+    },
+    "g_pork": {
+      "q": 200,
+      "u": "g",
+      "n": "Minced pork, fatty",
+      "g": "Pork topping",
+      "t": "# minced pork",
+      "buy": ["pork",200],
+      "when": {"style":"guardian"}
+    },
+    "g_sherry": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Dry sherry",
+      "g": "Pork topping",
+      "t": "# dry sherry",
+      "buy": ["sherry",15],
+      "when": {"style":"guardian"}
+    },
+    "g_miso": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Rice miso, with a pinch of sugar",
+      "note": "instead of sweet flour sauce",
+      "g": "Pork topping",
+      "t": "# rice miso with a pinch of sugar",
+      "buy": ["miso",2],
+      "opt": 1,
+      "when": {"style":"guardian"}
+    },
+    "g_tsoy": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Pork topping",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",0.67],
+      "when": {"style":"guardian"}
+    },
+    "g_tdark": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Dark soy sauce",
+      "g": "Pork topping",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",2.5],
+      "when": {"style":"guardian"}
+    },
+    "g_salt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Pork topping",
+      "t": "# salt, or to taste",
+      "buy": ["salt",0.25],
+      "when": {"style":"guardian"}
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "t0",
+      "t": "Slice the spring onions",
+      "a": 3,
+      "w": 0,
+      "when": {"style":"trad"},
+      "x": "Finely slice the green parts of {t_spring}."
+    },
+    {
+      "id": "t1",
+      "t": "Bring the noodle water to a boil",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "when": {"style":"trad"},
+      "x": "Bring a large pot of water to a boil for the noodles."
+    },
+    {
+      "id": "t2",
+      "t": "Fry the yacai and the pork",
+      "a": 8,
+      "w": 0,
+      "dep": ["t0"],
+      "when": {"style":"trad"},
+      "x": "Heat {t_oil} in a wok over a high flame. Add {t_yacai} and stir-fry for about 30 seconds, until fragrant, then set aside. Add {t_oil2} to the wok and reheat, then add {t_pork} and stir-fry. As the meat separates, splash in {t_sherry}. Add {t_tsoy} and {t_salt}, and stir-fry until the meat is well cooked but not too dry. Remove from the wok and set aside."
+    },
+    {
+      "id": "t3",
+      "t": "Mix the sauce in the bowl",
+      "a": 3,
+      "w": 0,
+      "dep": ["t2"],
+      "when": {"style":"trad"},
+      "x": "Put the fried yacai into a large serving bowl with {t_lard}, the spring onion greens, {t_soy}, {t_dark}, {t_chili}, {t_vinegar} and {t_pepper}, and mix together."
+    },
+    {
+      "id": "t4",
+      "t": "Cook the noodles",
+      "a": 2,
+      "w": 6,
+      "wl": "boiling",
+      "dep": ["t1"],
+      "last": 1,
+      "when": {"style":"trad"},
+      "x": "Cook {t_noodles} as the packet says, then drain."
+    },
+    {
+      "id": "t5",
+      "t": "Serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["t3","t4"],
+      "last": 1,
+      "when": {"style":"trad"},
+      "x": "Add the noodles to the sauce in the bowl, sprinkle with the meat and serve at once. At the table, give it a good stir until the sauce and meat are evenly distributed."
+    },
+    {
+      "id": "x0",
+      "t": "Snip the chilies",
+      "a": 3,
+      "w": 0,
+      "when": {"style":"xie"},
+      "x": "Snip {x_chilies} in half and discard the seeds."
+    },
+    {
+      "id": "x1",
+      "t": "Bring the noodle water to a boil",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "when": {"style":"xie"},
+      "x": "Bring a large pot of water to a boil for the noodles."
+    },
+    {
+      "id": "x2",
+      "t": "Fry the beef topping",
+      "a": 8,
+      "w": 0,
+      "dep": ["x0"],
+      "when": {"style":"xie"},
+      "x": "Heat {x_oil} in a wok over a moderate flame. When the oil is hot but not yet smoking, add the chilies and {x_sichpep} and stir-fry briefly until the oil is spicy and fragrant, taking care not to burn the spices. Add {x_yacai} and stir-fry until hot and fragrant. Add {x_beef}, splash in {x_tsoy} and stir-fry until the meat is brown and a little crispy, but not too dry. Season with {x_tsalt}, then remove from the wok and set aside."
+    },
+    {
+      "id": "x3",
+      "t": "Mix the sauce in the bowl",
+      "a": 3,
+      "w": 0,
+      "when": {"style":"xie"},
+      "x": "Put {x_pepper}, {x_salt}, {x_sesame}, {x_soy}, {x_dark} and {x_chili} into a large serving bowl and mix together."
+    },
+    {
+      "id": "x4",
+      "t": "Cook the noodles",
+      "a": 2,
+      "w": 6,
+      "wl": "boiling",
+      "dep": ["x1"],
+      "last": 1,
+      "when": {"style":"xie"},
+      "x": "Cook {x_noodles} as the packet says, then drain."
+    },
+    {
+      "id": "x5",
+      "t": "Serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["x2","x3","x4"],
+      "last": 1,
+      "when": {"style":"xie"},
+      "x": "Add the noodles to the sauce in the bowl, sprinkle with the meat and serve at once. At the table, give it a good stir until the sauce and meat are evenly distributed."
+    },
+    {
+      "id": "g0",
+      "t": "Prepare the toppings",
+      "a": 8,
+      "w": 0,
+      "x": "Finely chop the ginger for {g_ginger}, slice the spring onion greens for {g_spring}, rinse {g_yacai} and squeeze it dry, and wash {g_greens}.",
+      "when": {"style":"guardian"}
+    },
+    {
+      "id": "g1",
+      "t": "Bring the noodle water to a boil",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "x": "Bring a large pot of water to a boil for the noodles.",
+      "when": {"style":"guardian"}
+    },
+    {
+      "id": "g2",
+      "t": "Fry the pork topping",
+      "a": 8,
+      "w": 0,
+      "dep": ["g0"],
+      "x": "Heat {g_toil} in the wok over a high flame. Add {g_ginger} and stir-fry briefly until fragrant, then add {g_pork} and stir-fry until it changes colour. Splash in {g_sherry}. When the pork has lost its water and smells delicious, tilt the wok and push the meat up one side so the oil pools at the base. Add {g_miso} to the oil and stir-fry until fragrant. Tilt the wok back, stir in the pork, then {g_tsoy} and {g_tdark}. Season with {g_salt} and set aside.",
+      "when": {"style":"guardian"}
+    },
+    {
+      "id": "g3",
+      "t": "Loosen the sesame paste",
+      "a": 2,
+      "w": 0,
+      "x": "Mix {g_sesame} with {g_jaroil} until runny.",
+      "when": {"style":"guardian"}
+    },
+    {
+      "id": "g4",
+      "t": "Fry the yacai",
+      "a": 3,
+      "w": 0,
+      "dep": ["g2"],
+      "x": "Heat {g_yacaioil} in the wok over a medium flame, add the yacai and stir-fry briefly until hot and fragrant.",
+      "when": {"style":"guardian"}
+    },
+    {
+      "id": "g5",
+      "t": "Season the bowls",
+      "a": 4,
+      "w": 0,
+      "dep": ["g3","g4"],
+      "x": "Divide the sesame paste and the yacai between 4 bowls, then add {g_soy}, {g_dark}, {g_chilioil} with {g_sediment}, {g_vinegar}, {g_lard}, {g_pepper} and {g_spring}.",
+      "when": {"style":"guardian"}
+    },
+    {
+      "id": "g6",
+      "t": "Cook the noodles and greens",
+      "a": 2,
+      "w": 6,
+      "wl": "boiling",
+      "dep": ["g1"],
+      "last": 1,
+      "x": "Boil {g_noodles} as the packet says, adding the greens for the last few seconds to wilt them. Drain well in a colander.",
+      "when": {"style":"guardian"}
+    },
+    {
+      "id": "g7",
+      "t": "Fill the bowls",
+      "a": 2,
+      "w": 0,
+      "dep": ["g6","g5","g2"],
+      "last": 1,
+      "x": "Divide the noodles and greens between the bowls and top with the pork. Mix everything together before eating.",
+      "when": {"style":"guardian"}
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses fresh or dried Chinese wheat noodles, light and dark soy sauce, Chinkiang vinegar, and Shaoxing wine or medium-dry sherry."
+    },
+    {
+      "k": "tip",
+      "t": "Serving Sichuan-style",
+      "d": "For the Sichuan way, divide the sauce between individual bowls, top each with noodles and a little meat; otherwise use one large bowl at the table."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The step times are estimates; the book gives only about 30 seconds for frying the yacai."
+    }
+  ],
+  "by": {
+    "style": {
+      "xie": {
+        "source": {"t":"Xie Laoban's dan dan noodles","by":"Fuchsia Dunlop, Land of Plenty, pp. 89–90"},
+        "native": {"t":"牛肉担担面","r":"niúròu dàndàn miàn","m":"\"beef carrying-pole noodles\""},
+        "intro": "Fuchsia Dunlop's take on the dan dan noodles of a tiny restaurant near Sichuan University: very spicy, with sesame paste and a crisp beef topping fried with chilies, Sichuan pepper and yacai.",
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop uses fresh flour-and-water wheat noodles (or fresh egg noodles) and light and dark soy sauce. In Chengdu it is served in small bowls, each with a teaspoon or two of meat."
+          },
+          {"k":"estimate","t":"Estimated times","d":"The step times are estimates; the book gives none."}
+        ]
+      },
+      "guardian": {
+        "source": {
+          "t": "Dandan noodles (The 20 best noodle recipes)",
+          "by": "Fuchsia Dunlop, The Guardian",
+          "url": "https://www.theguardian.com/food/2020/mar/23/observer-food-monthly-20-best-noodle-recipes"
+        },
+        "intro": "Sichuan's best-known street snack: noodles in a hot, numbing sauce of sesame paste, chili oil and yacai, with a crisp minced pork topping. Mix everything together at the table.",
+        "facts": [["Base recipe","2 people in the source, doubled for 4"]],
+        "equip": ["wok","large pot","colander","4 bowls"],
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop serves 2 with 200 g dried wheat noodles (or 300 g fresh), light and dark soy sauce, Shaoxing wine, Chinkiang vinegar and 1 tsp sweet flour sauce (甜面酱, tiánmiànjiàng), which is made from wheat."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "All step times are estimates: the source gives none. The rice miso in place of sweet flour sauce is untested."
+          }
+        ]
+      }
+    }
+  },
+  "history": null,
+  "svg": "dandan.svg"
+}

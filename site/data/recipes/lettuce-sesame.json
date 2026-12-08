@@ -1,0 +1,123 @@
+{
+  "id": "lettuce-sesame",
+  "short": "Lettuce in sesame sauce",
+  "cat": "Sides",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#7A9A3A",
+  "title": "Lettuce in sesame sauce",
+  "native": {"t":"麻酱鲜菜","r":"májiàng xiāncài","m":"\"fresh greens in sesame paste\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Lettuce in sesame sauce","by":"Fuchsia Dunlop, Land of Plenty, pp. 159–160"},
+  "intro": "Crisp raw lettuce under a thick, nutty sesame sauce. In Sichuan the same sauce goes on the stems of a local lettuce, cut into frilly \"phoenix tail\" pieces and sometimes blanched first.",
+  "facts": [["Base recipe","4 people with two or three other dishes, or 2 as a starter"]],
+  "ahead": [],
+  "equip": ["small bowl","serving plate"],
+  "groups": ["Vegetable","Sauce","To garnish"],
+  "opts": [
+    {
+      "id": "veg",
+      "n": "Which vegetable?",
+      "c": [
+        {"id":"lettuce","n":"Lettuce","d":"Lettuce hearts or small, crisp leaves."},
+        {"id":"cucumber","n":"Cucumber","d":"The substitute the book suggests."}
+      ]
+    }
+  ],
+  "I": {
+    "veg": {
+      "q": 340,
+      "u": "g",
+      "n": "Crisp lettuce hearts or small leaves",
+      "g": "Vegetable",
+      "t": "# crisp lettuce",
+      "buy": ["lettuce",340],
+      "by": {"veg":{"cucumber":{"n":"Cucumber","note":"about 1","t":"# cucumber","buy":["cucumber",340]}}}
+    },
+    "paste": {
+      "q": 5,
+      "u": "tbsp",
+      "n": "Chinese sesame paste",
+      "note": "or dark tahini",
+      "g": "Sauce",
+      "t": "# sesame paste",
+      "buy": ["sesamepaste",5]
+    },
+    "sesoil": {"q":2,"u":"tsp","n":"Toasted sesame oil","g":"Sauce","t":"# sesame oil","buy":["sesoil",10]},
+    "sugar": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "White sugar",
+      "note": "a pinch",
+      "g": "Sauce",
+      "t": "a pinch of sugar",
+      "buy": ["whitesugar",1]
+    },
+    "salt": {"q":0.25,"u":"tsp","n":"Salt","note":"to taste","g":"Sauce","t":"salt to taste","buy":["salt",0.25]},
+    "thin": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Neutral oil, to thin the sauce",
+      "note": "only if needed",
+      "g": "Sauce",
+      "t": "a little neutral oil",
+      "buy": ["oil",15],
+      "opt": 1
+    },
+    "seeds": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Toasted sesame seeds",
+      "g": "To garnish",
+      "t": "# toasted sesame seeds",
+      "buy": ["sesame",0.5],
+      "opt": 1
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "l0",
+      "t": "Prepare the lettuce",
+      "a": 5,
+      "w": 0,
+      "x": "Wash {veg} and shake it dry. Quarter lettuce hearts lengthwise and leave small leaves whole, then arrange the pieces neatly on a serving plate.",
+      "by": {
+        "veg": {
+          "cucumber": {
+            "t": "Prepare the cucumber",
+            "x": "Wash {veg}, halve it lengthwise and cut it on the diagonal into slices about 5 mm thick, then arrange them neatly on a serving plate."
+          }
+        }
+      }
+    },
+    {
+      "id": "l1",
+      "t": "Mix the sauce",
+      "a": 3,
+      "w": 0,
+      "x": "Mix {paste} and {sesoil} in a small bowl and season with {sugar} and {salt}. The sauce should pour thickly, like cream; if it is too stiff, thin it with {thin}."
+    },
+    {
+      "id": "l2",
+      "t": "Dress and serve",
+      "a": 1,
+      "w": 0,
+      "dep": ["l0","l1"],
+      "last": 1,
+      "x": "Pour the sauce over the vegetable, sprinkle with {seeds} and serve."
+    }
+  ],
+  "notes": [
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The book gives no times, so all step times are estimates, and so is the way to cut the cucumber."
+    }
+  ],
+  "history": null,
+  "svg": "lettuce-sesame.svg"
+}

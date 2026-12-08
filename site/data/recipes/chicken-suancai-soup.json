@@ -1,0 +1,200 @@
+{
+  "id": "chicken-suancai-soup",
+  "short": "Chicken and pickled greens soup",
+  "cat": "Soups",
+  "cuisine": "Chinese",
+  "main": ["Chicken"],
+  "col": "#7E9B4E",
+  "title": "Chicken soup with pickled mustard greens",
+  "native": {"t":"酸菜鸡丝汤","r":"suāncài jīsī tāng","m":"\"pickled-greens chicken-sliver soup\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Chicken soup with pickled mustard greens","by":"Fuchsia Dunlop, Land of Plenty, pp. 325–326"},
+  "intro": "A light, clear soup: pickled mustard greens make it gently sour and pale green, and the chicken slivers cook so briefly that they stay silky. In Sichuan it comes near the end of a meal, to refresh the palate.",
+  "facts": [["Base recipe","4 people as a starter, or 4 to 6 as the soup at the end of a Sichuan meal"]],
+  "ahead": [],
+  "equip": ["wok or saucepan","chopsticks","deep serving bowl"],
+  "groups": ["Chicken","Pork","Noodles","Marinade","Soup"],
+  "opts": [
+    {
+      "id": "main",
+      "n": "What goes in?",
+      "c": [
+        {"id":"chicken","n":"Chicken"},
+        {"id":"pork","n":"Pork","d":"Pork slivers in place of the chicken, for a less refined soup."},
+        {
+          "id": "noodles",
+          "n": "Bean thread noodles",
+          "d": "酸菜粉丝汤 (suāncài fěnsī tāng), the everyday version: glass noodles in place of the chicken."
+        }
+      ]
+    }
+  ],
+  "I": {
+    "meat": {
+      "q": 225,
+      "u": "g",
+      "n": "Chicken breasts, boneless and skinless",
+      "note": "2 small",
+      "g": "Chicken",
+      "t": "# chicken breast",
+      "buy": ["chickenbreast",225],
+      "when": {"main":["chicken","pork"]},
+      "by": {
+        "main": {"pork":{"n":"Pork tenderloin","note":"","g":"Pork","t":"# pork tenderloin","buy":["porkloin",225]}}
+      }
+    },
+    "noodles": {
+      "q": 50,
+      "u": "g",
+      "n": "Bean thread noodles (mung bean)",
+      "note": "a few skeins",
+      "g": "Noodles",
+      "t": "# bean thread noodles",
+      "buy": ["beanthread",50],
+      "when": {"main":"noodles"}
+    },
+    "wine": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Medium-dry sherry",
+      "g": "Marinade",
+      "t": "# medium-dry sherry",
+      "buy": ["sherry",10],
+      "when": {"main":["chicken","pork"]}
+    },
+    "msalt": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Salt",
+      "g": "Marinade",
+      "t": "# salt",
+      "buy": ["salt",0.5],
+      "when": {"main":["chicken","pork"]}
+    },
+    "egg": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Egg white",
+      "note": "about half an egg white",
+      "g": "Marinade",
+      "t": "# egg white",
+      "buy": ["eggs",0.5],
+      "when": {"main":["chicken","pork"]}
+    },
+    "starch": {
+      "q": 3.75,
+      "u": "tsp",
+      "n": "Cornstarch (Maizena)",
+      "g": "Marinade",
+      "t": "# cornstarch",
+      "buy": ["cornstarch",10],
+      "when": {"main":["chicken","pork"]}
+    },
+    "greens": {
+      "q": 115,
+      "u": "g",
+      "n": "Pickled mustard greens (suancai)",
+      "g": "Soup",
+      "t": "# pickled mustard greens",
+      "buy": ["suancai",115]
+    },
+    "stock": {
+      "q": 950,
+      "u": "ml",
+      "n": "Chicken stock",
+      "note": "good, ideally homemade",
+      "g": "Soup",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",950]
+    },
+    "salt": {"q":0.5,"u":"tsp","n":"Salt","note":"to taste","g":"Soup","t":"salt","buy":["salt",0.5]},
+    "pepper": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Ground white pepper",
+      "note": "to taste",
+      "g": "Soup",
+      "t": "white pepper",
+      "buy": ["whitepepper",0.25]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "s0",
+      "t": "Slice and marinate the chicken",
+      "a": 8,
+      "w": 15,
+      "wl": "marinating",
+      "when": {"main":["chicken","pork"]},
+      "x": "Cut {meat} as evenly as possible into very fine slivers, less than 5 mm thick. Put them in a bowl, add {wine}, {msalt}, {egg} and {starch}, and mix well, stirring in one direction. Leave in a cool place for about 15 minutes.",
+      "by": {"main":{"pork":{"t":"Slice and marinate the pork"}}}
+    },
+    {
+      "id": "s1",
+      "t": "Soak the noodles",
+      "a": 1,
+      "w": 25,
+      "wl": "soaking",
+      "when": {"main":"noodles"},
+      "x": "Soak {noodles} in hot water for 20 to 30 minutes, then drain."
+    },
+    {
+      "id": "s2",
+      "t": "Cut the pickled greens",
+      "a": 4,
+      "w": 0,
+      "x": "Drain {greens} and cut them into fine slivers, to match the chicken.",
+      "by": {
+        "main": {
+          "pork": {"x":"Drain {greens} and cut them into fine slivers, to match the pork."},
+          "noodles": {"x":"Drain {greens} and cut them into fine slivers."}
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "t": "Simmer the greens in the stock",
+      "a": 2,
+      "w": 10,
+      "wl": "heating and simmering",
+      "dep": ["s2"],
+      "last": 1,
+      "x": "Bring {stock} to a boil in a wok or saucepan, add the pickled greens and simmer gently for a couple of minutes, until they have lent their flavour to the broth. Season with {salt} and {pepper} to taste; keep it slightly undersalted if the soup ends the meal, as in Sichuan."
+    },
+    {
+      "id": "s4",
+      "t": "Add the chicken and serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["s0","s3"],
+      "last": 1,
+      "x": "Add the chicken slivers, separating them with chopsticks. As soon as they are cooked, pour the soup into a deep bowl and serve immediately.",
+      "by": {
+        "main": {
+          "pork": {
+            "t": "Add the pork and serve",
+            "x": "Add the pork slivers, separating them with chopsticks. As soon as they are cooked, pour the soup into a deep bowl and serve immediately."
+          },
+          "noodles": {
+            "t": "Add the noodles and serve",
+            "dep": ["s1","s3"],
+            "x": "Add the drained noodles and bring back to the boil, then pour the soup into a deep bowl and serve immediately."
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 15 minutes of marinating, the couple of minutes of simmering and the 20 to 30 minutes of soaking come from the book. The time to heat the stock, the other step times, the amount of noodles and the same marinade for pork are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "chicken-suancai-soup.svg"
+}

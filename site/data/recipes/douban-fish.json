@@ -1,0 +1,179 @@
+{
+  "id": "douban-fish",
+  "short": "Fish in chili bean sauce",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Fish and seafood"],
+  "col": "#A3452A",
+  "title": "Fish braised in chili bean sauce",
+  "native": {"t":"豆瓣鲜鱼","r":"dòubàn xiānyú","m":"\"chili-bean-paste fresh fish\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Fish braised in chili bean sauce","by":"Fuchsia Dunlop, Land of Plenty, pp. 259–262"},
+  "intro": "Sichuan home cooking: a whole fish braised in a rich, red sauce of Pixian chili bean paste, with spring onion, garlic and ginger. A dash of vinegar at the end brightens it.",
+  "facts": [["Base recipe","4 people with three other dishes, or 2 as a main course"]],
+  "ahead": [],
+  "equip": ["wok with a lid","kitchen paper","serving dish"],
+  "groups": ["Fish and marinade","Sauce"],
+  "I": {
+    "fish": {
+      "q": 700,
+      "u": "g",
+      "n": "Whole fish (carp, trout or sea bass), cleaned",
+      "note": "1 fish, head and tail on",
+      "g": "Fish and marinade",
+      "t": "# whole fish",
+      "buy": ["wholefish",700]
+    },
+    "salt": {"q":0.75,"u":"tsp","n":"Salt","g":"Fish and marinade","t":"# salt","buy":["salt",0.75]},
+    "sherry": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Medium-dry sherry",
+      "note": "1 to 2 tbsp",
+      "g": "Fish and marinade",
+      "t": "# medium-dry sherry",
+      "buy": ["sherry",23]
+    },
+    "fryoil": {"q":80,"u":"ml","n":"Neutral oil, to fry the fish","g":"Fish and marinade","t":"# oil","buy":["oil",80]},
+    "oil": {"q":4,"u":"tbsp","n":"Neutral oil, for the sauce","g":"Sauce","t":"# oil","buy":["oil",60]},
+    "paste": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Sichuan chili bean paste (doubanjiang)",
+      "g": "Sauce",
+      "t": "# chili bean paste",
+      "buy": ["doubanjiang",4]
+    },
+    "ginger": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 10 g",
+      "g": "Sauce",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",10]
+    },
+    "garlic": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Garlic, finely chopped",
+      "note": "about 3 cloves",
+      "g": "Sauce",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",3]
+    },
+    "stock": {"q":315,"u":"ml","n":"Chicken stock","g":"Sauce","t":"# chicken stock","buy":["chickenstock",315]},
+    "sugar": {"q":1,"u":"tsp","n":"White sugar","g":"Sauce","t":"# sugar","buy":["whitesugar",4]},
+    "soy": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "note": "1 to 2 tsp",
+      "g": "Sauce",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",0.5]
+    },
+    "starch": {
+      "q": 1.25,
+      "u": "tsp",
+      "n": "Cornstarch (Maizena), mixed with 1 tbsp cold water",
+      "g": "Sauce",
+      "t": "# cornstarch mixed with 1 tbsp cold water",
+      "buy": ["cornstarch",4]
+    },
+    "vinegar": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Black vinegar blend",
+      "g": "Sauce",
+      "t": "# black vinegar blend",
+      "buy": ["ricevinegar",0.17],
+      "rec": "vinegar-blend"
+    },
+    "spring": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onions, green parts only, finely sliced",
+      "g": "Sauce",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",3]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "f0",
+      "t": "Score and marinate the fish",
+      "a": 5,
+      "w": 15,
+      "wl": "marinating",
+      "x": "With a cleaver or sharp knife, make 4 or 5 shallow diagonal cuts into each side of {fish}, and pierce its head. Rub it inside and out with {salt} and {sherry}, and leave to marinate while you prepare the rest."
+    },
+    {
+      "id": "f1",
+      "t": "Prepare the sauce ingredients",
+      "a": 5,
+      "w": 0,
+      "x": "Finely chop {ginger} and {garlic}, finely slice {spring}, and mix {starch}."
+    },
+    {
+      "id": "f2",
+      "t": "Fry the fish",
+      "a": 5,
+      "w": 0,
+      "dep": ["f0"],
+      "last": 1,
+      "x": "Heat {fryoil} in a seasoned wok over a high flame until smoking. Dry the fish with kitchen paper and fry it briefly on each side, just to crisp the skin. Remove and set aside, then rinse and dry the wok."
+    },
+    {
+      "id": "f3",
+      "t": "Make the sauce",
+      "a": 3,
+      "w": 0,
+      "dep": ["f1","f2"],
+      "last": 1,
+      "x": "Return the wok to a medium flame with {oil}. When hot, add {paste} and stir-fry for 20 to 30 seconds, until the oil is red and smells delicious. Add the ginger and garlic and stir-fry for about 20 seconds more, until fragrant. Pour in {stock}, turn up the heat and bring to a boil. Season with {sugar} and {soy}."
+    },
+    {
+      "id": "f4",
+      "t": "Braise the fish",
+      "a": 2,
+      "w": 9,
+      "wl": "simmering",
+      "dep": ["f3"],
+      "last": 1,
+      "x": "Gently place the fish in the wok and spoon some sauce over it. Turn the heat down, cover and simmer for 8 to 10 minutes, until the fish is cooked and has absorbed some of the flavours, turning it once and spooning over more sauce."
+    },
+    {
+      "id": "f5",
+      "t": "Thicken and serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["f4"],
+      "last": 1,
+      "x": "Gently transfer the fish to a serving dish. Stir the starch mixture into the sauce until it thickens, add {vinegar} and the spring onions, stir a couple of times and pour the sauce over the fish."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses Shaoxing wine or medium-dry sherry, ordinary light soy sauce, everyday stock or chicken stock, Chinkiang vinegar and peanut oil. The fish can be deep-fried instead of shallow-fried, if you have the oil handy."
+    },
+    {
+      "k": "tip",
+      "t": "Tofu in the leftover sauce",
+      "d": "In Sichuan, leftover sauce often gets a second use: simmer thick slices of tofu in lightly salted water for about 5 minutes, then for a few minutes in the reheated sauce."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 20 to 30 seconds for the paste and the 8 to 10 minutes of simmering come from the book; the other step times are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "douban-fish.svg"
+}

@@ -1,0 +1,249 @@
+{
+  "id": "chili-oil",
+  "short": "Chili oil",
+  "cat": "Sauces and condiments",
+  "cuisine": "Chinese",
+  "main": [],
+  "col": "#C0392B",
+  "title": "Sichuan chili oil",
+  "native": {"t":"红油","r":"hóngyóu","m":"\"red oil\": chili oil, the base of countless Sichuan dressings"},
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 0.5,
+  "yu": ["jar (about 500 ml)","jars (about 500 ml each)"],
+  "opts": [
+    {
+      "id": "style",
+      "n": "Which chili oil?",
+      "c": [
+        {
+          "id": "dunlop",
+          "n": "Fuchsia Dunlop's",
+          "d": "Simple and quick: hot oil poured over chili flakes, with a little ginger and star anise.",
+          "svg": "chili-oil-dunlop.svg"
+        },
+        {
+          "id": "woks",
+          "n": "The Woks of Life's",
+          "d": "Spice-infused: the oil steeps with star anise, cinnamon, bay and Sichuan pepper for 30 minutes first.",
+          "svg": "chili-oil-woks.svg"
+        }
+      ]
+    }
+  ],
+  "by": {
+    "style": {
+      "woks": {
+        "source": {
+          "t": "How to Make Chili Oil",
+          "by": "The Woks of Life",
+          "url": "https://thewoksoflife.com/how-to-make-chili-oil/"
+        }
+      }
+    }
+  },
+  "source": {"t":"Chilli oil","by":"Fuchsia Dunlop"},
+  "intro": "Sichuan chili oil to keep in the fridge: for dressings, noodles, dumplings and cold dishes. Choose Fuchsia Dunlop's quick version or The Woks of Life's spice-infused one.",
+  "facts": [["Makes","about 500 ml"]],
+  "ahead": ["Use a dry, heatproof glass jar with room for foaming; the oil must not touch water."],
+  "equip": [
+    "heatproof glass jar or bowl for 500 ml plus room for foaming",
+    "small pot",
+    "kitchen thermometer",
+    "fine sieve"
+  ],
+  "groups": ["Chili","Oil and spices","Seasoning"],
+  "I": {
+    "flakes": {
+      "q": 45,
+      "u": "g",
+      "n": "Sichuan chili flakes, with seeds",
+      "g": "Chili",
+      "t": "# chili flakes",
+      "buy": ["chiliflakes",45],
+      "by": {"style":{"woks":{"q":80,"buy":["chiliflakes",80]}}},
+      "note": "facing-heaven (bullet) chili flakes, as Dunlop uses; er jing tiao gives a milder, redder oil"
+    },
+    "oil": {
+      "q": 475,
+      "u": "ml",
+      "n": "Neutral oil (peanut, rapeseed or corn)",
+      "g": "Oil and spices",
+      "t": "# oil",
+      "buy": ["oil",475]
+    },
+    "ginger": {
+      "q": 10,
+      "u": "g",
+      "n": "Fresh ginger, unpeeled, crushed",
+      "note": "optional",
+      "g": "Oil and spices",
+      "t": "a small piece of ginger",
+      "buy": ["ginger",10],
+      "opt": 1,
+      "when": {"style":"dunlop"}
+    },
+    "anise": {
+      "q": 1,
+      "u": "",
+      "n": "Star anise",
+      "g": "Oil and spices",
+      "t": "# star anise",
+      "buy": ["anise",1],
+      "by": {"style":{"woks":{"q":3,"buy":["anise",3]}}}
+    },
+    "cinnamon": {
+      "q": 0.5,
+      "u": "",
+      "n": "Cinnamon stick, preferably cassia",
+      "g": "Oil and spices",
+      "t": "# cinnamon stick|# cinnamon sticks",
+      "buy": ["cinnamon",0.5],
+      "when": {"style":"woks"}
+    },
+    "bay": {
+      "q": 1,
+      "u": "",
+      "n": "Bay leaf",
+      "g": "Oil and spices",
+      "t": "# bay leaf|# bay leaves",
+      "buy": ["bay",1],
+      "when": {"style":"woks"}
+    },
+    "sichpep": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Sichuan pepper",
+      "g": "Oil and spices",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",6],
+      "when": {"style":"woks"}
+    },
+    "cardamom": {
+      "q": 1,
+      "u": "",
+      "n": "Black cardamom pod",
+      "note": "optional",
+      "g": "Oil and spices",
+      "t": "# black cardamom pod|# black cardamom pods",
+      "buy": ["blackcardamom",1],
+      "opt": 1,
+      "when": {"style":"woks"}
+    },
+    "cloves": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Cloves",
+      "note": "optional",
+      "g": "Oil and spices",
+      "t": "# cloves",
+      "buy": ["cloves",1],
+      "opt": 1,
+      "when": {"style":"woks"}
+    },
+    "garlic": {
+      "q": 2,
+      "u": "",
+      "n": "Garlic cloves, crushed",
+      "note": "optional",
+      "g": "Oil and spices",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",2],
+      "opt": 1,
+      "when": {"style":"woks"}
+    },
+    "salt": {"q":1,"u":"tsp","n":"Salt","g":"Seasoning","t":"# salt","buy":["salt",1],"when":{"style":"woks"}}
+  },
+  "scaleNote": "For a smaller batch, keep the oil at least 3 cm deep in the pot so the temperature can be measured.",
+  "steps": [
+    {
+      "id": "c0",
+      "t": "Get the chili ready",
+      "a": 3,
+      "w": 0,
+      "x": "Put {flakes} and {anise} in a heatproof glass jar big enough for 500 ml plus foaming.",
+      "by": {"style":{"woks":{"x":"Put {flakes} in a heatproof bowl or jar big enough for 500 ml plus foaming."}}}
+    },
+    {
+      "id": "c1",
+      "t": "Heat the oil",
+      "a": 5,
+      "w": 0,
+      "x": "Heat {oil} with {ginger} over high heat until it just starts to smoke. Never leave it.",
+      "by": {
+        "style": {
+          "woks": {
+            "t": "Infuse the oil",
+            "a": 5,
+            "w": 30,
+            "wl": "infusing on low heat",
+            "x": "Put {oil} in a pot with at least 5 cm of room above it, with {anise}, {cinnamon}, {bay}, {sichpep}, {cardamom}, {cloves} and {garlic}. Heat over medium, then turn down to low and hold the oil at 110 to 120 °C, with small bubbles rising, for 30 minutes to 1 hour. Take out the garlic once it browns."
+          }
+        }
+      }
+    },
+    {
+      "id": "c2",
+      "t": "Bring the oil to pouring temperature",
+      "a": 2,
+      "w": 10,
+      "wl": "cooling to 107 to 121 °C",
+      "dep": ["c1"],
+      "x": "Take the oil off the heat, remove the ginger and let it cool for about 10 minutes, to 107 to 121 °C: hotter burns the chili, cooler leaves it flat.",
+      "by": {
+        "style": {
+          "woks": {
+            "w": 5,
+            "wl": "heating",
+            "x": "Strain out the spices if they are very dark. Heat the oil to the temperature that suits your chili flakes: 160 to 175 °C for fresh, bright-red flakes, 120 to 135 °C for drier ones, 110 to 120 °C for very dark roasted ones. Test a pinch of flakes first: they should sizzle without turning black."
+          }
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "t": "Pour and cool",
+      "a": 2,
+      "w": 60,
+      "wl": "cooling",
+      "dep": ["c0","c2"],
+      "x": "Pour the oil onto the chili, stir once or twice and leave to cool in a shady place. Usable at once; better after 2 days.",
+      "by": {
+        "style": {
+          "woks": {
+            "x": "Pour the hot oil through a sieve onto the chili flakes and stir: it should smell like popcorn, not burnt. Stir in {salt} and leave to cool, then store in clean jars in the fridge."
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "why",
+      "t": "Why the temperature matters",
+      "d": "Too hot and the chili burns and turns bitter; too cool and the oil stays flat and dull. A kitchen thermometer makes it easy."
+    },
+    {
+      "k": "tip",
+      "t": "Which chili flakes",
+      "d": "Use Sichuan chili flakes, which are bright red with few seeds. Italian red pepper flakes give a dull, burnt-tasting oil."
+    },
+    {
+      "k": "tip",
+      "t": "With black beans",
+      "d": "For Lao Gan Ma-style black beans in chili oil, make the spicy black bean sauce."
+    },
+    {
+      "k": "tip",
+      "t": "Keeping it",
+      "d": "Use clean, dry spoons. The Woks of Life keeps its oil up to 6 months in the fridge."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated amounts and times",
+      "d": "The Woks of Life amounts are scaled to 475 ml of oil."
+    }
+  ],
+  "history": [["1","7 Dec 2026","Fuchsia Dunlop and The Woks of Life versions","Not yet tested"]],
+  "svg": "chili-oil.svg"
+}

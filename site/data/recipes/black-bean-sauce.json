@@ -1,0 +1,133 @@
+{
+  "id": "black-bean-sauce",
+  "short": "Black bean sauce",
+  "cat": "Sauces and condiments",
+  "cuisine": "Chinese",
+  "main": [],
+  "col": "#5A3A24",
+  "title": "Spicy black bean sauce",
+  "native": {
+    "t": "豆豉辣酱",
+    "r": "dòuchǐ làjiàng",
+    "m": "fermented black bean chili sauce, like Lao Gan Ma's black beans in chili oil"
+  },
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 0.5,
+  "yu": ["jar","jars"],
+  "source": {
+    "t": "Black Bean Sauce, Homemade Spicy Version",
+    "by": "China Sichuan Food",
+    "url": "https://www.chinasichuanfood.com/black-bean-sauce-homemade-spicy-version/"
+  },
+  "intro": "Garlicky fermented black beans in chili oil, with peanuts and sesame: a homemade version of Lao Gan Ma's black beans in chili oil. Eat it with rice or noodles, or add a spoonful to the poached beef broth.",
+  "facts": [["Makes","about 1 jar of 400 ml"],["Keeps","several months, covered with oil"]],
+  "ahead": ["Let it rest 1 to 2 days before eating, so the flavours blend."],
+  "equip": ["wok or frying pan","airtight glass jar"],
+  "groups": ["Main","Seasoning"],
+  "I": {
+    "beans": {
+      "q": 150,
+      "u": "g",
+      "n": "Fermented black beans (douchi)",
+      "note": "about 1 cup",
+      "g": "Main",
+      "t": "# fermented black beans",
+      "buy": ["blackbeans",150]
+    },
+    "garlic": {
+      "q": 70,
+      "u": "g",
+      "n": "Garlic, finely chopped",
+      "note": "about 15 cloves, ½ cup",
+      "g": "Main",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",15]
+    },
+    "oil": {"q":240,"u":"ml","n":"Neutral oil","g":"Main","t":"# oil","buy":["oil",240]},
+    "peanuts": {"q":2,"u":"tbsp","n":"Roasted peanuts","g":"Seasoning","t":"# roasted peanuts","buy":["peanuts",20]},
+    "sesame": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Toasted sesame seeds",
+      "g": "Seasoning",
+      "t": "# toasted sesame seeds",
+      "buy": ["sesame",3]
+    },
+    "chili": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Sichuan chili flakes",
+      "g": "Seasoning",
+      "t": "# Sichuan chili flakes",
+      "buy": ["chiliflakes",7],
+      "note": "facing-heaven"
+    },
+    "fivespice": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Five-spice powder",
+      "g": "Seasoning",
+      "t": "# five-spice powder",
+      "buy": ["fivespice",1],
+      "rec": "five-spice"
+    },
+    "soy": {"q":1,"u":"tbsp","n":"Light soy sauce","g":"Seasoning","t":"# light soy sauce","buy":["gfsoy",1]},
+    "sugar": {"q":1,"u":"tsp","n":"White sugar","g":"Seasoning","t":"# sugar","buy":["whitesugar",4]}
+  },
+  "scaleNote": "",
+  "steps": [
+    {"id":"s0","t":"Chop the garlic","a":15,"w":0,"x":"Finely chop {garlic}."},
+    {
+      "id": "s1",
+      "t": "Dry-fry the black beans",
+      "a": 2,
+      "w": 0,
+      "x": "Stir-fry {beans} in a dry pan for 1 to 2 minutes, until they separate. Tip them out."
+    },
+    {
+      "id": "s2",
+      "t": "Fry the garlic and beans",
+      "a": 10,
+      "w": 0,
+      "dep": ["s0","s1"],
+      "x": "Heat {oil} in the pan over medium heat and fry the garlic until fragrant. Add the black beans and fry on low heat for 5 to 8 minutes."
+    },
+    {
+      "id": "s3",
+      "t": "Season",
+      "a": 2,
+      "w": 0,
+      "dep": ["s2"],
+      "x": "Stir in {peanuts}, {sesame}, {chili} and {fivespice}, then {sugar} and {soy}. Take off the heat and let cool."
+    },
+    {
+      "id": "s4",
+      "t": "Rest",
+      "a": 2,
+      "w": 1440,
+      "wl": "resting",
+      "dep": ["s3"],
+      "x": "Spoon into an airtight jar, making sure the oil covers everything, and leave for 1 to 2 days for the flavours to blend."
+    }
+  ],
+  "notes": [
+    {
+      "k": "tip",
+      "t": "Gluten-free swaps",
+      "d": "Ordinary light soy sauce usually contains wheat, and some fermented black beans and five-spice blends do too: use a gluten-free soy sauce, gluten-free black beans and the homemade five-spice."
+    },
+    {
+      "k": "tip",
+      "t": "Keeping it",
+      "d": "Several months in an airtight jar, as long as everything stays covered with oil. Use a clean, dry spoon."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated weights and times",
+      "d": "The original gives cups; the weights in grams and the chopping time are estimates."
+    }
+  ],
+  "history": [["1","7 Dec 2026","First version, from China Sichuan Food with gluten-free swaps","Not yet tested"]],
+  "svg": "black-bean-sauce.svg"
+}

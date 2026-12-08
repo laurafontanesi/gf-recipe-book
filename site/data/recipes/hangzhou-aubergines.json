@@ -1,0 +1,190 @@
+{
+  "id": "hangzhou-aubergines",
+  "short": "Hangzhou aubergines",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#5E3B55",
+  "title": "Hangzhou aubergines with minced pork",
+  "native": {"t":"肉末茄子","r":"ròumò qiézi","m":"\"minced-meat aubergines\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Hangzhou aubergines (rou mo qie zi), from Every Grain of Rice",
+    "by": "Fuchsia Dunlop, The Guardian, 26 July 2021"
+  },
+  "intro": "Everyday Hangzhou home cooking, as a chef at the Hangzhou Jiujia restaurant showed it to Dunlop: soft fried aubergines in a rich fermented sauce with a little minced pork.",
+  "facts": [["Base recipe","4 people, as part of a Chinese meal"]],
+  "ahead": [],
+  "equip": ["wok","colander","slotted spoon","kitchen paper"],
+  "opts": [
+    {
+      "id": "meat",
+      "n": "Pork",
+      "c": [
+        {"id":"pork","n":"With minced pork"},
+        {"id":"veg","n":"Vegetarian","d":"No pork, and water or vegetable stock in place of the stock."}
+      ]
+    }
+  ],
+  "groups": ["Aubergines","Sauce"],
+  "I": {
+    "aub": {"q":400,"u":"g","n":"Aubergines","g":"Aubergines","t":"# aubergines","buy":["aubergine",400]},
+    "salt": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Salt, for the aubergines",
+      "note": "a little",
+      "g": "Aubergines",
+      "t": "# salt",
+      "buy": ["salt",1]
+    },
+    "fryoil": {
+      "q": 350,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Aubergines",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",350]
+    },
+    "oil": {"q":1.5,"u":"tbsp","n":"Neutral oil","note":"1 to 2 tbsp","g":"Sauce","t":"# oil","buy":["oil",23]},
+    "pork": {
+      "q": 60,
+      "u": "g",
+      "n": "Minced pork",
+      "note": "50 to 75 g",
+      "g": "Sauce",
+      "t": "# minced pork",
+      "buy": ["pork",60],
+      "when": {"meat":"pork"}
+    },
+    "ginger": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 7 g",
+      "g": "Sauce",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",7]
+    },
+    "miso": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Rice miso, with a pinch of sugar",
+      "note": "in place of sweet fermented sauce",
+      "g": "Sauce",
+      "t": "# rice miso with a pinch of sugar",
+      "buy": ["miso",3]
+    },
+    "stock": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Chicken stock",
+      "g": "Sauce",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",30],
+      "by": {
+        "meat": {
+          "veg": {"n":"Vegetable stock","note":"or water","t":"# vegetable stock or water","buy":["vegstock",30]}
+        }
+      }
+    },
+    "sherry": {"q":1,"u":"tbsp","n":"Dry sherry","g":"Sauce","t":"# dry sherry","buy":["sherry",15]},
+    "soy": {"q":1,"u":"tsp","n":"Light soy sauce","g":"Sauce","t":"# light soy sauce","buy":["gfsoy",0.33]},
+    "dark": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Sauce",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",2.5]
+    },
+    "sugar": {"q":0.5,"u":"tsp","n":"White sugar","g":"Sauce","t":"# sugar","buy":["whitesugar",2]},
+    "starch": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Potato starch, mixed with 2 tsp cold water",
+      "g": "Sauce",
+      "t": "# potato starch mixed with 2 tsp cold water",
+      "buy": ["potatostarch",0.25]
+    },
+    "spring": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Spring onion greens, finely chopped",
+      "note": "from about 2 spring onions",
+      "g": "Sauce",
+      "t": "# chopped spring onion greens",
+      "buy": ["springonion",2]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "z0",
+      "t": "Cut and salt the aubergines",
+      "a": 5,
+      "w": 30,
+      "wl": "draining",
+      "x": "Cut {aub} lengthwise into 2 cm slices, then into 2 cm strips, and cut these into 5 to 6 cm lengths. Sprinkle with {salt}, mix well and leave in a colander to drain for about 30 minutes."
+    },
+    {"id":"z1","t":"Heat the oil","a":1,"w":8,"wl":"heating","x":"Heat {fryoil} in a wok to 180 to 200 °C."},
+    {
+      "id": "z2",
+      "t": "Deep-fry the aubergines",
+      "a": 8,
+      "w": 0,
+      "dep": ["z0","z1"],
+      "x": "Shake the aubergines dry and deep-fry them in a couple of batches until slightly golden. Lift them out with a slotted spoon onto kitchen paper."
+    },
+    {
+      "id": "z3",
+      "t": "Prepare the seasonings",
+      "a": 4,
+      "w": 0,
+      "x": "Finely chop {ginger} and {spring}, mix {miso}, and mix {starch}."
+    },
+    {
+      "id": "z4",
+      "t": "Cook the sauce",
+      "a": 4,
+      "w": 0,
+      "dep": ["z2","z3"],
+      "last": 1,
+      "x": "Drain off the deep-frying oil, rinse the wok if necessary and return it to a high flame. When it is hot again, add {oil}, swirl it around, then add {pork} and stir-fry over a medium flame until the meat has lost its pinkness and the oil has cleared again. Add the ginger and stir until fragrant, then the miso and stir until it smells delicious too. Add {stock}, {sherry}, {soy}, {dark} and {sugar}, return the aubergines and mix well.",
+      "by": {
+        "meat": {
+          "veg": {
+            "x": "Drain off the deep-frying oil, rinse the wok if necessary and return it to a high flame. When it is hot again, add {oil}, swirl it around and turn the heat to medium. Add the ginger and stir until fragrant, then the miso and stir until it smells delicious too. Add {stock}, {sherry}, {soy}, {dark} and {sugar}, return the aubergines and mix well."
+          }
+        }
+      }
+    },
+    {
+      "id": "z5",
+      "t": "Thicken and serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["z4"],
+      "last": 1,
+      "x": "Toss the aubergines in the sauce, then stir the starch mixture and pour it into the centre of the wok, stirring briskly. Add the spring onions, stir a few times and serve."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses 1 tbsp sweet fermented sauce (甜面酱, tiánmiànjiàng), which is made from wheat, Shaoxing wine and ordinary soy sauces. In China, cooks do not salt the aubergines before frying; she finds salting gives a better, less oily result."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 30 minutes of salting comes from the source; the other step times, and the rice miso in place of sweet fermented sauce, are untested."
+    }
+  ],
+  "history": null,
+  "svg": "hangzhou-aubergines.svg"
+}

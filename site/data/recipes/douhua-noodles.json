@@ -1,0 +1,110 @@
+{
+  "id": "douhua-noodles",
+  "short": "Noodles with soft tofu",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Noodles","Tofu"],
+  "col": "#B3402A",
+  "title": "Spicy noodles with soft tofu",
+  "native": {"t":"豆花面","r":"dòuhuā miàn","m":"\"tofu-flower noodles\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Spicy noodles with soft bean curd","by":"Fuchsia Dunlop, Land of Plenty, pp. 92–93"},
+  "intro": "A Chengdu street snack named after its topping of soft tofu: noodles with a generous spoonful of tender tofu, in a sauce of sesame paste, chili oil and soy, with yacai, spring onion and crunchy peanuts. A filling vegetarian lunch, traditionally made with flat noodles.",
+  "facts": [["Base recipe","4 people as a starter or snack, or 2 for a hearty lunch"]],
+  "ahead": [],
+  "equip": ["2 pots","large serving bowl, or 4 small ones"],
+  "groups": ["Noodles and tofu","Sauce","To scatter"],
+  "I": {
+    "tofu": {
+      "q": 450,
+      "u": "g",
+      "n": "Silken tofu",
+      "note": "or tofu flower (douhua)",
+      "g": "Noodles and tofu",
+      "t": "# silken tofu",
+      "buy": ["silkentofu",450]
+    },
+    "tsalt": {"q":0.5,"u":"tsp","n":"Salt, for the tofu water","g":"Noodles and tofu","t":"# salt","buy":["salt",0.5]},
+    "noodles": {
+      "q": 285,
+      "u": "g",
+      "n": "Gluten-free noodles",
+      "note": "flat ones if you can find them",
+      "t": "# gluten-free noodles",
+      "g": "Noodles and tofu",
+      "buy": ["noodles",285]
+    },
+    "paste": {"q":3,"u":"tbsp","n":"Chinese sesame paste","g":"Sauce","t":"# sesame paste","buy":["sesamepaste",3]},
+    "chilioil": {"q":3,"u":"tbsp","n":"Chili oil","g":"Sauce","t":"# chili oil","buy":["lgmcrispy",3],"rec":"chili-oil"},
+    "soy": {"q":2,"u":"tbsp","n":"Light soy sauce","g":"Sauce","t":"# light soy sauce","buy":["gfsoy",2]},
+    "dark": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Sauce",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",30]
+    },
+    "sesoil": {"q":2,"u":"tsp","n":"Toasted sesame oil","g":"Sauce","t":"# sesame oil","buy":["sesoil",10]},
+    "yacai": {"q":4,"u":"tbsp","n":"Yibin yacai","g":"To scatter","t":"# yacai","buy":["yacai",4]},
+    "spring": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onions, green parts only",
+      "g": "To scatter",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",3]
+    },
+    "peanuts": {
+      "q": 35,
+      "u": "g",
+      "n": "Roasted peanuts, unsalted",
+      "note": "¼ cup",
+      "g": "To scatter",
+      "t": "# roasted peanuts",
+      "buy": ["peanuts",35]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "h0",
+      "t": "Warm the tofu",
+      "a": 2,
+      "w": 10,
+      "wl": "simmering",
+      "x": "Put {tofu} to simmer very gently in a pot of water with {tsalt}."
+    },
+    {
+      "id": "h1",
+      "t": "Prepare the toppings and sauce",
+      "a": 5,
+      "w": 0,
+      "x": "Rinse {yacai} and chop it finely. Finely slice {spring}. Combine {paste}, {chilioil}, {soy}, {dark} and {sesoil} in a large serving bowl."
+    },
+    {
+      "id": "h2",
+      "t": "Cook the noodles and serve",
+      "a": 3,
+      "w": 8,
+      "wl": "noodles cooking",
+      "dep": ["h0","h1"],
+      "last": 1,
+      "x": "Cook {noodles} as the packet says, drain well and put them in the serving bowl. Drain the tofu and lay it on top. Scatter with {peanuts}, the yacai and the spring onions, and serve at once. Traditionally it is served in 4 individual bowls, for everyone to mix their own."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses dried Chinese flat wheat noodles (chive-leaf noodles, 韭菜叶面条) and ordinary light and dark soy sauce; the peanuts can be deep-fried or roasted."
+    },
+    {"k":"estimate","t":"Estimated times","d":"The book gives no times; all step times are estimates."}
+  ],
+  "history": null,
+  "svg": "douhua-noodles.svg"
+}

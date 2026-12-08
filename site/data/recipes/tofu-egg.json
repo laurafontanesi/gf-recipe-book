@@ -1,0 +1,143 @@
+{
+  "id": "tofu-egg",
+  "short": "Tofu and egg one pot",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Tofu","Eggs"],
+  "col": "#D9A441",
+  "title": "Tofu and egg one pot",
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Egg and Tofu One Pot",
+    "by": "Elaine, China Sichuan Food",
+    "url": "https://www.chinasichuanfood.com/one-pot-tofu-and-egg/"
+  },
+  "intro": "A quick everyday dish: silken tofu set in a layer of beaten egg, then simmered for a few minutes in a garlicky chili sauce and finished with fresh chili and coriander.",
+  "facts": [["Base recipe","5 eggs and 1 box of tofu, for 4 to 5 people with rice and another dish"]],
+  "ahead": [],
+  "equip": ["wide pan with a lid or wok","small bowl"],
+  "groups": ["Egg and tofu","Sauce","To finish"],
+  "I": {
+    "eggs": {"q":5,"u":"","n":"Eggs","g":"Egg and tofu","t":"# egg|# eggs","buy":["eggs",5]},
+    "tofu": {
+      "q": 350,
+      "u": "g",
+      "n": "Silken tofu",
+      "note": "1 box, or soft tofu",
+      "g": "Egg and tofu",
+      "t": "# silken tofu",
+      "buy": ["silkentofu",350]
+    },
+    "oil": {"q":2,"u":"tbsp","n":"Neutral oil","g":"Egg and tofu","t":"# oil","buy":["oil",30]},
+    "water": {
+      "q": 80,
+      "u": "ml",
+      "n": "Water",
+      "note": "start with less; add more only if it gets dry",
+      "g": "Egg and tofu",
+      "t": "# water"
+    },
+    "sauce": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Chili garlic sauce",
+      "note": "homemade or bottled, or another chili sauce; plus a little to finish",
+      "g": "Sauce",
+      "t": "# chili garlic sauce",
+      "buy": ["chiligarlic",2],
+      "rec": "chili-garlic-sauce"
+    },
+    "soy": {"q":1,"u":"tbsp","n":"Light soy sauce","g":"Sauce","t":"# light soy sauce","buy":["gfsoy",1]},
+    "sesoil": {"q":1,"u":"tbsp","n":"Toasted sesame oil","g":"Sauce","t":"# sesame oil","buy":["sesoil",15]},
+    "sugar": {"q":0.25,"u":"tsp","n":"White sugar","g":"Sauce","t":"# sugar","buy":["whitesugar",1]},
+    "salt": {"q":0.5,"u":"tsp","n":"Salt","g":"Sauce","t":"# salt","buy":["salt",0.5]},
+    "pepper": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Ground white pepper",
+      "note": "or black",
+      "g": "Sauce",
+      "t": "# ground pepper",
+      "buy": ["whitepepper",0.25]
+    },
+    "swater": {"q":2,"u":"tbsp","n":"Water, for the sauce","g":"Sauce","t":"# water"},
+    "chili": {
+      "q": 2,
+      "u": "",
+      "n": "Fresh red chilies, in rings",
+      "note": "to taste",
+      "g": "To finish",
+      "t": "# fresh chili|# fresh chilies",
+      "buy": ["freshchili",2]
+    },
+    "cilantro": {
+      "q": 1,
+      "u": "",
+      "n": "Cilantro, in short lengths",
+      "note": "a small handful",
+      "g": "To finish",
+      "t": "a small handful of cilantro",
+      "buy": ["cilantro",0.5]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "t0",
+      "t": "Prepare everything",
+      "a": 8,
+      "w": 0,
+      "x": "Whisk {eggs} well. In a small bowl, combine {sauce}, {soy}, {sesoil}, {sugar}, {salt}, {pepper} and {swater}. Release {tofu} from its box (loosen the edges, turn it out onto a plate, snip two opposite corners of the box and blow in) and cut it into small cubes. Cut {chili} into rings and {cilantro} into short lengths."
+    },
+    {
+      "id": "t1",
+      "t": "Set the egg around the tofu",
+      "a": 3,
+      "w": 0,
+      "dep": ["t0"],
+      "last": 1,
+      "x": "Heat {oil} in a wide pan until very hot and pour in the egg. While the top is still runny, add the tofu, so the egg coats it."
+    },
+    {
+      "id": "t2",
+      "t": "Simmer",
+      "a": 1,
+      "w": 5,
+      "wl": "simmering",
+      "dep": ["t1"],
+      "last": 1,
+      "x": "Pour in the sauce and {water}, lower the heat and simmer for 5 minutes, adding a little more water only if it gets dry."
+    },
+    {
+      "id": "t3",
+      "t": "Finish and serve",
+      "a": 1,
+      "w": 0,
+      "dep": ["t2"],
+      "last": 1,
+      "x": "Sprinkle with the chili, a little more chili garlic sauce if you like, and the cilantro. Serve hot."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "The source uses ordinary light soy sauce and ½ cup of water; readers found it too watery, and the author suggests starting with less."
+    },
+    {
+      "k": "warning",
+      "t": "Milder versions",
+      "d": "For a dish that is not spicy, the author suggests oyster or hoisin sauce in place of the chili sauce: most oyster and hoisin sauces contain wheat, so check the label."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 5 minutes of simmering come from the source; the step times, the oil, the water and the tofu weight are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "tofu-egg.svg"
+}

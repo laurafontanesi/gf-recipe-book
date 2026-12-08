@@ -1,0 +1,629 @@
+{
+  "id": "poached-beef",
+  "short": "Boiled beef",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Beef"],
+  "col": "#A3452A",
+  "title": "Boiled beef slices in a fiery sauce",
+  "native": {
+    "t": "水煮牛肉",
+    "r": "shuǐzhǔ niúròu",
+    "m": "\"water-boiled beef\": a mild-sounding name for one of the spiciest Sichuan dishes"
+  },
+  "status": ["ok","Tested"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Sichuan Spicy Poached Beef",
+    "by": "Souped Up Recipes",
+    "url": "https://curatedkitchenware.com/blogs/soupeduprecipes/sichuan-spicy-poached-beef"
+  },
+  "intro": "Tender, velveted beef poached in a spicy doubanjiang broth over crunchy vegetables, then topped with toasted chilies, garlic and sizzling oil. Compared with the original: more beef, a spoonful of black bean chili sauce in the broth and no pickled chilies.",
+  "facts": [["Base recipe","4 people, with rice"]],
+  "ahead": [
+    "Slice the beef 3 mm thin; it is easiest half-frozen, or ask the butcher.",
+    "Mince the garlic for the topping and cut the vegetables while the beef marinates; the cooking itself goes last, just before serving."
+  ],
+  "equip": ["wok","blender or small food processor","fine sieve","deep serving bowl"],
+  "groups": ["Marinade","Topping","Vegetables underneath","Broth"],
+  "I": {
+    "beef": {
+      "q": 400,
+      "u": "g",
+      "n": "Beef rump (Rindshuft), sliced 3 mm thin",
+      "note": "sirloin or fillet also work",
+      "g": "Marinade",
+      "t": "# beef",
+      "buy": ["beef",400],
+      "when": {"v":"soup"}
+    },
+    "msalt": {"q":0.75,"u":"tsp","n":"Salt","g":"Marinade","t":"# salt","buy":["salt",0.75],"when":{"v":"soup"}},
+    "soda": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Baking soda (Natron)",
+      "g": "Marinade",
+      "t": "# baking soda",
+      "buy": ["bakingsoda",0.25],
+      "when": {"v":"soup"}
+    },
+    "mgarlic": {
+      "q": 2,
+      "u": "",
+      "n": "Garlic cloves",
+      "g": "Marinade",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",2],
+      "when": {"v":"soup"}
+    },
+    "mginger": {
+      "q": 2,
+      "u": "",
+      "n": "Fresh ginger, thin slices",
+      "g": "Marinade",
+      "t": "# ginger slice|# ginger slices",
+      "buy": ["ginger",4],
+      "when": {"v":"soup"}
+    },
+    "mwhites": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onion whites",
+      "g": "Marinade",
+      "t": "# spring onion white|# spring onion whites",
+      "buy": ["springonion",3],
+      "when": {"v":"soup"}
+    },
+    "mwater": {"q":4,"u":"tbsp","n":"Water","g":"Marinade","t":"# water","when":{"v":"soup"}},
+    "egg": {
+      "q": 1,
+      "u": "",
+      "n": "Egg white",
+      "g": "Marinade",
+      "t": "# egg white|# egg whites",
+      "buy": ["eggs",1],
+      "when": {"v":"soup"}
+    },
+    "starch": {
+      "q": 1.25,
+      "u": "tbsp",
+      "n": "Cornstarch (Maizena)",
+      "note": "mixed with the same amount of water",
+      "g": "Marinade",
+      "t": "# cornstarch",
+      "buy": ["cornstarch",10],
+      "when": {"v":"soup"}
+    },
+    "chilies": {
+      "q": 25,
+      "u": "g",
+      "n": "Dried chilies",
+      "g": "Topping",
+      "t": "# dried chilies",
+      "buy": ["chili",25],
+      "note": "facing-heaven (bullet) chilies",
+      "when": {"v":"soup"}
+    },
+    "tpepper": {
+      "q": 1.25,
+      "u": "tbsp",
+      "n": "Sichuan pepper",
+      "g": "Topping",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",3.75],
+      "when": {"v":"soup"}
+    },
+    "toil": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Neutral oil, for the chilies",
+      "g": "Topping",
+      "t": "# oil",
+      "buy": ["oil",40],
+      "when": {"v":"soup"}
+    },
+    "sesame": {
+      "q": 2.5,
+      "u": "tsp",
+      "n": "Toasted sesame seeds",
+      "g": "Topping",
+      "t": "# toasted sesame seeds",
+      "buy": ["sesame",2.5],
+      "when": {"v":"soup"}
+    },
+    "tgarlic": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Garlic, finely chopped",
+      "note": "about 9 cloves",
+      "g": "Topping",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",9],
+      "when": {"v":"soup"}
+    },
+    "hotoil": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Neutral oil, to sizzle",
+      "g": "Topping",
+      "t": "# oil",
+      "buy": ["oil",40],
+      "when": {"v":"soup"}
+    },
+    "cilantro": {
+      "q": 1,
+      "u": "",
+      "n": "Cilantro",
+      "note": "a small handful",
+      "g": "Topping",
+      "t": "a handful of cilantro",
+      "buy": ["cilantro",0.5],
+      "when": {"v":"soup"}
+    },
+    "carrot": {
+      "q": 80,
+      "u": "g",
+      "n": "Carrot, in thin strips",
+      "g": "Vegetables underneath",
+      "t": "# carrot",
+      "buy": ["carrots",80],
+      "when": {"v":"soup"}
+    },
+    "celery": {
+      "q": 80,
+      "u": "g",
+      "n": "Celery, in thin strips",
+      "g": "Vegetables underneath",
+      "t": "# celery",
+      "buy": ["celery",80],
+      "when": {"v":"soup"}
+    },
+    "napa": {
+      "q": 80,
+      "u": "g",
+      "n": "Napa cabbage, in strips",
+      "g": "Vegetables underneath",
+      "t": "# napa cabbage",
+      "buy": ["napa",80],
+      "when": {"v":"soup"}
+    },
+    "sprouts": {
+      "q": 80,
+      "u": "g",
+      "n": "Bean sprouts",
+      "g": "Vegetables underneath",
+      "t": "# bean sprouts",
+      "buy": ["sprouts",80],
+      "when": {"v":"soup"}
+    },
+    "vsalt": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Salt",
+      "g": "Vegetables underneath",
+      "t": "# salt",
+      "buy": ["salt",0.5],
+      "when": {"v":"soup"}
+    },
+    "boil": {"q":3,"u":"tbsp","n":"Neutral oil","g":"Broth","t":"# oil","buy":["oil",45],"when":{"v":"soup"}},
+    "bginger": {
+      "q": 5,
+      "u": "",
+      "n": "Fresh ginger, thin slices",
+      "g": "Broth",
+      "t": "# ginger slice|# ginger slices",
+      "buy": ["ginger",10],
+      "when": {"v":"soup"}
+    },
+    "bgarlic": {
+      "q": 5,
+      "u": "",
+      "n": "Garlic cloves",
+      "g": "Broth",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",5],
+      "when": {"v":"soup"}
+    },
+    "bwhites": {
+      "q": 5,
+      "u": "",
+      "n": "Spring onion whites",
+      "note": "keep the greens to garnish",
+      "g": "Broth",
+      "t": "# spring onion white|# spring onion whites",
+      "buy": ["springonion",5],
+      "when": {"v":"soup"}
+    },
+    "bpepper": {
+      "q": 2.5,
+      "u": "tsp",
+      "n": "Sichuan pepper",
+      "g": "Broth",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",2.5],
+      "when": {"v":"soup"}
+    },
+    "flakes": {
+      "q": 1.5,
+      "u": "tsp",
+      "n": "Sichuan chili flakes",
+      "g": "Broth",
+      "t": "# chili flakes",
+      "buy": ["chiliflakes",3],
+      "note": "facing-heaven chili flakes",
+      "when": {"v":"soup"}
+    },
+    "douban": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Sichuan chili bean paste (doubanjiang)",
+      "note": "up to 3½ tbsp to taste; see the warning in the notes",
+      "g": "Broth",
+      "t": "# doubanjiang",
+      "buy": ["doubanjiang",2.5],
+      "when": {"v":"soup"}
+    },
+    "blackbean": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Spicy black bean sauce",
+      "note": "optional; homemade or Lao Gan Ma",
+      "g": "Broth",
+      "t": "# spicy black bean sauce",
+      "buy": ["bbsauce",1],
+      "opt": 1,
+      "rec": "black-bean-sauce",
+      "when": {"v":"soup"}
+    },
+    "bwater": {"q":700,"u":"ml","n":"Water or beef stock","g":"Broth","t":"# water","when":{"v":"soup"}},
+    "l_beef": {
+      "q": 450,
+      "u": "g",
+      "n": "Beef flank steak (Bavette), lean",
+      "note": "about 340 g after trimming",
+      "g": "Marinade",
+      "t": "# lean beef",
+      "buy": ["flank",450],
+      "when": {"v":"lop"}
+    },
+    "l_salt": {"q":0.25,"u":"tsp","n":"Salt","g":"Marinade","t":"# salt","buy":["salt",0.25],"when":{"v":"lop"}},
+    "l_sherry": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Medium-dry sherry",
+      "g": "Marinade",
+      "t": "# medium-dry sherry",
+      "buy": ["sherry",15],
+      "when": {"v":"lop"}
+    },
+    "l_starch": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Potato starch, mixed with 4 tbsp cold water",
+      "note": "or 6 tbsp cornstarch with 6 tbsp water",
+      "g": "Marinade",
+      "t": "# potato starch mixed with 4 tbsp cold water",
+      "buy": ["potatostarch",12],
+      "when": {"v":"lop"}
+    },
+    "l_chili": {
+      "q": 9,
+      "u": "",
+      "n": "Dried chilies",
+      "note": "8 to 10, a small handful; facing-heaven",
+      "g": "Topping",
+      "t": "# dried chili|# dried chilies",
+      "buy": ["chili",5],
+      "when": {"v":"lop"}
+    },
+    "l_pepper": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Sichuan pepper",
+      "g": "Topping",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",2],
+      "when": {"v":"lop"}
+    },
+    "l_oil1": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Neutral oil, for the spices and the vegetables",
+      "g": "Topping",
+      "t": "# oil",
+      "buy": ["oil",45],
+      "when": {"v":"lop"}
+    },
+    "l_hot": {
+      "q": 3.5,
+      "u": "tbsp",
+      "n": "Neutral oil, to sizzle",
+      "note": "3 to 4 tbsp",
+      "g": "Topping",
+      "t": "# oil",
+      "buy": ["oil",53],
+      "when": {"v":"lop"}
+    },
+    "l_celery": {
+      "q": 450,
+      "u": "g",
+      "n": "Celery",
+      "note": "1 head",
+      "g": "Vegetables underneath",
+      "t": "# celery",
+      "buy": ["celery",450],
+      "when": {"v":"lop"}
+    },
+    "l_spring": {
+      "q": 4,
+      "u": "",
+      "n": "Spring onions, white and green parts",
+      "g": "Vegetables underneath",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",4],
+      "when": {"v":"lop"}
+    },
+    "l_vsalt": {
+      "q": 0.375,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "¼ to ½ tsp",
+      "g": "Vegetables underneath",
+      "t": "# salt",
+      "buy": ["salt",0.375],
+      "when": {"v":"lop"}
+    },
+    "l_oil2": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Neutral oil, for the sauce",
+      "g": "Broth",
+      "t": "# oil",
+      "buy": ["oil",45],
+      "when": {"v":"lop"}
+    },
+    "l_paste": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Sichuan chili bean paste (doubanjiang)",
+      "g": "Broth",
+      "t": "# chili bean paste",
+      "buy": ["doubanjiang",3],
+      "when": {"v":"lop"}
+    },
+    "l_stock": {
+      "q": 720,
+      "u": "ml",
+      "n": "Chicken stock",
+      "g": "Broth",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",720],
+      "when": {"v":"lop"}
+    },
+    "l_dark": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Broth",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",10],
+      "when": {"v":"lop"}
+    },
+    "l_ssalt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Broth",
+      "t": "salt to taste",
+      "buy": ["salt",0.25],
+      "when": {"v":"lop"}
+    }
+  },
+  "scaleNote": "The broth and topping scale with the beef; taste the broth before adding salt.",
+  "steps": [
+    {
+      "id": "b0",
+      "t": "Marinate the beef",
+      "a": 10,
+      "w": 20,
+      "wl": "resting in the fridge",
+      "x": "Blend {mgarlic}, {mginger} and {mwhites} with {mwater}, then strain through a fine sieve to get the aromatic water. Mix {beef} with {msalt}, {soda}, the aromatic water and {egg}, stirring in one direction until the liquid is absorbed. Stir in {starch} mixed with the same amount of water and keep stirring for 3 minutes, until the beef feels velvety. Cover and rest in the fridge for at least 20 minutes.",
+      "when": {"v":"soup"}
+    },
+    {
+      "id": "b1",
+      "t": "Prepare the vegetables and aromatics",
+      "a": 15,
+      "w": 0,
+      "x": "Cut {carrot}, {celery} and {napa} into thin strips and rinse {sprouts}. Slice {bginger}, roughly chop {bgarlic}, cut {bwhites} into pieces (keep the greens) and mince {tgarlic}.",
+      "when": {"v":"soup"}
+    },
+    {
+      "id": "b2",
+      "t": "Toast the chilies for the topping",
+      "a": 4,
+      "w": 0,
+      "dep": ["b1"],
+      "x": "Put {toil} in a cold wok with {chilies} and {tpepper}. Stir on medium-low for about 1 minute, until fragrant but before they darken. Lift them out, leaving the oil in the wok, and chop them roughly. This is the topping called 刀口辣椒 (dāokǒu làjiāo).",
+      "when": {"v":"soup"}
+    },
+    {
+      "id": "b3",
+      "t": "Toss the vegetables",
+      "a": 2,
+      "w": 0,
+      "dep": ["b2"],
+      "last": 1,
+      "x": "In the same wok, toss the vegetables on high heat for 1 minute with {vsalt}, so they stay crunchy. Put them in the serving bowl.",
+      "when": {"v":"soup"}
+    },
+    {
+      "id": "b4",
+      "t": "Make the broth",
+      "a": 3,
+      "w": 5,
+      "wl": "simmering",
+      "dep": ["b3"],
+      "last": 1,
+      "x": "Add {boil} to the wok and fry the ginger, garlic, spring onion whites, {bpepper}, {flakes}, {douban} and {blackbean} on low heat for about 1 minute, until fragrant. Add {bwater}, bring to the boil and taste: it should be slightly too salty on its own. Simmer for 5 minutes; fish out the Sichuan pepper if you like.",
+      "when": {"v":"soup"}
+    },
+    {
+      "id": "b5",
+      "t": "Poach the beef",
+      "a": 3,
+      "w": 0,
+      "dep": ["b0","b4"],
+      "last": 1,
+      "x": "Add the beef, separating the slices, and bring back to a full boil on the highest heat until just cooked. Pour everything over the vegetables.",
+      "when": {"v":"soup"}
+    },
+    {
+      "id": "b6",
+      "t": "Top and sizzle",
+      "a": 3,
+      "w": 0,
+      "dep": ["b5"],
+      "last": 1,
+      "x": "Scatter the chopped chilies, {sesame} and the minced garlic on top. Heat {hotoil} until smoking and pour it over. Finish with {cilantro} and the spring onion greens, and serve straight away.",
+      "when": {"v":"soup"}
+    },
+    {
+      "id": "l0",
+      "t": "Prepare the vegetables and chilies",
+      "a": 10,
+      "w": 0,
+      "when": {"v":"lop"},
+      "x": "Clean {l_celery}, removing the fibrous outer edge of the stalks. Chop each stalk into 3 or 4 sections, then slice these lengthwise into 1 cm sticks. Gently crush {l_spring} and cut them into 3 sections to match the celery. Wearing rubber gloves, snip {l_chili} in half, discarding as many seeds as possible."
+    },
+    {
+      "id": "l1",
+      "t": "Slice and marinate the beef",
+      "a": 8,
+      "w": 0,
+      "when": {"v":"lop"},
+      "x": "Trim any fat from {l_beef} and cut it against the grain into thin slices about 2.5 by 5 cm. Mix with {l_salt} and {l_sherry} and leave to marinate while you prepare everything else."
+    },
+    {
+      "id": "l2",
+      "t": "Toast and chop the spices",
+      "a": 6,
+      "w": 0,
+      "dep": ["l0"],
+      "when": {"v":"lop"},
+      "x": "Heat {l_oil1} in a wok until hot but not yet smoking. Add the chilies and {l_pepper} and stir-fry until fragrant and the chilies are just beginning to brown; do not let them burn. Slide the spices out into a bowl, leaving the oil in the wok. When they have cooled a little, chop them finely on a board with a gentle rocking motion of a cleaver, and set them aside."
+    },
+    {
+      "id": "l3",
+      "t": "Stir-fry the vegetables",
+      "a": 2,
+      "w": 0,
+      "dep": ["l2"],
+      "last": 1,
+      "when": {"v":"lop"},
+      "x": "Heat the oily wok over a high flame until smoking, add the vegetables and stir-fry for a minute or two, adding {l_vsalt}, until hot and just cooked but still crunchy. Pour them into a large, deep serving bowl."
+    },
+    {
+      "id": "l4",
+      "t": "Make the sauce and poach the beef",
+      "a": 5,
+      "w": 0,
+      "dep": ["l1","l3"],
+      "last": 1,
+      "when": {"v":"lop"},
+      "x": "Heat {l_oil2} in the wok over a high flame until just beginning to smoke. Turn the heat to medium, add {l_paste} and stir-fry for about 30 seconds, until the oil is red and fragrant. Add {l_stock} and {l_dark}, season with {l_ssalt} and return to a boil over a high flame. Add {l_starch} to the beef and stir well in one direction to coat every piece. When the sauce is boiling vigorously, drop in the beef slices, let it return to a boil and gently separate the slices with chopsticks. Simmer for a minute or so, until the beef is just cooked, then spoon it onto the vegetables and pour over the sauce."
+    },
+    {
+      "id": "l5",
+      "t": "Sizzle and serve",
+      "a": 3,
+      "w": 0,
+      "dep": ["l4"],
+      "last": 1,
+      "when": {"v":"lop"},
+      "x": "Swiftly rinse the wok and dry it well, and heat {l_hot} until smoking. Sprinkle the chopped chilies and Sichuan pepper over the beef and pour over the smoking oil, which sizzles dramatically. Move quickly, so the dish is still fizzing when it reaches the table."
+    }
+  ],
+  "notes": [
+    {
+      "k": "why",
+      "t": "Why the beef stays tender",
+      "d": "Egg white and cornstarch coat the slices in a starchy layer that keeps the juices in; Souped Up Recipes calls it velveting."
+    },
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Souped Up Recipes uses 300 g beef, 3 tbsp doubanjiang and a few finely chopped Chinese pickled chilies in the broth, and puts the vegetables underneath (底菜, dǐcài) to balance the heat."
+    },
+    {
+      "k": "tip",
+      "t": "With your pickle jar",
+      "d": "Once your Sichuan pickle jar is going, add a few finely chopped pickled chilies to the broth, as in the original. They are salty, so add less salt."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The step times are estimates; the amounts are this book's version, scaled from 5 people to 4."
+    }
+  ],
+  "history": [
+    [
+      "1",
+      "24 Nov 2026",
+      "500 g beef rump for 5, Youki doubanjiang, 1 tbsp Lao Gan Ma black bean chili oil in the broth, no pickled chilies",
+      "Really good; cooked several times since"
+    ]
+  ],
+  "svg": "poached-beef.svg",
+  "opts": [
+    {
+      "id": "v",
+      "n": "Version",
+      "c": [
+        {
+          "id": "soup",
+          "n": "Souped Up Recipes",
+          "d": "Velveted beef, a richer aromatic broth, mixed crunchy vegetables and a garlic and sesame topping."
+        },
+        {
+          "id": "lop",
+          "n": "Land of Plenty",
+          "d": "The classic: lean beef in a starch coating, celery, and a simple chili bean broth."
+        }
+      ]
+    }
+  ],
+  "by": {
+    "v": {
+      "lop": {
+        "source": {"t":"Boiled beef slices in a fiery sauce","by":"Fuchsia Dunlop, Land of Plenty, pp. 226–228"},
+        "intro": "Despite its gentle name, a very hot dish: thin beef slices simmered in a chili bean sauce over crunchy celery, then covered with chopped dried chilies and Sichuan pepper and scalded with hot oil. It is linked to Zigong, the salt-mining city, where the oxen that worked the brine wells ended up in the pot. Serve with plenty of plain rice.",
+        "facts": [["Base recipe","4 people with rice and two or three other dishes, or 2 as a main dish"]],
+        "ahead": [],
+        "equip": ["wok","cleaver","rubber gloves","large, deep serving bowl"],
+        "status": ["new","To test"],
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop uses ordinary dark soy sauce, everyday stock or chicken stock, and peanut oil. Her ingredient list gives about ⅓ cup of oil, but the method uses 9 to 10 tbsp in three goes; the amounts here follow the method."
+          },
+          {
+            "k": "tip",
+            "t": "Variations",
+            "d": "The same method works with pork, fish or seafood (fish and eels need no starch coating). The vegetables can change too: Chinese leeks, lettuce stems or bean sprouts, as long as something fresh and crunchy offsets the rich meat."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 30 seconds for the chili bean paste, the minute or two for the vegetables and the minute of simmering come from the book; the other step times are estimates."
+          }
+        ]
+      }
+    }
+  }
+}

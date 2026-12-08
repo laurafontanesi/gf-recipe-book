@@ -1,0 +1,43 @@
+[
+  {
+    "id": "puff-pastry",
+    "s": "Other",
+    "n": "Puff pastry",
+    "what": "Pastry rolled in many thin layers with fat, so it puffs up in the oven.",
+    "gn": "contains",
+    "gtext": "Usually made with wheat flour.",
+    "sub": "Gluten-free puff pastry; it does not fold well, so twist or shape it rather than folding.",
+    "brands": [{"gf":"cert","shops":[{"t":"Coop"},{"t":"Migros"}]}],
+    "c": ["gfpuff"]
+  },
+  {
+    "id": "cornstarch",
+    "s": "Other",
+    "n": "Cornstarch",
+    "what": "Fine maize starch, for thickening and coating.",
+    "gn": "free",
+    "brands": [
+      {
+        "n": "Maizena maize starch (Maisstärke)",
+        "gf": "cert",
+        "shops": [
+          {
+            "t": "Coop",
+            "url": "https://www.coop.ch/de/lebensmittel/vorraete/backzutaten/klassische-backzutaten/grund-backzutaten/maizena-maisstaerke/p/3031916",
+            "online": 1
+          }
+        ]
+      }
+    ],
+    "c": ["cornstarch"]
+  },
+  {
+    "id": "salt-sugar",
+    "s": "Other",
+    "n": "Pure salt and rock sugar",
+    "native": {"t":"冰糖","r":"bīngtáng"},
+    "what": "Salt without iodine or anti-caking agents, and rock sugar, for pickling.",
+    "gn": "free",
+    "c": ["puresalt","rocksugar"]
+  }
+]

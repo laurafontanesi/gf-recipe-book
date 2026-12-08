@@ -1,0 +1,477 @@
+{
+  "id": "mapo-tofu",
+  "short": "Mapo tofu",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Tofu","Beef"],
+  "col": "#9E3B2A",
+  "title": "Mapo tofu",
+  "native": {
+    "t": "麻婆豆腐",
+    "r": "mápó dòufu",
+    "m": "\"pockmarked old woman's tofu\", after the cook who made it famous in Chengdu"
+  },
+  "status": ["ok","Tested"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Pock-marked Mother Chen's bean curd","by":"Fuchsia Dunlop, Land of Plenty, pp. 313–314"},
+  "intro": "Soft tofu in a fiery, numbing sauce of chili bean paste, fermented black beans and chili, with crisp minced beef and a layer of red oil on top, as taught at the Sichuan cooking school. Leave out the beef for a vegetarian version.",
+  "facts": [
+    [
+      "Base recipe",
+      "4 people with three other dishes, or 2 to 3 as a main course with a vegetable dish and rice"
+    ]
+  ],
+  "ahead": [],
+  "equip": ["wok","ladle or wok scoop","deep serving bowl"],
+  "by": {
+    "style": {
+      "mush": {
+        "source": {
+          "t": "Hot and sour, vegetarian mapo and in spicy sauce: Fuchsia Dunlop's tofu recipes",
+          "by": "Fuchsia Dunlop, The Guardian, 14 September 2026"
+        },
+        "intro": "Silky tofu in a red, numbing chili bean sauce with a savoury mushroom mince in place of beef, finished with freshly ground roasted Sichuan pepper.",
+        "facts": [["Base recipe","4 people, with rice and 2 or 3 other dishes"]],
+        "ahead": [
+          "The mushroom mince can be made a day ahead.",
+          "Buy fresh tofu in water from a Chinese shop: the most tender that still holds its shape."
+        ],
+        "equip": ["wok","slotted spoon","deep serving bowl"],
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop uses ordinary dark soy sauce in the mince. The classic mapo tofu is made with minced beef; she usually just leaves it out for a vegetarian version."
+          },
+          {
+            "k": "tip",
+            "t": "The same mince elsewhere",
+            "d": "The mushroom mince can replace pork mince in dan dan noodles, or in lasagne or moussaka."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The mushroom cooking (2 to 3 minutes) and simmering (a couple of minutes) come from the source; the other step times are estimates."
+          }
+        ],
+        "status": ["new","To test"]
+      }
+    }
+  },
+  "opts": [
+    {
+      "id": "style",
+      "n": "Version",
+      "c": [
+        {"id":"orig","n":"Original, with beef","d":"Land of Plenty, as taught at the Sichuan cooking school."},
+        {
+          "id": "mush",
+          "n": "Mushroom",
+          "d": "A later vegetarian version, with a mushroom mince in place of the beef (The Guardian, 2026)."
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "n": "Green onion",
+      "c": [
+        {
+          "id": "leek",
+          "n": "Baby leeks",
+          "d": "Closest to the traditional suan miao (蒜苗), long, narrow Chinese leeks."
+        },
+        {"id":"spring","n":"Spring onions","d":"The usual substitute."}
+      ]
+    }
+  ],
+  "groups": ["Beef","Mushroom mince","Tofu and sauce"],
+  "I": {
+    "tofu": {
+      "q": 450,
+      "u": "g",
+      "n": "Tender plain white tofu",
+      "note": "1 block",
+      "g": "Tofu and sauce",
+      "t": "# tender tofu",
+      "buy": ["tofu",450],
+      "by": {"style":{"mush":{"q":500,"note":""}}}
+    },
+    "tsalt": {"q":1,"u":"tsp","n":"Salt, for the soaking water","g":"Tofu and sauce","t":"# salt","buy":["salt",1]},
+    "beef": {
+      "q": 170,
+      "u": "g",
+      "n": "Minced beef",
+      "g": "Beef",
+      "t": "# minced beef",
+      "buy": ["mincebeef",170],
+      "opt": 1,
+      "when": {"style":"orig"}
+    },
+    "mushrooms": {
+      "q": 200,
+      "u": "g",
+      "n": "Chestnut mushrooms, or other mushrooms",
+      "g": "Mushroom mince",
+      "t": "# mushrooms",
+      "buy": ["mushrooms",200],
+      "when": {"style":"mush"}
+    },
+    "moil": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "g": "Mushroom mince",
+      "t": "# oil",
+      "buy": ["oil",45],
+      "when": {"style":"mush"}
+    },
+    "mgarlic": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Garlic, finely chopped",
+      "note": "about 2 cloves",
+      "g": "Mushroom mince",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",2],
+      "when": {"style":"mush"}
+    },
+    "mginger": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 7 g",
+      "g": "Mushroom mince",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",7],
+      "when": {"style":"mush"}
+    },
+    "soy": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Mushroom mince",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",5],
+      "when": {"style":"mush"}
+    },
+    "msalt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Mushroom mince",
+      "t": "# salt",
+      "buy": ["salt",0.25],
+      "when": {"style":"mush"}
+    },
+    "leek": {
+      "q": 4,
+      "u": "",
+      "n": "Baby leeks",
+      "note": "or 2 leeks",
+      "g": "Tofu and sauce",
+      "t": "# baby leek|# baby leeks",
+      "buy": ["babyleek",4],
+      "when": {"green":"leek"},
+      "by": {"style":{"mush":{"q":2,"n":"Baby leeks, green parts only","note":"","buy":["babyleek",2]}}}
+    },
+    "spring": {
+      "q": 4,
+      "u": "",
+      "n": "Spring onions",
+      "g": "Tofu and sauce",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",4],
+      "when": {"green":"spring"},
+      "by": {"style":{"mush":{"q":2,"n":"Spring onions, green parts only","buy":["springonion",2]}}}
+    },
+    "oil": {
+      "q": 120,
+      "u": "ml",
+      "n": "Neutral oil",
+      "note": "as little as 3 tbsp works",
+      "g": "Tofu and sauce",
+      "t": "# oil",
+      "buy": ["oil",120],
+      "by": {"style":{"mush":{"q":3,"u":"tbsp","note":"","buy":["oil",45]}}}
+    },
+    "doubanjiang": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Sichuan chili bean paste (doubanjiang)",
+      "g": "Tofu and sauce",
+      "t": "# chili bean paste",
+      "buy": ["doubanjiang",2.5]
+    },
+    "beans": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Fermented black beans (douchi), rinsed",
+      "note": "about 8 g",
+      "g": "Tofu and sauce",
+      "t": "# fermented black beans",
+      "buy": ["blackbeans",8]
+    },
+    "chilies": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Sichuan chili flakes",
+      "note": "facing-heaven; only for chili fiends",
+      "g": "Tofu and sauce",
+      "t": "# Sichuan chili flakes",
+      "buy": ["chiliflakes",4],
+      "opt": 1,
+      "by": {"style":{"mush":{"note":"facing-heaven, as Dunlop uses","opt":0}}}
+    },
+    "garlic": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Garlic, finely chopped",
+      "note": "about 3 cloves",
+      "g": "Tofu and sauce",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",3],
+      "when": {"style":"mush"}
+    },
+    "ginger": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 10 g",
+      "g": "Tofu and sauce",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",10],
+      "when": {"style":"mush"}
+    },
+    "pepper": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Ground white pepper",
+      "g": "Tofu and sauce",
+      "t": "# ground white pepper",
+      "buy": ["whitepepper",0.25],
+      "when": {"style":"mush"}
+    },
+    "starch": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Potato starch, mixed with 2½ tbsp cold water",
+      "g": "Tofu and sauce",
+      "t": "# potato starch mixed with 2½ tbsp cold water",
+      "buy": ["potatostarch",3],
+      "when": {"style":"mush"}
+    },
+    "stock": {
+      "q": 240,
+      "u": "ml",
+      "n": "Chicken stock",
+      "g": "Tofu and sauce",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",240],
+      "when": {"style":"orig"}
+    },
+    "sugar": {
+      "q": 1,
+      "u": "tsp",
+      "n": "White sugar",
+      "g": "Tofu and sauce",
+      "t": "# sugar",
+      "buy": ["whitesugar",4],
+      "when": {"style":"orig"}
+    },
+    "osoy": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Tofu and sauce",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",0.67],
+      "when": {"style":"orig"}
+    },
+    "osalt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Tofu and sauce",
+      "t": "salt to taste",
+      "buy": ["salt",0.25],
+      "when": {"style":"orig"}
+    },
+    "ostarch": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Cornstarch (Maizena), mixed with 6 tbsp cold water",
+      "note": "you may not need it all",
+      "g": "Tofu and sauce",
+      "t": "# cornstarch mixed with 6 tbsp cold water",
+      "buy": ["cornstarch",32],
+      "when": {"style":"orig"}
+    },
+    "sichpep": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Ground roasted Sichuan pepper",
+      "note": "¼ to 1 tsp, to taste",
+      "g": "Tofu and sauce",
+      "t": "# ground roasted Sichuan pepper",
+      "buy": ["sichpep",0.5],
+      "rec": "sichuan-pepper"
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "o0",
+      "t": "Steep the tofu",
+      "a": 4,
+      "w": 10,
+      "wl": "steeping",
+      "when": {"style":"orig"},
+      "x": "Cut {tofu} into 2.5 cm cubes and leave them to steep in very hot or gently simmering water with {tsalt}."
+    },
+    {
+      "id": "o1",
+      "t": "Slice the leeks",
+      "a": 4,
+      "w": 0,
+      "when": {"style":"orig"},
+      "x": "Slice {leek} at a steep angle into thin \"horse ear\" slices 4 cm long, and mix {ostarch}.",
+      "by": {
+        "green": {
+          "spring": {
+            "t": "Slice the spring onions",
+            "x": "Slice {spring} at a steep angle into thin \"horse ear\" slices 4 cm long, and mix {ostarch}."
+          }
+        }
+      }
+    },
+    {
+      "id": "o2",
+      "t": "Fry the beef",
+      "a": 3,
+      "w": 0,
+      "last": 1,
+      "when": {"style":"orig"},
+      "x": "Heat {oil} in a seasoned wok over a high flame until smoking. Add {beef} and stir-fry until it is crispy and a little brown, but not yet dry. Without the beef, just heat the oil."
+    },
+    {
+      "id": "o3",
+      "t": "Cook the sauce and the tofu",
+      "a": 4,
+      "w": 5,
+      "wl": "simmering",
+      "dep": ["o0","o1","o2"],
+      "last": 1,
+      "when": {"style":"orig"},
+      "x": "Turn the heat down to medium, add {doubanjiang} and stir-fry for about 30 seconds, until the oil is a rich red. Add {beans} and {chilies} and stir-fry for 20 to 30 seconds more, until fragrant and the chilies have coloured the oil. Pour in {stock}, stir well and add the drained tofu. Mix it in gently by pushing the back of a ladle from the edges to the centre of the wok; do not stir, or the tofu may break up. Season with {sugar}, {osoy} and {osalt}, and simmer for about 5 minutes, until the tofu has absorbed the flavours of the sauce."
+    },
+    {
+      "id": "o4",
+      "t": "Thicken and serve",
+      "a": 3,
+      "w": 0,
+      "dep": ["o3"],
+      "last": 1,
+      "when": {"style":"orig"},
+      "x": "Add the leeks and gently stir them in. When they are just cooked, add the cornstarch mixture in two or three stages, mixing well, until the sauce clings glossily to the meat and tofu; do not add more than you need. Pour everything into a deep bowl, scatter with {sichpep} and serve.",
+      "by": {
+        "green": {
+          "spring": {
+            "x": "Add the spring onions and gently stir them in. When they are just cooked, add the cornstarch mixture in two or three stages, mixing well, until the sauce clings glossily to the meat and tofu; do not add more than you need. Pour everything into a deep bowl, scatter with {sichpep} and serve."
+          }
+        }
+      }
+    },
+    {
+      "id": "p0",
+      "t": "Dice the mushrooms",
+      "a": 8,
+      "w": 0,
+      "x": "Cut off and discard the dry ends of the stalks of {mushrooms}, cut stems and caps into roughly 5 mm slices, then into 5 mm cubes. Finely chop {mgarlic} and {mginger}.",
+      "when": {"style":"mush"}
+    },
+    {
+      "id": "p1",
+      "t": "Cook the mushroom mince",
+      "a": 6,
+      "w": 0,
+      "dep": ["p0"],
+      "x": "Put {moil} in a seasoned wok over a high heat and cook the mushrooms for 2 to 3 minutes, until greatly reduced and tinged with gold. Add the garlic and ginger and stir briefly until you can smell them, then add {soy} and {msalt} to taste. When it is all sizzly and delicious, take it off the heat.",
+      "when": {"style":"mush"}
+    },
+    {
+      "id": "p2",
+      "t": "Steep the tofu",
+      "a": 4,
+      "w": 10,
+      "wl": "steeping",
+      "x": "Cut {tofu} into 2 cm cubes and leave to steep in very hot water with {tsalt} while you prepare the rest.",
+      "when": {"style":"mush"}
+    },
+    {
+      "id": "p3",
+      "t": "Prepare the sauce ingredients",
+      "a": 6,
+      "w": 0,
+      "x": "Cut {leek} into 2 cm lengths. Rinse {beans}, finely chop {garlic} and {ginger}, and mix {starch}.",
+      "by": {
+        "green": {
+          "spring": {
+            "x": "Cut {spring} into 2 cm lengths. Rinse {beans}, finely chop {garlic} and {ginger}, and mix {starch}."
+          }
+        }
+      },
+      "when": {"style":"mush"}
+    },
+    {
+      "id": "p4",
+      "t": "Cook the mapo tofu",
+      "a": 8,
+      "w": 0,
+      "dep": ["p1","p2","p3"],
+      "last": 1,
+      "x": "Put {oil} in the wok over a medium heat. Add {doubanjiang} and stir-fry until the oil turns red, then add the black beans and {chilies} and stir-fry until they smell delicious. Do the same with the garlic and ginger, taking care not to burn them, then pour in 175 ml water. Lift the tofu from its soaking water with a slotted spoon into the wok, add the mushroom mince and {pepper}, and bring to a boil. Simmer for a couple of minutes, so the tofu absorbs the flavours. Stir in the baby leeks and cook for a few moments. In a few stages, stir in just enough of the starch mixture to thicken the sauce so it clings to the tofu.",
+      "by": {
+        "green": {
+          "spring": {
+            "x": "Put {oil} in the wok over a medium heat. Add {doubanjiang} and stir-fry until the oil turns red, then add the black beans and {chilies} and stir-fry until they smell delicious. Do the same with the garlic and ginger, taking care not to burn them, then pour in 175 ml water. Lift the tofu from its soaking water with a slotted spoon into the wok, add the mushroom mince and {pepper}, and bring to a boil. Simmer for a couple of minutes, so the tofu absorbs the flavours. In a few stages, stir in just enough of the starch mixture to thicken the sauce so it clings to the tofu, then stir in the spring onion greens."
+          }
+        }
+      },
+      "when": {"style":"mush"}
+    },
+    {
+      "id": "p5",
+      "t": "Serve",
+      "a": 1,
+      "w": 0,
+      "dep": ["p4"],
+      "last": 1,
+      "x": "Pour everything into a deep serving bowl, sprinkle with {sichpep} to taste and serve.",
+      "when": {"style":"mush"}
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses ordinary light soy sauce and everyday stock or chicken stock, and peanut oil."
+    },
+    {
+      "k": "tip",
+      "t": "For the deepest red",
+      "d": "Use real Sichuan chili bean paste and Sichuan chili flakes. Serve it in a bowl, not on a plate."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 30 seconds, the 20 to 30 seconds and the 5 minutes of simmering come from the book; the other step times are estimates."
+    }
+  ],
+  "history": [["1","before Dec 2026","The original, with beef, cooked several times as in the book","Cooked often"]],
+  "svg": "mapo-tofu.svg"
+}

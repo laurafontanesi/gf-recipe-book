@@ -1,0 +1,115 @@
+{
+  "id": "congee",
+  "short": "Chicken congee",
+  "cat": "Soups",
+  "cuisine": "Chinese",
+  "main": ["Rice"],
+  "col": "#D8C9A3",
+  "title": "Chicken congee",
+  "native": {"t":"鸡粥","r":"jī zhōu","m":"\"chicken congee\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Chicken Congee, adapted by Sara Bonisteel (NYT Cooking)",
+    "by": "Fuchsia Dunlop",
+    "url": "https://cooking.nytimes.com/recipes/1018321-chicken-congee"
+  },
+  "intro": "Rice simmered slowly in chicken stock until the grains burst into a thick, silky porridge, served with soy sauce, spring onion, ginger and a few drops of sesame oil. Chinese comfort food, from Fuchsia Dunlop's book on the cooking of the Jiangnan region.",
+  "facts": [["Base recipe","4 people, as a light meal"]],
+  "ahead": ["Slice the spring onion greens and chop the ginger while the congee simmers."],
+  "equip": ["large heavy pot with a lid"],
+  "groups": ["Congee","To serve"],
+  "I": {
+    "rice": {"q":150,"u":"g","n":"Sushi rice","g":"Congee","t":"# sushi rice","buy":["sushirice",150]},
+    "stock": {
+      "q": 2500,
+      "u": "ml",
+      "n": "Chicken stock",
+      "note": "or homemade",
+      "g": "Congee",
+      "t": "# chicken stock",
+      "buy": ["chickenstock",2500]
+    },
+    "salt": {"q":0.5,"u":"tsp","n":"Salt","note":"to taste","g":"Congee","t":"salt","buy":["salt",0.5]},
+    "soy": {"q":1,"u":"tbsp","n":"Light soy sauce","g":"To serve","t":"# soy sauce","buy":["gfsoy",1]},
+    "onion": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions, green parts only, thinly sliced",
+      "g": "To serve",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",2]
+    },
+    "ginger": {"q":10,"u":"g","n":"Fresh ginger, finely chopped","g":"To serve","t":"# ginger","buy":["ginger",10]},
+    "sesoil": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Toasted sesame oil",
+      "g": "To serve",
+      "t": "a few drops of sesame oil",
+      "buy": ["sesoil",5]
+    }
+  },
+  "scaleNote": "The congee keeps thickening as it cools; thin it with a little more stock.",
+  "steps": [
+    {"id":"g0","t":"Rinse the rice","a":2,"w":0,"x":"Rinse and drain {rice}."},
+    {
+      "id": "g1",
+      "t": "Bring to the boil",
+      "a": 5,
+      "w": 0,
+      "dep": ["g0"],
+      "x": "Put the rice in a pot with {stock} and bring to the boil. Stir well, scraping the bottom of the pan so nothing sticks."
+    },
+    {
+      "id": "g2",
+      "t": "Simmer",
+      "a": 10,
+      "w": 95,
+      "wl": "simmering, stirring every 15 minutes",
+      "dep": ["g1"],
+      "x": "Lower the heat, half-cover the pan and simmer gently for 1½ to 2 hours, stirring every 15 minutes and scraping the bottom, until the grains have burst open and the congee is thick. Towards the end, when it has the consistency of oatmeal, season lightly with {salt}."
+    },
+    {"id":"g3","t":"Prepare the toppings","a":5,"w":0,"x":"Thinly slice {onion} and finely chop {ginger}."},
+    {
+      "id": "g4",
+      "t": "Serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["g2","g3"],
+      "last": 1,
+      "x": "Serve the congee with a sprinkling of {soy}, the spring onion and ginger, and {sesoil}."
+    }
+  ],
+  "notes": [
+    {
+      "k": "warning",
+      "t": "Stock and gluten",
+      "d": "Shop-bought stock, stock cubes and bouillon powder can contain wheat: use homemade stock or one labelled gluten-free."
+    },
+    {
+      "k": "tip",
+      "t": "Thinning it",
+      "d": "The congee keeps thickening as it cools; thin it with a little more stock."
+    },
+    {
+      "k": "tip",
+      "t": "With chicken",
+      "d": "NYT Cooking suggests serving it with chicken and soy sauce; the poached chicken in this book would work."
+    },
+    {
+      "k": "tip",
+      "t": "With pickles for breakfast",
+      "d": "Fuchsia Dunlop serves salty Sichuan pickles in small amounts with rice porridge for breakfast: try it with the Sichuan pickle jar."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The simmering time comes from the source (1½ to 2 hours); the other step times are estimates."
+    }
+  ],
+  "history": [["1","7 Dec 2026","From Fuchsia Dunlop via NYT Cooking, with gluten-free stock and soy sauce","To test"]],
+  "svg": "congee.svg"
+}

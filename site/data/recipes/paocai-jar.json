@@ -1,0 +1,465 @@
+{
+  "id": "paocai-jar",
+  "short": "Paocai jar",
+  "cat": "Sides",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#9C5A34",
+  "title": "Sichuan pickle jar",
+  "native": {
+    "t": "泡菜",
+    "r": "pàocài",
+    "m": "\"soaked vegetables\": vegetables fermented in a salt brine that is kept going for years"
+  },
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 1,
+  "yu": ["jar","jars"],
+  "opts": [
+    {
+      "id": "jar",
+      "n": "Which jar?",
+      "c": [
+        {
+          "id": "seal",
+          "n": "Jar with a water seal",
+          "d": "A Sichuan pickle jar (泡菜坛子, pàocài tánzi) or a German fermenting crock (Gärtopf): the water in the moat lets gas out and keeps air away.",
+          "svg": "paocai-jar-seal.svg"
+        },
+        {
+          "id": "plain",
+          "n": "Glass jar with a lid",
+          "d": "Works too, but the lid has to be opened every 2 days in the first week to let the gas out.",
+          "svg": "paocai-jar-plain.svg"
+        },
+        {
+          "id": "dunlop",
+          "n": "Fuchsia Dunlop's small jar",
+          "d": "A 1-litre jar with a sealable lid, a saltier brine, and radish and carrot, from Land of Plenty. Edible after 24 hours.",
+          "svg": "paocai-jar-dunlop.svg"
+        }
+      ]
+    }
+  ],
+  "by": {
+    "jar": {
+      "plain": {
+        "equip": [
+          "glass jar of about 2.5 litres with a tight lid",
+          "large pot with a lid",
+          "clean trays or towels for drying",
+          "clean chopsticks"
+        ]
+      },
+      "dunlop": {
+        "source": {"t":"Pickled vegetables (Land of Plenty, pp. 71–72)","by":"Fuchsia Dunlop"},
+        "intro": "A smaller start: radish and carrot fermented in a 1-litre jar with a very salty, spiced brine. Ready after a day and best after about a week; serve a little with rice or congee, and top up the brine to keep it going.",
+        "facts": [["Base recipe","one jar of about 1 litre"],["Ready","after 24 hours; very good after about a week"]],
+        "ahead": ["Use only clean, dry, oil-free tools and containers, since oil and dirt spoil the brine."],
+        "equip": [
+          "glass jar of about 1 litre with a sealable lid",
+          "small pot",
+          "a small glass or ceramic dish to keep the vegetables under the brine",
+          "clean chopsticks"
+        ],
+        "scaleNote": "The brine is for one 1-litre jar.",
+        "notes": [
+          {
+            "k": "original",
+            "t": "The family pickle jar",
+            "d": "Fuchsia Dunlop describes the paocai jar (泡菜坛子, pàocài tánzi) of every Sichuan household: an earthenware pot with a water seal, where vegetables come and go while the brine, the mother liquor, goes on for years, renewed with a little salt and wine for each batch."
+          },
+          {
+            "k": "why",
+            "t": "A very salty brine",
+            "d": "Dunlop's brine is roughly twice as salty as the big jar's, so the pickles are very salty and eaten in small amounts. The salt keeps unwanted microbes away while the brine ferments."
+          },
+          {
+            "k": "tip",
+            "t": "With congee for breakfast",
+            "d": "Fuchsia Dunlop eats these salty pickles in small amounts with rice porridge for breakfast, or at the end of a meal: try them with the chicken congee."
+          },
+          {
+            "k": "tip",
+            "t": "Watery vegetables",
+            "d": "Cucumber and sweet peppers can go in too, but only for several hours or overnight. White cabbage in chunks is ready after only 24 hours."
+          },
+          {
+            "k": "tip",
+            "t": "Which salt",
+            "d": "Use salt without iodine or anti-caking agents, such as pure sea salt or pickling salt: additives cloud the brine. Check the label, since ordinary table salt often has both."
+          },
+          {
+            "k": "rescue",
+            "t": "A white film on the brine",
+            "d": "It is the start of spoilage, growing where the brine meets the air. Skim it off, top up with fresh brine so there is little air, add 1 to 2 tbsp of spirit and close the jar. If the film is back after 2 days, or the brine smells rotten, throw the batch away. Souped Up Recipes notes that this family fix has never been officially tested for safety."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated amounts and times",
+            "d": "Dunlop gives cups and pounds: the weights in grams (the ¼ cup of salt especially, which depends on the grain), the drying time and the preparation times are estimates."
+          }
+        ]
+      }
+    }
+  },
+  "source": {
+    "t": "Sichuan Lacto-Fermented Pickles (Paocai, 泡菜): Starting Your First Batch",
+    "by": "The Mala Market",
+    "url": "https://blog.themalamarket.com/sichuans-naturally-fermented-pickles-pao-cai/"
+  },
+  "intro": "The traditional Sichuan pickle jar: vegetables ferment in a salt brine that is kept going for years, and come out sour, crunchy and aromatic. Eat them as a side dish, cook with them, or use a splash of the brine for restaurant-style quick pickles. The brine amounts are adapted from The Mala Market for a 2.5 litre jar, the spices from Souped Up Recipes and Fuchsia Dunlop's Land of Plenty.",
+  "facts": [
+    ["Base recipe","one jar of about 2.5 litres"],
+    ["Ready","light pickles after 1 to 2 days; harder vegetables after 5 to 7 days"]
+  ],
+  "ahead": [
+    "Start 2 days before the first pickles: the brine cools and the vegetables dry overnight.",
+    "Use only clean, dry, oil-free tools and containers, since oil and dirt spoil the brine."
+  ],
+  "equip": [
+    "Sichuan pickle jar or Gärtopf with a water seal, about 2.5 litres",
+    "large pot with a lid",
+    "clean trays or towels for drying",
+    "clean chopsticks"
+  ],
+  "groups": ["Brine","Vegetables (first batch)","To finish"],
+  "I": {
+    "water": {"q":2000,"u":"ml","n":"Water","g":"Brine","t":"# water","by":{"jar":{"dunlop":{"q":530}}}},
+    "salt": {
+      "q": 125,
+      "u": "g",
+      "n": "Pure salt, no iodine or anti-caking agent",
+      "note": "about 6% of the water",
+      "g": "Brine",
+      "t": "# pure salt",
+      "buy": ["puresalt",125],
+      "by": {
+        "jar": {
+          "dunlop": {
+            "q": 70,
+            "n": "Rock or sea salt, no iodine or anti-caking agent",
+            "note": "¼ cup, about 70 g; roughly 13% of the water",
+            "t": "# salt",
+            "buy": ["puresalt",70]
+          }
+        }
+      }
+    },
+    "sugar": {
+      "q": 35,
+      "u": "g",
+      "n": "Rock sugar or white sugar",
+      "g": "Brine",
+      "t": "# rock sugar",
+      "buy": ["rocksugar",35],
+      "by": {"jar":{"dunlop":{"q":12,"n":"Brown sugar","note":"1 tbsp","t":"# brown sugar","buy":["sugar",12]}}}
+    },
+    "sichpep": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Sichuan pepper",
+      "g": "Brine",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",2],
+      "by": {"jar":{"dunlop":{"q":0.5,"buy":["sichpep",0.5]}}}
+    },
+    "anise": {
+      "q": 1,
+      "u": "",
+      "n": "Star anise",
+      "g": "Brine",
+      "t": "# star anise",
+      "buy": ["anise",1],
+      "by": {"jar":{"dunlop":{"q":0.5,"buy":["anise",0.5]}}}
+    },
+    "cinnamon": {
+      "q": 0.5,
+      "u": "",
+      "n": "Cinnamon stick",
+      "g": "Brine",
+      "t": "# cinnamon stick|# cinnamon sticks",
+      "buy": ["cinnamon",0.5],
+      "by": {
+        "jar": {
+          "dunlop": {
+            "q": 0.33,
+            "n": "Cassia bark or cinnamon stick",
+            "note": "a good piece of cassia, or ⅓ of a stick",
+            "t": "a piece of cassia or cinnamon",
+            "buy": ["cinnamon",0.33]
+          }
+        }
+      }
+    },
+    "bay": {
+      "q": 2,
+      "u": "",
+      "n": "Bay leaves",
+      "g": "Brine",
+      "t": "# bay leaf|# bay leaves",
+      "buy": ["bay",2],
+      "when": {"jar":["seal","plain"]}
+    },
+    "dchili": {
+      "q": 4,
+      "u": "",
+      "n": "Dried chilies",
+      "g": "Brine",
+      "t": "# dried chili|# dried chilies",
+      "buy": ["chili",2],
+      "when": {"jar":"dunlop"},
+      "note": "facing-heaven chilies"
+    },
+    "cabbage": {
+      "q": 300,
+      "u": "g",
+      "n": "White cabbage",
+      "g": "Vegetables (first batch)",
+      "t": "# white cabbage",
+      "buy": ["cabbage",300],
+      "when": {"jar":["seal","plain"]}
+    },
+    "daikon": {
+      "q": 250,
+      "u": "g",
+      "n": "Daikon (white radish)",
+      "g": "Vegetables (first batch)",
+      "t": "# daikon",
+      "buy": ["daikon",250],
+      "by": {
+        "jar": {
+          "dunlop": {
+            "q": 340,
+            "n": "Red-skinned radish or daikon",
+            "note": "young ginger or cauliflower also work",
+            "t": "# radish",
+            "buy": ["daikon",340]
+          }
+        }
+      }
+    },
+    "carrot": {
+      "q": 150,
+      "u": "g",
+      "n": "Carrots",
+      "g": "Vegetables (first batch)",
+      "t": "# carrots",
+      "buy": ["carrots",150],
+      "by": {"jar":{"dunlop":{"q":225,"buy":["carrots",225]}}}
+    },
+    "celery": {
+      "q": 100,
+      "u": "g",
+      "n": "Celery",
+      "g": "Vegetables (first batch)",
+      "t": "# celery",
+      "buy": ["celery",100],
+      "when": {"jar":["seal","plain"]}
+    },
+    "beans": {
+      "q": 100,
+      "u": "g",
+      "n": "Long beans",
+      "note": "optional; from an Asian shop",
+      "g": "Vegetables (first batch)",
+      "t": "# long beans",
+      "buy": ["longbeans",100],
+      "opt": 1,
+      "when": {"jar":["seal","plain"]}
+    },
+    "chilies": {
+      "q": 4,
+      "u": "",
+      "n": "Fresh red chilies",
+      "g": "Vegetables (first batch)",
+      "t": "# fresh red chili|# fresh red chilies",
+      "buy": ["freshchili",4],
+      "when": {"jar":["seal","plain"]}
+    },
+    "ginger": {
+      "q": 50,
+      "u": "g",
+      "n": "Fresh ginger, preferably young",
+      "g": "Vegetables (first batch)",
+      "t": "# fresh ginger",
+      "buy": ["ginger",50],
+      "by": {
+        "jar": {
+          "dunlop": {"q":15,"n":"Fresh ginger, unpeeled","note":"a 2.5 cm piece","g":"Brine","buy":["ginger",15]}
+        }
+      }
+    },
+    "liquor": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Baijiu, vodka or gin",
+      "note": "at least 30% alcohol",
+      "g": "To finish",
+      "t": "# baijiu, vodka or gin",
+      "buy": ["liquor",30],
+      "by": {"jar":{"dunlop":{"q":2,"u":"tsp","n":"Baijiu (strong rice wine) or vodka","buy":["liquor",10]}}}
+    }
+  },
+  "scaleNote": "The brine is for one 2.5 litre jar; keep what is left over in the fridge for topping up.",
+  "steps": [
+    {
+      "id": "j0",
+      "t": "Clean the jar",
+      "a": 10,
+      "w": 30,
+      "wl": "drying upside down",
+      "x": "Wash the jar and its lid with hot soapy water and rinse them several times, the last time with boiling water. Leave them upside down on a clean towel to dry.",
+      "by": {
+        "jar": {
+          "dunlop": {
+            "x": "Wash the jar and its lid, then sterilise the jar by boiling it for a few minutes. Let it cool."
+          }
+        }
+      }
+    },
+    {
+      "id": "j1",
+      "t": "Make the brine",
+      "a": 15,
+      "w": 720,
+      "wl": "cooling overnight",
+      "x": "Bring {water} to the boil with {sugar}, {sichpep}, {anise}, {cinnamon} and {bay}, and let it simmer for 10 minutes. Take it off the heat and stir in {salt} until it dissolves. Cover and leave to cool completely, ideally overnight, so the spices infuse.",
+      "by": {
+        "jar": {
+          "dunlop": {
+            "a": 5,
+            "w": 120,
+            "wl": "cooling",
+            "x": "Bring {water} to the boil with {salt}, stirring until it has completely dissolved. Leave it to cool."
+          }
+        }
+      }
+    },
+    {
+      "id": "j2",
+      "t": "Prepare and dry the vegetables",
+      "a": 30,
+      "w": 720,
+      "wl": "air-drying overnight",
+      "x": "Wash and trim {cabbage}, {daikon}, {carrot}, {celery}, {beans}, {chilies} and {ginger}. Cut them into large pieces: big enough to sit under the shoulders of the jar, small enough to pass through its neck. Spread them on clean trays or towels and leave them to air-dry, ideally overnight, until no water is left on the surface.",
+      "by": {
+        "jar": {
+          "dunlop": {
+            "a": 15,
+            "w": 120,
+            "wl": "drying",
+            "x": "Clean {daikon} and {carrot}, removing the stalks and any whiskery bits from the radishes, and let them dry completely. Cut them into small chunks."
+          }
+        }
+      }
+    },
+    {
+      "id": "j3",
+      "t": "Fill the jar",
+      "a": 10,
+      "w": 0,
+      "dep": ["j0","j1","j2"],
+      "x": "Pack the vegetables into the dry jar, the cabbage first and the smaller pieces in the gaps, with larger pieces on top under the shoulders. Fish the star anise, cinnamon and bay leaves out of the brine (the Sichuan pepper can stay) and pour the brine in up to the bottom of the neck. Add {liquor}. Put the lid on and fill the moat around it with water. Keep any leftover brine in the fridge.",
+      "by": {
+        "jar": {
+          "plain": {
+            "x": "Pack the vegetables into the dry jar, the cabbage first and the smaller pieces in the gaps. Fish the star anise, cinnamon and bay leaves out of the brine (the Sichuan pepper can stay) and pour the brine in almost to the top, leaving as little air as possible. Add {liquor} and close the lid tightly. Keep any leftover brine in the fridge."
+          },
+          "dunlop": {
+            "x": "Pour the cooled brine into the jar and add {sugar}, {sichpep}, {anise}, {cinnamon}, {dchili}, {ginger} and {liquor}; stir well. Add the vegetables and wedge a small glass or ceramic dish on top so they stay completely under the brine. Seal the lid."
+          }
+        }
+      }
+    },
+    {
+      "id": "j4",
+      "t": "Ferment",
+      "a": 0,
+      "w": 7200,
+      "wl": "fermenting in a cool, dark place",
+      "dep": ["j3"],
+      "x": "Leave the jar in a cool, dark place and top up the moat with water every few days. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather.",
+      "by": {
+        "jar": {
+          "plain": {
+            "a": 3,
+            "x": "Leave the jar in a cool, dark place. Every 2 days during the first week, open the lid for a few seconds to let the gas out, then close it again. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather."
+          },
+          "dunlop": {
+            "a": 0,
+            "w": 1440,
+            "x": "Leave the jar in a cool, dark place for at least 24 hours. The flavour improves the longer you leave it, and the pickles are very good after about a week. A slight fizz when you open the jar is part of the fermentation."
+          }
+        }
+      }
+    },
+    {
+      "id": "j5",
+      "t": "Take out and serve",
+      "a": 5,
+      "w": 0,
+      "dep": ["j4"],
+      "x": "Take the pickles out with clean, dry chopsticks, never with anything oily. Eat them as they are, with a little white sugar and chili oil, or cook with them. Keep what you take out in the fridge with a little brine.",
+      "by": {
+        "jar": {
+          "dunlop": {
+            "x": "Scoop out enough pickles to fill a small dish with clean, dry chopsticks, drizzle with a little chili oil and sprinkle with a few pinches of sugar if you like. As you eat them, top up the jar with more salt, sugar and spirit to keep the brine good and salty."
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The family pickle jar",
+      "d": "Fuchsia Dunlop describes the paocai jar (泡菜坛子, pàocài tánzi) of every Sichuan household: an earthenware pot with a water seal, where vegetables come and go while the brine, the mother liquor, goes on for years, renewed with a little salt and wine for each batch."
+    },
+    {
+      "k": "why",
+      "t": "Why so much salt at the start",
+      "d": "A salty new brine (about 6% here) keeps unwanted microbes away while the lactic acid bacteria sour it. Once the brine is established, it can take less salt."
+    },
+    {
+      "k": "tip",
+      "t": "Keeping the brine going",
+      "d": "Take ready vegetables out with clean tools and add new ones. Top up with boiled and cooled water, adding salt at 5 to 8% and sugar at 1 to 2% of the weight of the new vegetables and water, plus a splash of spirit. The brine gets better with every batch."
+    },
+    {
+      "k": "tip",
+      "t": "Restaurant-style quick pickles",
+      "d": "Once the brine is sour, use it for the \"Sichuan quick pickles\": steep fresh cucumber, celery or radish for a few hours in clear water with a splash of this brine, as Sichuan restaurants do."
+    },
+    {
+      "k": "tip",
+      "t": "With congee for breakfast",
+      "d": "Fuchsia Dunlop eats these salty pickles in small amounts with rice porridge for breakfast, or at the end of a meal: try them with the chicken congee."
+    },
+    {
+      "k": "tip",
+      "t": "Which salt",
+      "d": "Use salt without iodine or anti-caking agents, such as pure sea salt or pickling salt: additives cloud the brine. Check the label, since ordinary table salt often has both."
+    },
+    {
+      "k": "rescue",
+      "t": "A white film on the brine",
+      "d": "It is the start of spoilage, growing where the brine meets the air. Skim it off, top up with fresh brine so there is little air, add 1 to 2 tbsp of spirit and close the jar. If the film is back after 2 days, or the brine smells rotten, throw the batch away. Souped Up Recipes notes that this family fix has never been officially tested for safety."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated amounts and times",
+      "d": "The weight of each vegetable, the 5 days in the plan and the preparation times are estimates; the brine follows The Mala Market's amounts for a 2.5 litre jar."
+    }
+  ],
+  "history": [
+    ["2","7 Dec 2026","Fuchsia Dunlop's small jar added as a choice","To test"],
+    [
+      "1",
+      "7 Dec 2026",
+      "First version: Mala Market brine, Souped Up Recipes spices and rescue, Dunlop's mother brine",
+      "Not yet tested"
+    ]
+  ],
+  "svg": "paocai-jar.svg"
+}

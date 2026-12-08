@@ -1,0 +1,179 @@
+{
+  "id": "fish-fragrant-tofu",
+  "short": "Fish-fragrant tofu",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Tofu"],
+  "col": "#C0502E",
+  "title": "Fish-fragrant tofu",
+  "native": {
+    "t": "鱼香豆腐",
+    "r": "yúxiāng dòufu",
+    "m": "\"fish-fragrant tofu\", after the classic fish-fragrant flavourings: pickled chili, ginger, garlic and spring onion"
+  },
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Fish-fragrant bean curd","by":"Fuchsia Dunlop, Land of Plenty, pp. 316–317"},
+  "intro": "Fried tofu simmered until it has soaked up a sauce of pickled chili, ginger, garlic and spring onion, leaving only a little red oil. Serve hot, or cold as a starter.",
+  "facts": [["Base recipe","4 people as part of a Chinese meal, or 2 as a main dish"]],
+  "ahead": [],
+  "equip": ["wok","serving dish"],
+  "groups": ["Tofu","Aromatics","Sauce"],
+  "opts": [
+    {
+      "id": "fry",
+      "n": "Tofu",
+      "c": [
+        {"id":"bought","n":"Ready-fried","d":"A pack of deep-fried tofu, as in the book."},
+        {"id":"deep","n":"Fry it yourself","d":"Fresh tofu, deep-fried as for homestyle tofu."}
+      ]
+    }
+  ],
+  "I": {
+    "tofu": {
+      "q": 225,
+      "u": "g",
+      "n": "Deep-fried tofu",
+      "note": "1 pack",
+      "g": "Tofu",
+      "t": "# deep-fried tofu",
+      "buy": ["friedtofu",225],
+      "by": {
+        "fry": {"deep":{"q":450,"n":"Tender plain white tofu","note":"1 block","t":"# tofu","buy":["tofu",450]}}
+      }
+    },
+    "fryoil": {
+      "q": 500,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Tofu",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",500],
+      "when": {"fry":"deep"}
+    },
+    "oil": {"q":3,"u":"tbsp","n":"Neutral oil","g":"Aromatics","t":"# oil","buy":["oil",45]},
+    "ginger": {
+      "q": 3,
+      "u": "tsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 10 g",
+      "g": "Aromatics",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",10]
+    },
+    "garlic": {
+      "q": 3,
+      "u": "tsp",
+      "n": "Garlic, finely chopped",
+      "note": "about 3 cloves",
+      "g": "Aromatics",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",3]
+    },
+    "spring": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onions, white parts only",
+      "g": "Aromatics",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",3]
+    },
+    "pickled": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Sichuan pickled chilies, finely chopped to a paste",
+      "g": "Aromatics",
+      "t": "# pickled chili paste",
+      "buy": ["pickledchili",2]
+    },
+    "stock": {"q":175,"u":"ml","n":"Chicken stock","g":"Sauce","t":"# chicken stock","buy":["chickenstock",175]},
+    "soy": {"q":2,"u":"tsp","n":"Light soy sauce","g":"Sauce","t":"# light soy sauce","buy":["gfsoy",0.67]},
+    "sugar": {"q":1,"u":"tsp","n":"White sugar","g":"Sauce","t":"# sugar","buy":["whitesugar",4]},
+    "salt": {"q":0.25,"u":"tsp","n":"Salt","g":"Sauce","t":"# salt","buy":["salt",0.25]}
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "f0",
+      "t": "Halve the tofu",
+      "a": 2,
+      "w": 0,
+      "x": "Cut the pieces of {tofu} in half, so they draw in even more juice and flavour.",
+      "by": {
+        "fry": {
+          "deep": {"t":"Cut the tofu","a":4,"x":"Cut {tofu} into square slices 5 cm long and about 1 cm thick."}
+        }
+      }
+    },
+    {
+      "id": "f1",
+      "t": "Heat the oil",
+      "a": 1,
+      "w": 8,
+      "wl": "heating",
+      "when": {"fry":"deep"},
+      "x": "Heat {fryoil} in a wok to a very high temperature."
+    },
+    {
+      "id": "f2",
+      "t": "Deep-fry the tofu",
+      "a": 10,
+      "w": 0,
+      "dep": ["f0","f1"],
+      "when": {"fry":"deep"},
+      "x": "Deep-fry the tofu slices in batches of 7 or 8 for a few minutes, until puffy and golden but still white and juicy inside. Drain well."
+    },
+    {
+      "id": "f3",
+      "t": "Prepare the aromatics",
+      "a": 5,
+      "w": 0,
+      "x": "Finely chop {ginger} and {garlic}, slice {spring} at a steep angle into 4 cm \"horse ear\" slices, and chop {pickled}."
+    },
+    {
+      "id": "f4",
+      "t": "Fry the aromatics",
+      "a": 2,
+      "w": 0,
+      "dep": ["f3"],
+      "last": 1,
+      "x": "Heat {oil} in a wok over a high flame until just smoking. Add the ginger, garlic, spring onions and pickled chili paste and stir-fry for a minute or so, until the oil is red and richly fragrant; turn the heat down if needed, so they do not burn."
+    },
+    {
+      "id": "f5",
+      "t": "Simmer the tofu",
+      "a": 2,
+      "w": 10,
+      "wl": "simmering",
+      "dep": ["f0","f4"],
+      "last": 1,
+      "x": "Add the tofu and {stock}, bring to a boil and season with {soy}, {sugar} and {salt}. Mix well, turn the heat down and simmer gently for about 10 minutes, stirring from time to time, until the stock has mostly evaporated and only a little red oil is left: the oil begins to sizzle as the last of the stock disappears.",
+      "by": {"fry":{"deep":{"dep":["f2","f4"]}}}
+    },
+    {
+      "id": "f6",
+      "t": "Serve",
+      "a": 1,
+      "w": 0,
+      "dep": ["f5"],
+      "last": 1,
+      "x": "Pile the tofu on a serving dish and sprinkle with the bits of chili, garlic, ginger and spring onion from the wok. Serve hot or cold."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses ordinary light soy sauce, everyday stock or chicken stock, and peanut oil."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The minute of frying and the 10 minutes of simmering come from the book; the other step times and the 450 g of fresh tofu to fry yourself are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "fish-fragrant-tofu.svg"
+}

@@ -1,0 +1,729 @@
+{
+  "id": "chili-chicken",
+  "short": "Chongqing chili chicken",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Chicken"],
+  "col": "#B3261E",
+  "title": "Chongqing chili chicken",
+  "native": {"t":"辣子鸡","r":"làzǐjī","m":"\"chili chicken\", a Chongqing speciality"},
+  "status": ["ok","Tested"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Spicy Szechuan Chicken (La Zi Ji)",
+    "by": "Souped Up Recipes",
+    "url": "https://curatedkitchenware.com/blogs/soupeduprecipes/spicy-szechuan-chicken"
+  },
+  "intro": "Bite-size chicken, marinated with five-spice and garlic, fried twice until crisp, then tossed with a mountain of dried chilies, green Sichuan pepper, garlic and ginger. The chilies flavour the oil and are left on the plate.",
+  "facts": [["Base recipe","450 g chicken, about 4 people with rice and another dish"]],
+  "ahead": [],
+  "equip": ["wok","thermometer (optional)","kitchen paper"],
+  "by": {
+    "v": {
+      "lop": {
+        "source": {"t":"Chicken with chiles","by":"Fuchsia Dunlop, Land of Plenty, pp. 240–241"},
+        "intro": "Chicken cubes buried in dark red chilies: it looks fierce but is only gently hot, because the chilies mostly perfume the oil and stay on the plate.",
+        "facts": [["Base recipe","4 people with two or three other dishes"]],
+        "equip": ["wok","rubber gloves and scissors","kitchen paper"],
+        "status": ["new","To test"],
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop uses ordinary light and dark soy sauce and peanut oil. Sichuan cooks often use chicken on the bone, which has more flavour, though it leaves little meat among the chilies."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 30 minutes of marinating, the 4 to 5 minutes of frying and the 10 to 20 seconds for the chilies come from the book; the other step times are estimates."
+          }
+        ]
+      },
+      "mala": {
+        "source": {
+          "t": "Chongqing Chicken Like It's Made in Chongqing",
+          "by": "Taylor Holliday, The Mala Market",
+          "url": "https://blog.themalamarket.com/chongqing-chicken-like-its-made-in-chongqing/"
+        },
+        "intro": "Closer to the Chongqing original: small bites of dark meat and chicken skin in a light cornstarch coating (no batter), tossed in a fresh chili oil of roasted rapeseed oil, Sichuan pepper and chili flakes, with zhacai and green chili.",
+        "facts": [["Base recipe","450 g chicken, about 4 people with rice and other dishes"]],
+        "equip": ["wok","kitchen paper"],
+        "status": ["new","To test"],
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "The Mala Market uses Shaoxing wine and Chinese light soy sauce, and offers chicken powder in place of MSG; chicken powder often contains wheat, so it is left out here. In Chongqing the dish is made with small bone-in pieces."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 15 minutes of marinating and the 190 °C come from the source; the other step times and the weight of the chilies are estimates."
+          }
+        ]
+      }
+    }
+  },
+  "opts": [
+    {
+      "id": "v",
+      "n": "Version",
+      "c": [
+        {
+          "id": "soup",
+          "n": "Souped Up Recipes",
+          "d": "Breast meat with a five-spice marinade, fried twice, with green Sichuan pepper."
+        },
+        {
+          "id": "lop",
+          "n": "Land of Plenty",
+          "d": "The classic, simply marinated breast meat, deep-fried once, finished with sesame oil."
+        },
+        {
+          "id": "mala",
+          "n": "The Mala Market",
+          "d": "Thigh meat and skin, with a fresh chili oil, zhacai and green chili."
+        }
+      ]
+    }
+  ],
+  "groups": ["Chicken and marinade","Stir-fry"],
+  "I": {
+    "s_chicken": {
+      "q": 450,
+      "u": "g",
+      "n": "Chicken breasts, boneless and skinless",
+      "g": "Chicken and marinade",
+      "t": "# chicken breast",
+      "buy": ["chickenbreast",450],
+      "when": {"v":"soup"}
+    },
+    "s_wine": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Dry sherry",
+      "g": "Chicken and marinade",
+      "t": "# dry sherry",
+      "buy": ["sherry",23],
+      "when": {"v":"soup"}
+    },
+    "s_soy": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Chicken and marinade",
+      "t": "# soy sauce",
+      "buy": ["gfsoy",1.5],
+      "when": {"v":"soup"}
+    },
+    "s_bpep": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Ground black pepper",
+      "g": "Chicken and marinade",
+      "t": "# black pepper",
+      "buy": ["blackpepper",1],
+      "when": {"v":"soup"}
+    },
+    "s_gpow": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Garlic powder",
+      "g": "Chicken and marinade",
+      "t": "# garlic powder",
+      "buy": ["garlicpowder",1],
+      "when": {"v":"soup"}
+    },
+    "s_sugar": {
+      "q": 1,
+      "u": "tsp",
+      "n": "White sugar",
+      "g": "Chicken and marinade",
+      "t": "# sugar",
+      "buy": ["whitesugar",4],
+      "when": {"v":"soup"}
+    },
+    "s_five": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Five-spice powder",
+      "g": "Chicken and marinade",
+      "t": "# five-spice powder",
+      "buy": ["fivespice",1],
+      "rec": "five-spice",
+      "when": {"v":"soup"}
+    },
+    "s_salt": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Salt",
+      "g": "Chicken and marinade",
+      "t": "# salt",
+      "buy": ["salt",0.5],
+      "when": {"v":"soup"}
+    },
+    "s_soda": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Baking soda (Natron)",
+      "g": "Chicken and marinade",
+      "t": "# baking soda",
+      "buy": ["bakingsoda",0.5],
+      "when": {"v":"soup"}
+    },
+    "s_starch": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Cornstarch (Maizena)",
+      "g": "Chicken and marinade",
+      "t": "# cornstarch",
+      "buy": ["cornstarch",24],
+      "when": {"v":"soup"}
+    },
+    "s_fryoil": {
+      "q": 500,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Stir-fry",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",500],
+      "when": {"v":"soup"}
+    },
+    "s_oil": {"q":60,"u":"ml","n":"Neutral oil","g":"Stir-fry","t":"# oil","buy":["oil",60],"when":{"v":"soup"}},
+    "s_chili": {
+      "q": 60,
+      "u": "g",
+      "n": "Dried chilies",
+      "note": "3 cups; facing-heaven",
+      "g": "Stir-fry",
+      "t": "# dried chilies",
+      "buy": ["chili",60],
+      "when": {"v":"soup"}
+    },
+    "s_sichpep": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Green Sichuan pepper",
+      "note": "¼ cup",
+      "g": "Stir-fry",
+      "t": "# green Sichuan pepper",
+      "buy": ["sichpep",4],
+      "when": {"v":"soup"}
+    },
+    "s_garlic": {
+      "q": 5,
+      "u": "tbsp",
+      "n": "Garlic, finely chopped",
+      "note": "⅓ cup, about 15 cloves",
+      "g": "Stir-fry",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",15],
+      "when": {"v":"soup"}
+    },
+    "s_ginger": {
+      "q": 40,
+      "u": "g",
+      "n": "Fresh ginger, in thin strips",
+      "note": "⅓ cup",
+      "g": "Stir-fry",
+      "t": "# ginger",
+      "buy": ["ginger",40],
+      "when": {"v":"soup"}
+    },
+    "s_spring": {
+      "q": 4,
+      "u": "",
+      "n": "Spring onions, white parts only",
+      "note": "a handful",
+      "g": "Stir-fry",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",4],
+      "when": {"v":"soup"}
+    },
+    "s_salt2": {"q":1,"u":"tsp","n":"Salt","g":"Stir-fry","t":"# salt","buy":["salt",1],"when":{"v":"soup"}},
+    "s_sesame": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Sesame seeds, to garnish",
+      "g": "Stir-fry",
+      "t": "# sesame seeds",
+      "buy": ["sesame",1],
+      "when": {"v":"soup"}
+    },
+    "l_chicken": {
+      "q": 300,
+      "u": "g",
+      "n": "Chicken breasts, boneless and skinless",
+      "note": "2",
+      "g": "Chicken and marinade",
+      "t": "# chicken breast",
+      "buy": ["chickenbreast",300],
+      "when": {"v":"lop"}
+    },
+    "l_wine": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Medium-dry sherry",
+      "g": "Chicken and marinade",
+      "t": "# medium-dry sherry",
+      "buy": ["sherry",10],
+      "when": {"v":"lop"}
+    },
+    "l_soy": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Chicken and marinade",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",0.33],
+      "when": {"v":"lop"}
+    },
+    "l_dark": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Dark soy sauce",
+      "note": "or gluten-free tamari",
+      "g": "Chicken and marinade",
+      "t": "# dark soy sauce",
+      "buy": ["gfdarksoy",5],
+      "when": {"v":"lop"}
+    },
+    "l_salt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "g": "Chicken and marinade",
+      "t": "# salt",
+      "buy": ["salt",0.25],
+      "when": {"v":"lop"}
+    },
+    "l_chili": {
+      "q": 55,
+      "u": "g",
+      "n": "Dried chilies",
+      "note": "a small rice bowl, generously filled; facing-heaven",
+      "g": "Stir-fry",
+      "t": "# dried chilies",
+      "buy": ["chili",55],
+      "when": {"v":"lop"}
+    },
+    "l_fryoil": {
+      "q": 500,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Stir-fry",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",500],
+      "when": {"v":"lop"}
+    },
+    "l_oil": {"q":3,"u":"tbsp","n":"Neutral oil","g":"Stir-fry","t":"# oil","buy":["oil",45],"when":{"v":"lop"}},
+    "l_garlic": {
+      "q": 2,
+      "u": "",
+      "n": "Garlic cloves, sliced",
+      "g": "Stir-fry",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",2],
+      "when": {"v":"lop"}
+    },
+    "l_ginger": {
+      "q": 8,
+      "u": "g",
+      "n": "Fresh ginger, peeled and sliced",
+      "note": "as much as the garlic",
+      "g": "Stir-fry",
+      "t": "# ginger",
+      "buy": ["ginger",8],
+      "when": {"v":"lop"}
+    },
+    "l_sichpep": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Whole Sichuan pepper",
+      "g": "Stir-fry",
+      "t": "# whole Sichuan pepper",
+      "buy": ["sichpep",3],
+      "when": {"v":"lop"}
+    },
+    "l_spring": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions, white parts only",
+      "g": "Stir-fry",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",2],
+      "when": {"v":"lop"}
+    },
+    "l_salt2": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Stir-fry",
+      "t": "salt to taste",
+      "buy": ["salt",0.25],
+      "when": {"v":"lop"}
+    },
+    "l_sugar": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "White sugar",
+      "note": "a generous pinch",
+      "g": "Stir-fry",
+      "t": "a generous pinch of sugar",
+      "buy": ["whitesugar",2],
+      "when": {"v":"lop"}
+    },
+    "l_sesoil": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Toasted sesame oil",
+      "g": "Stir-fry",
+      "t": "# sesame oil",
+      "buy": ["sesoil",10],
+      "when": {"v":"lop"}
+    },
+    "m_chili": {
+      "q": 24,
+      "u": "",
+      "n": "Dried chilies",
+      "note": "about 2 dozen; lantern or bullet chilies, moderately hot",
+      "g": "Stir-fry",
+      "t": "# dried chili|# dried chilies",
+      "buy": ["chili",20],
+      "when": {"v":"mala"}
+    },
+    "m_chicken": {
+      "q": 450,
+      "u": "g",
+      "n": "Chicken thighs, boneless, with their skin",
+      "note": "skin from 3 thighs",
+      "g": "Chicken and marinade",
+      "t": "# chicken thigh",
+      "buy": ["chickenthigh",450],
+      "when": {"v":"mala"}
+    },
+    "m_wine": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Dry sherry",
+      "g": "Chicken and marinade",
+      "t": "# dry sherry",
+      "buy": ["sherry",15],
+      "when": {"v":"mala"}
+    },
+    "m_soy": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Light soy sauce",
+      "g": "Chicken and marinade",
+      "t": "# light soy sauce",
+      "buy": ["gfsoy",1],
+      "when": {"v":"mala"}
+    },
+    "m_salt": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Salt",
+      "g": "Chicken and marinade",
+      "t": "# salt",
+      "buy": ["salt",0.5],
+      "when": {"v":"mala"}
+    },
+    "m_starch": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Cornstarch (Maizena)",
+      "g": "Chicken and marinade",
+      "t": "# cornstarch",
+      "buy": ["cornstarch",32],
+      "when": {"v":"mala"}
+    },
+    "m_fryoil": {
+      "q": 360,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Stir-fry",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",360],
+      "when": {"v":"mala"}
+    },
+    "m_caizi": {
+      "q": 120,
+      "u": "ml",
+      "n": "Roasted rapeseed oil (caiziyou)",
+      "g": "Stir-fry",
+      "t": "# roasted rapeseed oil",
+      "buy": ["caiziyou",120],
+      "when": {"v":"mala"}
+    },
+    "m_sichpep": {
+      "q": 1.25,
+      "u": "tbsp",
+      "n": "Sichuan pepper, red or green",
+      "note": "1 to 1½ tbsp; double it if not fresh",
+      "g": "Stir-fry",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",4],
+      "when": {"v":"mala"}
+    },
+    "m_flakes": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Sichuan chili flakes",
+      "g": "Stir-fry",
+      "t": "# Sichuan chili flakes",
+      "buy": ["chiliflakes",10],
+      "when": {"v":"mala"}
+    },
+    "m_garlic": {
+      "q": 4,
+      "u": "",
+      "n": "Garlic cloves, thinly sliced",
+      "note": "4 to 5",
+      "g": "Stir-fry",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",4],
+      "when": {"v":"mala"}
+    },
+    "m_ginger": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 20 g",
+      "g": "Stir-fry",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",20],
+      "when": {"v":"mala"}
+    },
+    "m_zhacai": {
+      "q": 5,
+      "u": "tbsp",
+      "n": "Preserved mustard stem (zhacai), roughly chopped",
+      "note": "one 80 g bag",
+      "g": "Stir-fry",
+      "t": "# zhacai",
+      "buy": ["zhacai",5],
+      "when": {"v":"mala"}
+    },
+    "m_green": {
+      "q": 1,
+      "u": "",
+      "n": "Fresh green chili, such as a jalapeño",
+      "g": "Stir-fry",
+      "t": "# green chili|# green chilies",
+      "buy": ["greenchili",1],
+      "when": {"v":"mala"}
+    },
+    "m_spring": {
+      "q": 3,
+      "u": "",
+      "n": "Spring onions",
+      "g": "Stir-fry",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",3],
+      "when": {"v":"mala"}
+    },
+    "m_sugar": {
+      "q": 1,
+      "u": "tsp",
+      "n": "White sugar",
+      "g": "Stir-fry",
+      "t": "# sugar",
+      "buy": ["whitesugar",4],
+      "when": {"v":"mala"}
+    },
+    "m_salt2": {"q":0.5,"u":"tsp","n":"Salt","g":"Stir-fry","t":"# salt","buy":["salt",0.5],"when":{"v":"mala"}},
+    "m_msg": {"q":0.25,"u":"tsp","n":"MSG","g":"Stir-fry","t":"# MSG","buy":["msg",0.25],"opt":1,"when":{"v":"mala"}}
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "s0",
+      "t": "Cut and marinate the chicken",
+      "a": 6,
+      "w": 30,
+      "wl": "marinating",
+      "when": {"v":"soup"},
+      "x": "Cut {s_chicken} into bite-size pieces. Mix in {s_wine}, {s_soy}, {s_bpep}, {s_gpow}, {s_sugar}, {s_five}, {s_salt}, {s_soda} and {s_starch} until the liquid is absorbed, and leave for 30 minutes."
+    },
+    {
+      "id": "s1",
+      "t": "Prepare the aromatics",
+      "a": 10,
+      "w": 0,
+      "when": {"v":"soup"},
+      "x": "Finely chop {s_garlic}, cut {s_ginger} into thin strips, and cut {s_spring} into short lengths. Measure out {s_chili} and {s_sichpep}."
+    },
+    {
+      "id": "s2",
+      "t": "Heat the oil",
+      "a": 1,
+      "w": 8,
+      "wl": "heating",
+      "when": {"v":"soup"},
+      "x": "Heat {s_fryoil} in a wok or deep pan to 175 °C; without a thermometer, a test piece of chicken should float and bubble vigorously."
+    },
+    {
+      "id": "s3",
+      "t": "Fry the chicken twice",
+      "a": 10,
+      "w": 0,
+      "dep": ["s0","s2"],
+      "when": {"v":"soup"},
+      "x": "Separate the chicken pieces so they do not clump, and fry them for about 1 minute, until cooked through. Drain and rest for a few minutes. Fry again for about 40 seconds, for colour and crispness (it splatters a lot), and set aside."
+    },
+    {
+      "id": "s4",
+      "t": "Stir-fry the chilies",
+      "a": 5,
+      "w": 0,
+      "dep": ["s1","s3"],
+      "last": 1,
+      "when": {"v":"soup"},
+      "x": "Heat the clean wok on high for 10 seconds, then turn the heat to low. Add {s_oil} with the garlic, ginger, spring onion whites and Sichuan pepper and stir, then add the dried chilies and {s_salt2}. Stir on a low heat for 3 to 5 minutes."
+    },
+    {
+      "id": "s5",
+      "t": "Add the chicken and serve",
+      "a": 3,
+      "w": 0,
+      "dep": ["s4"],
+      "last": 1,
+      "when": {"v":"soup"},
+      "x": "Add the chicken, mix, and splash a little water down the side of the wok. Stir for 2 to 3 minutes more, sprinkle with {s_sesame} and serve."
+    },
+    {
+      "id": "l0",
+      "t": "Cut and marinate the chicken",
+      "a": 5,
+      "w": 30,
+      "wl": "marinating",
+      "when": {"v":"lop"},
+      "x": "Cut {l_chicken} into 2.5 cm cubes, put them in a small bowl with {l_wine}, {l_soy}, {l_dark} and {l_salt}, mix well and set aside for 30 minutes if possible."
+    },
+    {
+      "id": "l1",
+      "t": "Snip the chilies",
+      "a": 8,
+      "w": 0,
+      "when": {"v":"lop"},
+      "x": "Wearing rubber gloves, snip {l_chili} in half with scissors and discard as many seeds as possible."
+    },
+    {
+      "id": "l2",
+      "t": "Prepare the aromatics",
+      "a": 3,
+      "w": 0,
+      "when": {"v":"lop"},
+      "x": "Slice {l_garlic} and {l_ginger}, and cut {l_spring} into 3 sections each."
+    },
+    {
+      "id": "l3",
+      "t": "Heat the oil",
+      "a": 1,
+      "w": 8,
+      "wl": "heating",
+      "when": {"v":"lop"},
+      "x": "Heat {l_fryoil} to a very high temperature."
+    },
+    {
+      "id": "l4",
+      "t": "Deep-fry the chicken",
+      "a": 6,
+      "w": 0,
+      "dep": ["l0","l3"],
+      "when": {"v":"lop"},
+      "x": "Fry the chicken for 4 to 5 minutes, until cooked through, golden brown and a little crispy outside. Drain well and set aside."
+    },
+    {
+      "id": "l5",
+      "t": "Stir-fry and serve",
+      "a": 4,
+      "w": 0,
+      "dep": ["l1","l2","l4"],
+      "last": 1,
+      "when": {"v":"lop"},
+      "x": "Heat {l_oil} in a wok over a moderate flame. Add the garlic and ginger and stir-fry until fragrant and just taking colour. Add the chilies and {l_sichpep} and stir-fry for 10 to 20 seconds, until the oil is spicy and fragrant; take great care not to burn the chilies, lifting the wok off the heat for a few seconds if the oil seems too hot. Add the chicken and spring onions and stir in. Season with {l_salt2} and {l_sugar}, and stir well so the chicken is coated with the fragrant oil. Off the heat, stir in {l_sesoil} and serve."
+    },
+    {
+      "id": "m0",
+      "t": "Prepare the chilies",
+      "a": 4,
+      "w": 0,
+      "when": {"v":"mala"},
+      "x": "Cut {m_chili} in half and shake out some of the seeds, keeping some for heat; leave a few whole if you like."
+    },
+    {
+      "id": "m1",
+      "t": "Cut and marinate the chicken",
+      "a": 8,
+      "w": 15,
+      "wl": "marinating",
+      "when": {"v":"mala"},
+      "x": "Cut {m_chicken} into 2.5 cm dice (no larger), and the skin into 2.5 cm squares. Mix both with {m_wine}, {m_soy} and {m_salt}, and leave for at least 15 minutes."
+    },
+    {
+      "id": "m2",
+      "t": "Prepare the aromatics",
+      "a": 6,
+      "w": 0,
+      "when": {"v":"mala"},
+      "x": "Thinly slice {m_garlic}, chop {m_ginger}, roughly chop {m_zhacai}, cut {m_green} into 5 mm pieces, and cut {m_spring} into 2.5 cm lengths, keeping whites and greens apart."
+    },
+    {
+      "id": "m3",
+      "t": "Heat the oil",
+      "a": 1,
+      "w": 6,
+      "wl": "heating",
+      "when": {"v":"mala"},
+      "x": "Heat the wok over a high heat until wisps rise, add {m_fryoil} and heat it to about 190 °C."
+    },
+    {
+      "id": "m4",
+      "t": "Coat and fry the chicken",
+      "a": 8,
+      "w": 0,
+      "dep": ["m1","m3"],
+      "when": {"v":"mala"},
+      "x": "Shake the excess liquid off the chicken and skin, toss them in {m_starch} until lightly coated, and fry, in two batches if needed, until just golden. Drain on kitchen paper."
+    },
+    {
+      "id": "m5",
+      "t": "Make the chili oil",
+      "a": 3,
+      "w": 0,
+      "dep": ["m0","m2","m4"],
+      "last": 1,
+      "when": {"v":"mala"},
+      "x": "Pour out the oil and wipe the wok. Return it to a low heat with {m_caizi} and {m_sichpep} and heat slowly until fragrant. Add {m_flakes} and stir to make a chili oil."
+    },
+    {
+      "id": "m6",
+      "t": "Finish and serve",
+      "a": 3,
+      "w": 0,
+      "dep": ["m5"],
+      "last": 1,
+      "when": {"v":"mala"},
+      "x": "Add the garlic, ginger, zhacai, spring onion whites and green chili, and stir-fry until fragrant. Add the dried chilies and the chicken and toss to coat in the oil. Add the spring onion greens, {m_sugar}, {m_salt2} and {m_msg}, stir well and take off the heat."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Souped Up Recipes uses ordinary soy sauce and Chinese cooking wine, and adds a few facing-heaven chilies if you like."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 30 minutes of marinating, 175 °C, the 1 minute and 40 seconds of frying, the 3 to 5 minutes on a low heat and the 2 to 3 minutes at the end come from the source. The source gives no servings and no amount of frying oil; those, the weight of the chilies (3 cups) and the other step times are estimates."
+    }
+  ],
+  "history": [["1","before Dec 2026","The Souped Up Recipes version","Great"]],
+  "svg": "chili-chicken.svg"
+}

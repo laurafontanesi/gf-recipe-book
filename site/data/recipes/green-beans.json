@@ -1,0 +1,467 @@
+{
+  "id": "green-beans",
+  "short": "Green beans",
+  "cat": "Sides",
+  "cuisine": "Chinese",
+  "main": ["Vegetables"],
+  "col": "#4E7A3A",
+  "title": "Dry-fried green beans",
+  "native": {"t":"干煸四季豆","r":"gānbiān sìjìdòu","m":"\"dry-fried four-season beans\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Fuchsia Dunlop's Sichuanese Dry-Fried Green Beans",
+    "by": "Food52, from Fuchsia Dunlop's Every Grain of Rice",
+    "url": "https://food52.com/recipes/20767-fuchsia-dunlop-s-sichuanese-dry-fried-green-beans"
+  },
+  "intro": "Green beans blanched, then tossed in a hot wok with dried chilies, Sichuan pepper, garlic, ginger and salty yacai: the home-style version, without deep-frying. Vegan.",
+  "facts": [["Base recipe","Food52's small side dish, for 4 as one of several shared dishes"]],
+  "ahead": ["Trim the beans and slice the aromatics early; the stir-fry goes last, just before serving."],
+  "equip": ["wok","large pot","colander"],
+  "groups": ["Beans","Aromatics","Seasoning"],
+  "I": {
+    "beans": {
+      "q": 340,
+      "u": "g",
+      "n": "Green beans",
+      "g": "Beans",
+      "t": "# green beans",
+      "buy": ["greenbeans",340],
+      "when": {"v":"egr"}
+    },
+    "watersalt": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Salt, for the blanching water",
+      "g": "Beans",
+      "t": "# salt",
+      "buy": ["salt",3],
+      "when": {"v":"egr"}
+    },
+    "chilies": {
+      "q": 5,
+      "u": "",
+      "n": "Dried chilies",
+      "note": "4 to 6; facing-heaven (bullet) chilies, as Dunlop uses; er jing tiao for less heat",
+      "g": "Aromatics",
+      "t": "# dried chili|# dried chilies",
+      "buy": ["chili",2.5],
+      "when": {"v":"egr"}
+    },
+    "sichpep": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Whole Sichuan pepper",
+      "g": "Aromatics",
+      "t": "# whole Sichuan pepper",
+      "buy": ["sichpep",0.5],
+      "when": {"v":"egr"}
+    },
+    "scallion": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions, white parts only, sliced",
+      "g": "Aromatics",
+      "t": "# spring onion white|# spring onion whites",
+      "buy": ["springonion",2],
+      "when": {"v":"egr"}
+    },
+    "garlic": {
+      "q": 3,
+      "u": "",
+      "n": "Garlic cloves, sliced",
+      "g": "Aromatics",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",3],
+      "when": {"v":"egr"}
+    },
+    "ginger": {
+      "q": 8,
+      "u": "g",
+      "n": "Fresh ginger, sliced",
+      "note": "about as much as the garlic",
+      "g": "Aromatics",
+      "t": "# fresh ginger",
+      "buy": ["ginger",8],
+      "when": {"v":"egr"}
+    },
+    "yacai": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Yibin yacai",
+      "note": "or Tianjin preserved vegetable, rinsed and squeezed dry",
+      "g": "Aromatics",
+      "t": "# yacai",
+      "buy": ["yacai",2],
+      "opt": 1,
+      "when": {"v":"egr"}
+    },
+    "oil": {
+      "q": 30,
+      "u": "ml",
+      "n": "Neutral oil",
+      "g": "Seasoning",
+      "t": "# neutral oil",
+      "buy": ["oil",30],
+      "when": {"v":"egr"}
+    },
+    "salt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Seasoning",
+      "t": "# salt, or to taste",
+      "buy": ["salt",0.25],
+      "when": {"v":"egr"}
+    },
+    "sesoil": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Toasted sesame oil",
+      "g": "Seasoning",
+      "t": "# toasted sesame oil",
+      "buy": ["sesoil",5],
+      "when": {"v":"egr"}
+    },
+    "p_beans": {
+      "q": 285,
+      "u": "g",
+      "n": "Green beans",
+      "note": "or haricots verts",
+      "g": "Beans",
+      "t": "# green beans",
+      "buy": ["greenbeans",285],
+      "when": {"v":"lop1"}
+    },
+    "p_oil": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "note": "2 tbsp for the beans, 2 for the pork",
+      "g": "Seasoning",
+      "t": "# oil",
+      "buy": ["oil",60],
+      "when": {"v":"lop1"}
+    },
+    "p_pork": {
+      "q": 85,
+      "u": "g",
+      "n": "Minced pork",
+      "g": "Seasoning",
+      "t": "# minced pork",
+      "buy": ["pork",85],
+      "when": {"v":"lop1"}
+    },
+    "p_sherry": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Medium-dry sherry",
+      "g": "Seasoning",
+      "t": "# medium-dry sherry",
+      "buy": ["sherry",10],
+      "when": {"v":"lop1"}
+    },
+    "p_soy": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Light soy sauce",
+      "g": "Seasoning",
+      "t": "# soy sauce",
+      "buy": ["gfsoy",0.67],
+      "when": {"v":"lop1"}
+    },
+    "p_yacai": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Yibin yacai, finely chopped",
+      "note": "or Tianjin preserved vegetable",
+      "g": "Seasoning",
+      "t": "# yacai",
+      "buy": ["yacai",2],
+      "when": {"v":"lop1"}
+    },
+    "p_salt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste; the yacai is already very salty",
+      "g": "Seasoning",
+      "t": "salt to taste",
+      "buy": ["salt",0.25],
+      "when": {"v":"lop1"}
+    },
+    "p_sesoil": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Toasted sesame oil",
+      "g": "Seasoning",
+      "t": "# sesame oil",
+      "buy": ["sesoil",5],
+      "when": {"v":"lop1"}
+    },
+    "v_beans": {
+      "q": 285,
+      "u": "g",
+      "n": "Green beans",
+      "note": "or haricots verts",
+      "g": "Beans",
+      "t": "# green beans",
+      "buy": ["greenbeans",285],
+      "when": {"v":"lop2"}
+    },
+    "v_spring": {
+      "q": 2,
+      "u": "",
+      "n": "Spring onions, white parts only",
+      "g": "Aromatics",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",2],
+      "when": {"v":"lop2"}
+    },
+    "v_chili": {
+      "q": 8,
+      "u": "",
+      "n": "Dried chilies",
+      "note": "facing-heaven",
+      "g": "Aromatics",
+      "t": "# dried chili|# dried chilies",
+      "buy": ["chili",4],
+      "when": {"v":"lop2"}
+    },
+    "v_sichpep": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Whole Sichuan pepper",
+      "g": "Aromatics",
+      "t": "# Sichuan pepper",
+      "buy": ["sichpep",0.5],
+      "when": {"v":"lop2"}
+    },
+    "v_garlic": {
+      "q": 3,
+      "u": "",
+      "n": "Garlic cloves, thinly sliced",
+      "g": "Aromatics",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",3],
+      "when": {"v":"lop2"}
+    },
+    "v_ginger": {
+      "q": 8,
+      "u": "g",
+      "n": "Fresh ginger, thinly sliced",
+      "note": "as much as the garlic",
+      "g": "Aromatics",
+      "t": "# ginger",
+      "buy": ["ginger",8],
+      "when": {"v":"lop2"}
+    },
+    "v_oil": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "note": "2 tbsp for the beans, 2 for the aromatics",
+      "g": "Seasoning",
+      "t": "# oil",
+      "buy": ["oil",60],
+      "when": {"v":"lop2"}
+    },
+    "v_salt": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Seasoning",
+      "t": "salt to taste",
+      "buy": ["salt",0.25],
+      "when": {"v":"lop2"}
+    }
+  },
+  "scaleNote": "Dunlop's dishes are meant to be shared with several others; as the only vegetable side, make double.",
+  "steps": [
+    {
+      "id": "g0",
+      "t": "Trim the beans and prepare the aromatics",
+      "a": 12,
+      "w": 0,
+      "x": "Trim {beans} and snap them in half. Snip {chilies} in half and shake out and discard the seeds. Slice {scallion}, {garlic} and {ginger}. If you use Tianjin preserved vegetable instead of yacai, rinse off the excess salt and squeeze it dry.",
+      "when": {"v":"egr"}
+    },
+    {
+      "id": "g1",
+      "t": "Bring salted water to a boil",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "x": "Bring a large pot of water to a boil with {watersalt}.",
+      "when": {"v":"egr"}
+    },
+    {
+      "id": "g2",
+      "t": "Blanch the beans",
+      "a": 1,
+      "w": 4,
+      "wl": "blanching",
+      "dep": ["g0","g1"],
+      "x": "Blanch the beans until just tender, then drain well.",
+      "when": {"v":"egr"}
+    },
+    {
+      "id": "g3",
+      "t": "Stir-fry",
+      "a": 5,
+      "w": 0,
+      "dep": ["g2"],
+      "last": 1,
+      "x": "Heat the wok over a high flame. Add {oil}, then the chilies and {sichpep}, and stir-fry just until the chilies begin to darken. Add the spring onion, ginger and garlic and stir-fry for a few moments more. Add {yacai} and stir a few times, then add the beans and stir-fry for 1 to 2 minutes, until coated in the oil and seasonings. Season with {salt}, drizzle with {sesoil} and serve.",
+      "when": {"v":"egr"}
+    },
+    {
+      "id": "p0",
+      "t": "Trim the beans",
+      "a": 6,
+      "w": 0,
+      "when": {"v":"lop1"},
+      "x": "Remove any strings from the edges of {p_beans}, trim off the tops and tails, and break them into 5 cm sections. Finely chop {p_yacai}."
+    },
+    {
+      "id": "p1",
+      "t": "Dry-fry the beans",
+      "a": 6,
+      "w": 0,
+      "dep": ["p0"],
+      "when": {"v":"lop1"},
+      "x": "Heat 2 tbsp of {p_oil} in a wok, add the beans and stir-fry over a medium flame for about 6 minutes, until tender with slightly puckered skins. Remove from the wok and set aside."
+    },
+    {
+      "id": "p2",
+      "t": "Fry the pork",
+      "a": 2,
+      "w": 0,
+      "dep": ["p1"],
+      "last": 1,
+      "when": {"v":"lop1"},
+      "x": "Heat the remaining oil in the wok over a high flame, add {p_pork} and stir-fry for 30 seconds or so, until cooked, splashing in {p_sherry} and {p_soy} as you go."
+    },
+    {
+      "id": "p3",
+      "t": "Add the yacai and the beans",
+      "a": 2,
+      "w": 0,
+      "dep": ["p2"],
+      "last": 1,
+      "when": {"v":"lop1"},
+      "x": "Add the yacai and stir-fry briefly until hot, then toss in the beans. Stir and toss, adding {p_salt}. Off the heat, stir in {p_sesoil} and serve."
+    },
+    {
+      "id": "v0",
+      "t": "Trim the beans and prepare the aromatics",
+      "a": 10,
+      "w": 0,
+      "when": {"v":"lop2"},
+      "x": "Remove any strings from the edges of {v_beans}, trim off the tops and tails, and break them into 5 cm sections. Cut {v_spring} at a steep angle into thin \"horse ear\" slices 4 cm long. Snip {v_chili} in half and slice {v_garlic} and {v_ginger}."
+    },
+    {
+      "id": "v1",
+      "t": "Dry-fry the beans",
+      "a": 6,
+      "w": 0,
+      "dep": ["v0"],
+      "when": {"v":"lop2"},
+      "x": "Heat 2 tbsp of {v_oil} in a wok over a low to medium flame. Add the beans and stir-fry over a medium flame for about 6 minutes, until cooked and tender with slightly puckered skins. Remove and set aside."
+    },
+    {
+      "id": "v2",
+      "t": "Stir-fry and serve",
+      "a": 3,
+      "w": 0,
+      "dep": ["v1"],
+      "last": 1,
+      "when": {"v":"lop2"},
+      "x": "Heat the remaining oil in the wok over a high flame. Add the chilies and {v_sichpep} and stir-fry very briefly until fragrant. Quickly add the garlic, ginger and spring onions and stir-fry until all are fragrant. Throw in the beans and toss everything together, adding {v_salt}. Serve."
+    }
+  ],
+  "notes": [
+    {"k":"tip","t":"Less heat","d":"Use fewer chilies, or leave out the chilies and the Sichuan pepper."},
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The blanching and stir-frying times are estimates: the source says \"until just tender\" and \"a minute or two\"."
+    }
+  ],
+  "history": null,
+  "svg": "green-beans.svg",
+  "opts": [
+    {
+      "id": "v",
+      "n": "Version",
+      "c": [
+        {
+          "id": "egr",
+          "n": "Every Grain of Rice",
+          "d": "Blanched, then tossed with chilies, Sichuan pepper and yacai: no frying."
+        },
+        {
+          "id": "lop1",
+          "n": "Land of Plenty, with pork",
+          "d": "The classic: dry-fried until puckered, with minced pork and yacai."
+        },
+        {
+          "id": "lop2",
+          "n": "Land of Plenty, vegetarian",
+          "d": "Dry-fried, then tossed with chilies, Sichuan pepper, garlic, ginger and spring onion; Dunlop finds it almost nicer than the classic."
+        }
+      ]
+    }
+  ],
+  "by": {
+    "v": {
+      "lop1": {
+        "source": {"t":"Dry-fried green beans 1","by":"Fuchsia Dunlop, Land of Plenty, pp. 289–290"},
+        "intro": "A classic Sichuan vegetable dish: green beans dry-fried over a medium heat until tender and a little wrinkled, then tossed with some minced pork and salty yacai.",
+        "facts": [["Base recipe","4 people with three other dishes"]],
+        "scaleNote": "",
+        "ahead": ["Trim the beans early; the frying goes last, just before serving."],
+        "equip": ["wok"],
+        "notes": [
+          {
+            "k": "tip",
+            "t": "Quicker or lighter",
+            "d": "To save time, deep-fry the beans at about 175 °C until tender and puckered. To use less oil, steam or boil them and continue from the seasoning step: less traditional, but good, especially without pork."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 6 minutes of dry-frying and the 30 seconds for the pork come from the book; the other step times are estimates."
+          }
+        ]
+      },
+      "lop2": {
+        "source": {
+          "t": "Dry-fried green beans 2 (vegetarian version)",
+          "by": "Fuchsia Dunlop, Land of Plenty, pp. 290–291"
+        },
+        "intro": "The vegetarian version, inspired by a small Chengdu restaurant near the Sichuan Conservatory of Music: the spices toasted until fragrant, the beans tender and juicy.",
+        "facts": [["Base recipe","4 people with three other dishes"]],
+        "scaleNote": "",
+        "ahead": ["Trim the beans and slice the aromatics early; the frying goes last, just before serving."],
+        "equip": ["wok"],
+        "notes": [
+          {
+            "k": "tip",
+            "t": "Quicker or lighter",
+            "d": "To save time, deep-fry the beans at about 175 °C until tender and puckered. To use less oil, steam or boil them and continue from the seasoning step: less traditional, but good, especially without pork."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 6 minutes of dry-frying come from the book; the other step times are estimates."
+          }
+        ]
+      }
+    }
+  }
+}

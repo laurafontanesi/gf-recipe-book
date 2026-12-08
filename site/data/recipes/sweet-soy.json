@@ -1,0 +1,87 @@
+{
+  "id": "sweet-soy",
+  "short": "Sweet aromatic soy",
+  "cat": "Sauces and condiments",
+  "cuisine": "Chinese",
+  "main": [],
+  "col": "#3E2418",
+  "title": "Sweet aromatic soy sauce",
+  "native": {"t":"复制酱油","r":"fùzhì jiàngyóu","m":"\"reworked soy sauce\": soy sauce simmered with sugar and spices"},
+  "status": ["new","To test"],
+  "base": 1,
+  "step": 1,
+  "yu": ["batch","batches"],
+  "source": {"t":"Land of Plenty (pantry chapter)","by":"Fuchsia Dunlop"},
+  "intro": "Dark soy sauce simmered with brown sugar and spices into a sweet, aromatic syrup: the key to Sichuan \"hot and garlicky\" dressings and to the sauce for Zhong dumplings.",
+  "facts": [["Makes","a small jar"],["Keeps","a long time, in a closed jar"]],
+  "ahead": [],
+  "equip": ["small pot","fine sieve","glass jar"],
+  "groups": ["Main"],
+  "I": {
+    "soy": {"q":80,"u":"ml","n":"Dark soy sauce","g":"Main","t":"# dark soy sauce","buy":["gfdarksoy",80]},
+    "water": {"q":160,"u":"ml","n":"Water","g":"Main","t":"# water"},
+    "sugar": {"q":6,"u":"tbsp","n":"Brown sugar","g":"Main","t":"# brown sugar","buy":["sugar",75]},
+    "cassia": {
+      "q": 0.33,
+      "u": "",
+      "n": "Cinnamon stick, or 1 piece of cassia bark",
+      "g": "Main",
+      "t": "a piece of cinnamon or cassia",
+      "buy": ["cinnamon",0.33]
+    },
+    "fennel": {"q":0.5,"u":"tsp","n":"Fennel seeds","g":"Main","t":"# fennel seeds","buy":["fennel",0.5]},
+    "anise": {"q":0.5,"u":"","n":"Star anise","g":"Main","t":"half a star anise","buy":["anise",0.5]},
+    "pepper": {"q":0.5,"u":"tsp","n":"Sichuan pepper","g":"Main","t":"# Sichuan pepper","buy":["sichpep",0.5]},
+    "ginger": {
+      "q": 10,
+      "u": "g",
+      "n": "Fresh ginger, unpeeled, crushed",
+      "note": "a small piece",
+      "g": "Main",
+      "t": "a small piece of ginger",
+      "buy": ["ginger",10]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "y0",
+      "t": "Bring to the boil",
+      "a": 5,
+      "w": 0,
+      "x": "Put {soy}, {water}, {sugar}, {cassia}, {fennel}, {anise}, {pepper} and {ginger} in a small pot and bring to the boil, stirring until the sugar dissolves."
+    },
+    {
+      "id": "y1",
+      "t": "Simmer",
+      "a": 1,
+      "w": 20,
+      "wl": "simmering on the lowest heat",
+      "dep": ["y0"],
+      "x": "Simmer on the lowest heat for about 20 minutes."
+    },
+    {
+      "id": "y2",
+      "t": "Strain and cool",
+      "a": 3,
+      "w": 30,
+      "wl": "cooling",
+      "dep": ["y1"],
+      "x": "Strain, let it cool, and keep it in a closed jar."
+    }
+  ],
+  "notes": [
+    {
+      "k": "tip",
+      "t": "Optional extras",
+      "d": "Fuchsia Dunlop adds a little licorice root or dried sand ginger (沙姜, shā jiāng) if you have them."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 20 minutes of simmering come from Fuchsia Dunlop; the other times are estimates."
+    }
+  ],
+  "history": [["1","7 Dec 2026","From the recipe card (Fuchsia Dunlop)","To test"]],
+  "svg": "sweet-soy.svg"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "juicy-tofu",
+  "short": "Juicy tofu",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Tofu","Pork"],
+  "col": "#B0533A",
+  "title": "Juicy tofu in a spicy sauce",
+  "native": {
+    "t": "包浆豆腐",
+    "r": "bāojiāng dòufu",
+    "m": "\"tofu enclosing milkiness\": the custardy Yunnan tofu that inspired this dish"
+  },
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Hot and sour, vegetarian mapo and in spicy sauce: Fuchsia Dunlop's tofu recipes",
+    "by": "Fuchsia Dunlop, The Guardian, 14 September 2026"
+  },
+  "intro": "Golden fried tofu, soft inside, in a spicy sauce of minced pork, chili bean paste and sambal oelek: Fuchsia Dunlop's home version of a Yunnan dish. Without the pork it is vegetarian.",
+  "facts": [["Base recipe","4 people, with rice and 2 or 3 other dishes"]],
+  "ahead": ["The tofu can be deep-fried a few hours ahead and chilled until you finish the dish."],
+  "equip": ["wok","deep-frying thermometer","kitchen paper"],
+  "groups": ["Tofu","Sauce"],
+  "I": {
+    "tofu": {"q":600,"u":"g","n":"Tender plain white tofu","g":"Tofu","t":"# tender tofu","buy":["tofu",600]},
+    "fryoil": {
+      "q": 500,
+      "u": "ml",
+      "n": "Neutral oil, for deep-frying",
+      "g": "Tofu",
+      "t": "# oil for deep-frying",
+      "buy": ["oil",500]
+    },
+    "oil": {"q":3,"u":"tbsp","n":"Neutral oil","g":"Sauce","t":"# oil","buy":["oil",45]},
+    "pork": {"q":100,"u":"g","n":"Minced pork","g":"Sauce","t":"# minced pork","buy":["pork",100],"opt":1},
+    "sherry": {"q":1,"u":"tbsp","n":"Dry sherry","g":"Sauce","t":"# dry sherry","buy":["sherry",15]},
+    "doubanjiang": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Sichuan chili bean paste (doubanjiang)",
+      "g": "Sauce",
+      "t": "# chili bean paste",
+      "buy": ["doubanjiang",2]
+    },
+    "onion": {
+      "q": 50,
+      "u": "g",
+      "n": "Red onion, finely chopped",
+      "note": "1 small",
+      "g": "Sauce",
+      "t": "# finely chopped red onion",
+      "buy": ["redonion",50]
+    },
+    "garlic": {
+      "q": 1.5,
+      "u": "tbsp",
+      "n": "Garlic, finely chopped",
+      "note": "about 5 cloves",
+      "g": "Sauce",
+      "t": "# finely chopped garlic",
+      "buy": ["garlic",5]
+    },
+    "ginger": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Fresh ginger, finely chopped",
+      "note": "about 10 g",
+      "g": "Sauce",
+      "t": "# finely chopped ginger",
+      "buy": ["ginger",10]
+    },
+    "chili": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Fresh red chili, finely chopped",
+      "g": "Sauce",
+      "t": "# finely chopped red chili",
+      "buy": ["freshchili",2]
+    },
+    "sambal": {"q":1,"u":"tbsp","n":"Sambal oelek","g":"Sauce","t":"# sambal oelek","buy":["sambal",1]},
+    "pepper": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Ground white pepper",
+      "note": "a few pinches, to taste",
+      "g": "Sauce",
+      "t": "# ground white pepper",
+      "buy": ["whitepepper",0.25]
+    },
+    "starch": {
+      "q": 1,
+      "u": "tsp",
+      "n": "Potato starch, mixed with 1 tbsp cold water",
+      "g": "Sauce",
+      "t": "# potato starch mixed with 1 tbsp cold water",
+      "buy": ["potatostarch",1]
+    },
+    "spring": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Spring onion greens, finely sliced",
+      "note": "from about 2 spring onions",
+      "g": "Sauce",
+      "t": "# sliced spring onion greens",
+      "buy": ["springonion",2]
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "j0",
+      "t": "Cut the tofu",
+      "a": 5,
+      "w": 0,
+      "x": "Cut {tofu} into even, 1 to 1½ cm thick bite-size pieces, then gently pat dry with kitchen paper."
+    },
+    {
+      "id": "j1",
+      "t": "Prepare the aromatics",
+      "a": 8,
+      "w": 0,
+      "x": "Finely chop {onion}, {garlic}, {ginger} and {chili}, finely slice {spring}, and mix {starch}."
+    },
+    {"id":"j2","t":"Heat the oil","a":1,"w":8,"wl":"heating","x":"Heat {fryoil} in the wok to 180 °C."},
+    {
+      "id": "j3",
+      "t": "Deep-fry the tofu",
+      "a": 15,
+      "w": 0,
+      "dep": ["j0","j2"],
+      "x": "Working in batches, fry the tofu for about 5 minutes, until golden brown, then drain on kitchen paper."
+    },
+    {
+      "id": "j4",
+      "t": "Fry the sauce base",
+      "a": 6,
+      "w": 0,
+      "dep": ["j1","j3"],
+      "last": 1,
+      "x": "Put {oil} in a seasoned wok over a high heat. Add {pork} and stir-fry, breaking up the meat; when it turns pale, add {sherry}. When the meat is a little golden, turn the heat down to medium, add {doubanjiang} and stir until the oil reddens. Add the onion and fry until it smells delicious, then do the same with the garlic, ginger and chili. Finally, stir in {sambal}."
+    },
+    {
+      "id": "j5",
+      "t": "Simmer and thicken",
+      "a": 4,
+      "w": 0,
+      "dep": ["j4"],
+      "last": 1,
+      "x": "Pour in 250 ml water and add {pepper} to taste. Drop in the fried tofu, nudge the pieces into the sauce, return to a boil and simmer for a minute or so. Stir the starch mixture and, in a couple of stages, add just enough to thicken the sauce to a lazy gravy. Stir in the spring onion greens and serve."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses Shaoxing wine, and Sichuan chili bean paste with sambal oelek instead of Yunnan fermented sauces. In Yunnan the dish is made with fresh tofu soaked in an alkaline solution, which turns custardy when fried."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The frying (about 5 minutes a batch) and simmering (a minute or so) come from the source; the other step times and the 500 ml of frying oil are estimates."
+    }
+  ],
+  "history": null,
+  "svg": "juicy-tofu.svg"
+}

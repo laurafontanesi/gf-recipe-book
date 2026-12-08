@@ -1,0 +1,33 @@
+[
+  {
+    "id": "nam-prik-pao",
+    "s": "Sauces and pastes",
+    "n": "Thai chili paste (nam prik pao)",
+    "native": {"t":"น้ำพริกเผา","r":"nam phrik phao"},
+    "what": "A sweet, smoky roasted chili jam in oil, with shallots, garlic, dried shrimp and tamarind.",
+    "how": "In tom yum soup, stir-fries and salad dressings, or as a spread (Hot Thai Kitchen).",
+    "keep": "At room temperature until opened, then in the fridge; use within 30 days (label).",
+    "gn": "varies",
+    "gtext": "Some versions add soy sauce, which may contain wheat.",
+    "brands": [
+      {
+        "n": "Cock Brand Chilli Paste with Soya Bean Oil \"Prik Pao\" (泰酱虾油椒膏), 454 g",
+        "gf": "listed",
+        "why": "The label lists sugar, shallots, garlic, refined soybean oil (14%), chili (5%), fish sauce (anchovy, salt, sugar), dried shrimp, shrimp powder, salt, flavour enhancer E621 and tamarind.",
+        "shops": [{"t":"Nihao Asiashop, Oerlikon","url":"https://share.google/SxKoxftfEd2PvnZnt"}]
+      }
+    ],
+    "note": "Contains fish sauce and dried shrimp, so it is not vegetarian.",
+    "c": []
+  },
+  {
+    "id": "sambal",
+    "s": "Sauces and pastes",
+    "n": "Sambal oelek",
+    "what": "An Indonesian paste of ground fresh red chilies.",
+    "gn": "varies",
+    "gtext": "Check the label for additives.",
+    "note": "A fine substitute for Sichuan pickled chili purée: good colour and the right heat (Dunlop, Land of Plenty).",
+    "c": ["sambal"]
+  }
+]

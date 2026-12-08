@@ -1,0 +1,28 @@
+{
+  "pantries": [
+    {"id":"chinese","n":"Chinese"},
+    {"id":"korean","n":"Korean"},
+    {"id":"seasian","n":"Southeast Asian","d":"Thai and Indonesian basics."},
+    {"id":"indian","n":"Indian"},
+    {
+      "id": "middleeast",
+      "n": "Middle Eastern",
+      "d": "Spices and grains for Middle Eastern cooking, for example Ottolenghi's recipes."
+    },
+    {"id":"basics","n":"Basics","d":"Used in every cuisine."}
+  ],
+  "make": "Make it at home",
+  "general": {
+    "free": {"t":"Naturally gluten-free","c":"ok"},
+    "contains": {"t":"Usually contains gluten","c":"no"},
+    "varies": {"t":"Depends on the brand","c":"check"}
+  },
+  "brand": {
+    "cert": {"t":"Labelled gluten-free","c":"ok"},
+    "listed": {"t":"No gluten listed (not certified)","c":"listed"},
+    "check": {"t":"Label not checked yet","c":"check"},
+    "pending": {"t":"Pending confirmation","c":"pending"},
+    "no": {"t":"Contains gluten","c":"no"}
+  },
+  "sections": ["Sauces and pastes","Soy sauce and vinegar","Wines and spirits","Spices and chilies","Other"]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "cheese-straws",
+  "short": "Cheese straws",
+  "cat": "Starters",
+  "main": [],
+  "col": "#B5653F",
+  "title": "Kimchi cheese straws",
+  "status": ["ok","Tested"],
+  "base": 1,
+  "step": 0.5,
+  "yu": ["large tray","large trays"],
+  "source": {
+    "t": "Cheese straw misfits",
+    "by": "Tom Hunt, The Guardian, 18 March 2026",
+    "url": "https://www.theguardian.com/food/2026/mar/18/how-to-turn-puff-pastry-offcuts-into-brilliant-cheesy-snack-recipe-zero-waste-cooking"
+  },
+  "intro": "Twisted strips of puff pastry with kimchi and melted cheddar, baked until puffed and deeply golden: a quick snack, and a good way to use pastry offcuts. Gluten-free puff pastry does not fold well, so the strips are only twisted a few times, not folded.",
+  "facts": [["Base recipe","1 large tray, from 1 sheet of puff pastry or the offcuts"]],
+  "ahead": ["Take the puff pastry out of the fridge as the packet says, so it does not crack when twisted."],
+  "equip": ["baking tray","baking paper","pastry brush"],
+  "groups": ["Straws","Topping"],
+  "I": {
+    "pastry": {
+      "q": 1,
+      "u": "",
+      "n": "Puff pastry",
+      "note": "1 rolled sheet, or offcuts of any size or shape",
+      "g": "Straws",
+      "t": "# sheet of puff pastry|# sheets of puff pastry",
+      "buy": ["gfpuff",1]
+    },
+    "kimchi": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Kimchi, finely chopped",
+      "note": "to taste",
+      "g": "Straws",
+      "t": "# kimchi",
+      "buy": ["kimchi",4]
+    },
+    "cheddar": {
+      "q": 60,
+      "u": "g",
+      "n": "Firm cheddar, grated",
+      "note": "1 to 3 tsp per strip",
+      "g": "Straws",
+      "t": "# grated cheddar",
+      "buy": ["cheddar",80]
+    },
+    "blue": {
+      "q": 15,
+      "u": "g",
+      "n": "Very firm, dry blue cheese, crumbled",
+      "note": "for about half the straws",
+      "g": "Straws",
+      "t": "# crumbled blue cheese",
+      "buy": ["bluecheese",15],
+      "opt": 1
+    },
+    "milk": {"q":1,"u":"tbsp","n":"Milk, or leftover egg wash","g":"Topping","t":"# milk","buy":["milk",15]},
+    "topcheese": {"q":20,"u":"g","n":"Grated cheddar, for the top","g":"Topping","t":"# grated cheddar"},
+    "sesame": {"q":1,"u":"tsp","n":"Sesame seeds","g":"Topping","t":"# sesame seeds","buy":["sesame",1],"opt":1},
+    "chili": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Sichuan chili flakes",
+      "note": "a pinch",
+      "g": "Topping",
+      "t": "# Sichuan chili flakes",
+      "buy": ["chiliflakes",0.5],
+      "opt": 1
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "c0",
+      "t": "Preheat the oven",
+      "a": 1,
+      "w": 15,
+      "wl": "oven heating",
+      "pre": 1,
+      "temp": 200,
+      "x": "Heat the oven to 220 °C (200 °C fan) and line a baking tray with baking paper."
+    },
+    {
+      "id": "c1",
+      "t": "Fill the pastry",
+      "a": 8,
+      "w": 0,
+      "x": "Cut {pastry} into strips about 2 cm wide, or lay out the offcuts in a single layer. Spread a thin layer of {kimchi} over them, then scatter {cheddar} on top, just enough to melt into the layers. Add {blue} to about half the strips."
+    },
+    {
+      "id": "c2",
+      "t": "Twist the straws",
+      "a": 5,
+      "w": 0,
+      "dep": ["c1"],
+      "x": "Do not fold the gluten-free pastry: turn each strip a few times into a rough, elongated twist, so the kimchi and cheese ripple through the layers."
+    },
+    {
+      "id": "c3",
+      "t": "Glaze and top",
+      "a": 3,
+      "w": 0,
+      "dep": ["c2"],
+      "x": "Arrange the straws in a single layer on the tray, brush lightly with {milk}, then scatter over {topcheese}, {sesame} and {chili}."
+    },
+    {
+      "id": "c4",
+      "t": "Bake",
+      "a": 1,
+      "w": 20,
+      "wl": "in the oven",
+      "ov": 1,
+      "rel": 1,
+      "dep": ["c0","c3"],
+      "x": "Bake for about 20 minutes, until puffed up and deep golden brown."
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Tom Hunt spreads kimchi or sauerkraut over half the offcuts, folds each piece in half and then twists it. He suggests Marmite as a milder option, but Marmite is made from yeast extract containing barley and wheat, so it is not gluten-free."
+    },
+    {"k":"tip","t":"Serving","d":"Best warm or on the same day; they keep in the fridge for up to 3 days."},
+    {
+      "k": "estimate",
+      "t": "Estimated amounts",
+      "d": "The source gives no amounts for a whole tray: the kimchi, cheese and milk amounts and the preparation times are estimates. The oven temperature and the 20 minutes come from the source."
+    }
+  ],
+  "history": [
+    [
+      "1",
+      "Before 7 Dec 2026",
+      "Made several times with gluten-free puff pastry, kimchi and firm cheddar, some straws with a little dry blue cheese; twisted, not folded",
+      "Great"
+    ]
+  ],
+  "svg": "cheese-straws.svg"
+}

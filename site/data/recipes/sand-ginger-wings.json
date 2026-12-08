@@ -1,0 +1,134 @@
+{
+  "id": "sand-ginger-wings",
+  "short": "Sand ginger wings",
+  "cat": "Main dishes",
+  "cuisine": "Chinese",
+  "main": ["Chicken"],
+  "col": "#A0602E",
+  "title": "Sand ginger seared chicken wings in oyster sauce",
+  "status": ["ok","Tested"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {
+    "t": "Sand Ginger Seared Chicken Wings in Oyster Sauce",
+    "by": "Souped Up Recipes",
+    "url": "https://curatedkitchenware.com/blogs/soupeduprecipes/sand-ginger-seared-chicken-wings-in-oyster-sauce"
+  },
+  "intro": "Chicken wings marinated with sand ginger (沙姜, shājiāng), a ginger relative that is not hot but has a peppery, citrusy, slightly camphor-like aroma, then seared in a wok until well browned and finished with oyster sauce and spring onion.",
+  "facts": [["Base recipe","500 g chicken wings, about 4 people with rice and another dish"]],
+  "ahead": ["The wings can marinate in the fridge for longer than 30 minutes."],
+  "equip": ["wok","bowl"],
+  "groups": ["Marinade","To cook"],
+  "I": {
+    "wings": {"q":500,"u":"g","n":"Chicken wings","g":"Marinade","t":"# chicken wings","buy":["chickenwings",500]},
+    "pepper": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Ground black pepper",
+      "note": "or white",
+      "g": "Marinade",
+      "t": "# ground pepper",
+      "buy": ["blackpepper",0.5]
+    },
+    "salt": {"q":0.25,"u":"tsp","n":"Salt","g":"Marinade","t":"# salt","buy":["salt",0.25]},
+    "soy": {"q":1,"u":"tbsp","n":"Light soy sauce","g":"Marinade","t":"# soy sauce","buy":["gfsoy",1]},
+    "sand": {
+      "q": 37,
+      "u": "g",
+      "n": "Fresh sand ginger, smashed and roughly diced",
+      "note": "30 to 45 g (5 to 7 cm), or 1 tsp sand ginger powder",
+      "g": "Marinade",
+      "t": "# sand ginger",
+      "buy": ["sandginger",37]
+    },
+    "garlic": {
+      "q": 5,
+      "u": "",
+      "n": "Garlic cloves, smashed and roughly diced",
+      "g": "Marinade",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",5]
+    },
+    "spring": {
+      "q": 5,
+      "u": "",
+      "n": "Spring onions, roughly diced, whites and greens apart",
+      "g": "Marinade",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",5]
+    },
+    "moil": {"q":1,"u":"tbsp","n":"Neutral oil, for the marinade","g":"Marinade","t":"# oil","buy":["oil",15]},
+    "shallots": {"q":5,"u":"","n":"Shallots, halved","g":"To cook","t":"# shallot|# shallots","buy":["shallots",5]},
+    "soil": {
+      "q": 2.5,
+      "u": "tbsp",
+      "n": "Neutral oil, to sear",
+      "note": "2 to 3 tbsp",
+      "g": "To cook",
+      "t": "# oil",
+      "buy": ["oil",38]
+    },
+    "oyster": {"q":2.5,"u":"tbsp","n":"Oyster sauce","g":"To cook","t":"# oyster sauce","buy":["oyster",2.5]},
+    "wine": {"q":1,"u":"tbsp","n":"Dry sherry","g":"To cook","t":"# dry sherry","buy":["sherry",15]}
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "w0",
+      "t": "Marinate the wings",
+      "a": 8,
+      "w": 30,
+      "wl": "marinating",
+      "x": "Pat {wings} dry and put them in a bowl with {salt}, {pepper}, {soy}, {sand}, {garlic}, the whites of {spring} and {moil}. Mix well and massage the wings for about 5 minutes, then cover and marinate in the fridge for at least 30 minutes."
+    },
+    {
+      "id": "w1",
+      "t": "Sear the first side",
+      "a": 3,
+      "w": 8,
+      "wl": "searing",
+      "dep": ["w0"],
+      "last": 1,
+      "x": "Heat the wok over a high heat until it just begins to smoke, add {soil} and swirl it around. Lift the wings out of the marinade, leaving the aromatics in the bowl, and lay them in a single layer. Sear over a medium or medium-low heat, undisturbed, until golden brown, turning the wok for even browning."
+    },
+    {
+      "id": "w2",
+      "t": "Sear the second side",
+      "a": 3,
+      "w": 8,
+      "wl": "searing",
+      "dep": ["w1"],
+      "last": 1,
+      "x": "Turn the wings, add the aromatics from the marinade and {shallots}, and cook while the other side browns, turning the wok as needed."
+    },
+    {
+      "id": "w3",
+      "t": "Sauce and serve",
+      "a": 2,
+      "w": 0,
+      "dep": ["w2"],
+      "last": 1,
+      "x": "When both sides are well browned, spoon off the excess oil (2 to 3 tbsp). Add {oyster} and {wine}, mix well, toss in the spring onion greens and serve."
+    }
+  ],
+  "notes": [
+    {
+      "k": "warning",
+      "t": "Oyster sauce and gluten",
+      "d": "Most oyster sauces are thickened with wheat: use one labelled gluten-free."
+    },
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Souped Up Recipes uses ordinary soy sauce, oyster sauce and Chinese cooking wine. Its ingredient list says black pepper and its method white pepper."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 5 minutes of massaging and the 30 minutes of marinating come from the source; the searing times are estimates."
+    }
+  ],
+  "history": [["1","before Dec 2026","As in the recipe","Great"]],
+  "svg": "sand-ginger-wings.svg"
+}
