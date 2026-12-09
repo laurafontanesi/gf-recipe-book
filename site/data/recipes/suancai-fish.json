@@ -1,0 +1,390 @@
+{
+  "id": "suancai-fish",
+  "short": "Fish and pickled greens soup",
+  "cat": "Soups",
+  "also": ["Main dishes"],
+  "cuisine": "Chinese",
+  "main": ["Fish and seafood"],
+  "col": "#A8923E",
+  "title": "Fish soup with pickled mustard greens",
+  "native": {"t":"酸菜鱼","r":"suāncài yú","m":"\"pickled-greens fish\""},
+  "status": ["new","To test"],
+  "base": 4,
+  "step": 1,
+  "yu": ["person","people"],
+  "source": {"t":"Fish soup with pickled greens","by":"Fuchsia Dunlop, Land of Plenty, pp. 262–264"},
+  "intro": "A Sichuan soup said to have been created in Chongqing in the 1980s: fish slices poached in a broth made sour and salty by pickled mustard greens, with ginger, garlic and pickled chilies. Here the head, tail and bones of the fish boil in the stock for a fuller broth.",
+  "facts": [["Base recipe","4 people as a starter, or 6 to 8 as the soup at the end of a Sichuan meal"]],
+  "ahead": [],
+  "equip": ["cleaver or sharp knife","wok","saucepan for the stock","deep serving bowl"],
+  "groups": ["Fish and marinade","Soup","Hot oil"],
+  "opts": [
+    {
+      "id": "v",
+      "n": "Version",
+      "c": [
+        {"id":"lop","n":"Land of Plenty","d":"A whole fish, filleted at home: its head and bones boil in the stock, and the slices are coated just before they go in."},
+        {"id":"yi","n":"Yi's Sichuan Kitchen","d":"Ready-made fillets marinated with starch and egg white, rinsed pickled greens, and spring onion and red chili on top."}
+      ]
+    },
+    {
+      "id": "oil",
+      "n": "Hot oil on top?",
+      "c": [
+        {"id":"no","n":"Without"},
+        {"id":"yes","n":"With hot oil and chilies","d":"Dried chilies and Sichuan pepper with smoking-hot oil, poured over the soup just before serving: much hotter."}
+      ]
+    }
+  ],
+  "I": {
+    "fish": {
+      "q": 800,
+      "u": "g",
+      "n": "Whole carp or sea bass, cleaned",
+      "note": "1 fish, head and tail on",
+      "g": "Fish and marinade",
+      "t": "# whole fish",
+      "buy": ["wholefish",800],
+      "by": {
+        "v": {"yi":{"q":900,"n":"White fish fillets (tilapia, sea bass or pangasius)","note":"","t":"# white fish fillets","buy":["fishfillet",900]}}
+      }
+    },
+    "msalt": {"q":0.5,"u":"tsp","n":"Salt","g":"Fish and marinade","t":"# salt","buy":["salt",0.5]},
+    "wine": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Medium-dry sherry",
+      "g": "Fish and marinade",
+      "t": "# medium-dry sherry",
+      "buy": ["sherry",10],
+      "by": {"v":{"yi":{"q":2,"u":"tbsp","n":"Dry sherry","t":"# dry sherry","buy":["sherry",30]}}}
+    },
+    "starch": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Cornstarch (Maizena)",
+      "g": "Fish and marinade",
+      "t": "# cornstarch",
+      "buy": ["cornstarch",8],
+      "by": {"v":{"yi":{"q":2,"n":"Potato starch","t":"# potato starch","buy":["potatostarch",6]}}}
+    },
+    "egg": {
+      "q": 1,
+      "u": "tbsp",
+      "n": "Egg white",
+      "note": "about half an egg white",
+      "g": "Fish and marinade",
+      "t": "# egg white",
+      "buy": ["eggs",0.5],
+      "by": {"v":{"yi":{"q":2,"u":"","n":"Egg whites","note":"","t":"# egg white|# egg whites","buy":["eggs",2]}}}
+    },
+    "oil": {
+      "q": 2,
+      "u": "tbsp",
+      "n": "Neutral oil",
+      "g": "Soup",
+      "t": "# oil",
+      "buy": ["oil",30],
+      "by": {"v":{"yi":{"q":4,"buy":["oil",60]}}}
+    },
+    "ginger": {"q":20,"u":"g","n":"Fresh ginger","note":"a 5 cm piece","g":"Soup","t":"# fresh ginger","buy":["ginger",20]},
+    "garlic": {
+      "q": 2,
+      "u": "",
+      "n": "Garlic cloves",
+      "g": "Soup",
+      "t": "# garlic clove|# garlic cloves",
+      "buy": ["garlic",2],
+      "by": {"v":{"yi":{"q":4,"buy":["garlic",4]}}}
+    },
+    "greens": {
+      "q": 75,
+      "u": "g",
+      "n": "Pickled mustard greens (suancai)",
+      "note": "1 small pack",
+      "g": "Soup",
+      "t": "# pickled mustard greens",
+      "buy": ["suancai",75]
+    },
+    "pchili": {
+      "q": 2,
+      "u": "",
+      "n": "Sichuan pickled chilies",
+      "g": "Soup",
+      "t": "# Sichuan pickled chili|# Sichuan pickled chilies",
+      "buy": ["pickledchili",2],
+      "by": {"v":{"yi":{"q":4,"u":"tbsp","t":"# Sichuan pickled chilies","buy":["pickledchili",4]}}}
+    },
+    "stock": {"q":1400,"u":"ml","n":"Chicken stock","g":"Soup","t":"# chicken stock","buy":["chickenstock",1400]},
+    "salt": {
+      "q": 0.5,
+      "u": "tsp",
+      "n": "Salt",
+      "note": "to taste",
+      "g": "Soup",
+      "t": "salt",
+      "buy": ["salt",0.5],
+      "by": {"v":{"yi":{"q":1,"u":"tbsp","note":"or to taste","t":"# salt","buy":["salt",3]}}}
+    },
+    "wpepper": {
+      "q": 0.25,
+      "u": "tsp",
+      "n": "Ground white pepper",
+      "note": "to taste",
+      "g": "Soup",
+      "t": "white pepper",
+      "buy": ["whitepepper",0.25],
+      "by": {"v":{"yi":{"q":0.5,"note":"","t":"# ground white pepper","buy":["whitepepper",0.5]}}}
+    },
+    "spring": {
+      "q": 1,
+      "u": "",
+      "n": "Spring onion, green part only",
+      "g": "Soup",
+      "t": "# spring onion|# spring onions",
+      "buy": ["springonion",1],
+      "by": {"v":{"yi":{"q":4,"n":"Spring onions","buy":["springonion",4]}}}
+    },
+    "freshchili": {
+      "q": 2,
+      "u": "",
+      "n": "Fresh red chilies",
+      "g": "Soup",
+      "t": "# fresh red chili|# fresh red chilies",
+      "buy": ["freshchili",2],
+      "when": {"v":"yi"}
+    },
+    "hchili": {
+      "q": 9,
+      "u": "",
+      "n": "Dried chilies",
+      "note": "8 to 10",
+      "g": "Hot oil",
+      "t": "# dried chili|# dried chilies",
+      "buy": ["chili",4.5],
+      "when": {"oil":"yes"},
+      "by": {"v":{"yi":{"q":8,"u":"g","note":"about 4 tbsp once cut","t":"# dried chilies","buy":["chili",8]}}}
+    },
+    "hpepper": {
+      "q": 2,
+      "u": "tsp",
+      "n": "Whole Sichuan pepper",
+      "g": "Hot oil",
+      "t": "# whole Sichuan pepper",
+      "buy": ["sichpep",2],
+      "when": {"oil":"yes"},
+      "by": {"v":{"yi":{"q":1,"u":"tbsp","n":"Green Sichuan pepper","t":"# green Sichuan pepper","buy":["sichpep",3]}}}
+    },
+    "hfry": {
+      "q": 3,
+      "u": "tbsp",
+      "n": "Neutral oil, to fry the spices",
+      "g": "Hot oil",
+      "t": "# oil",
+      "buy": ["oil",45],
+      "when": {"v":"lop","oil":"yes"}
+    },
+    "hoil": {
+      "q": 4,
+      "u": "tbsp",
+      "n": "Neutral oil, to pour over",
+      "note": "3 to 4 tbsp",
+      "g": "Hot oil",
+      "t": "# oil",
+      "buy": ["oil",60],
+      "when": {"oil":"yes"},
+      "by": {"v":{"yi":{"q":90,"u":"ml","note":"","buy":["oil",90]}}}
+    }
+  },
+  "scaleNote": "",
+  "steps": [
+    {
+      "id": "f1",
+      "t": "Fillet, slice and marinate the fish",
+      "a": 15,
+      "w": 10,
+      "wl": "marinating",
+      "x": "With a cleaver or sharp knife, cut the flesh away from each side of {fish} to make 2 fillets. Starting at the tail end, cut the fillets at an angle into slices about 7 mm thick, each with a piece of skin. Put the slices in a bowl, sprinkle with {msalt} and {wine}, and leave to marinate while you prepare the rest.",
+      "by": {
+        "v": {
+          "yi": {
+            "t": "Slice and marinate the fish",
+            "a": 10,
+            "x": "Starting at the tail end of {fish}, cut them at an angle into slices about 7 mm thick. Put the slices in a bowl, add {msalt}, {wine}, {starch} and {egg}, and mix well. Leave to marinate while you prepare the rest."
+          }
+        }
+      }
+    },
+    {
+      "id": "f2",
+      "t": "Chop the head and bones",
+      "a": 3,
+      "w": 0,
+      "dep": ["f1"],
+      "when": {"v":"lop"},
+      "x": "Pierce the fish head with a whack of the cleaver to release its juices. Chop the tail off the backbone, then cut the backbone into a few chunks. Set aside."
+    },
+    {
+      "id": "f3",
+      "t": "Cut the aromatics and pickles",
+      "a": 8,
+      "w": 0,
+      "x": "Peel and slice {ginger}, and slice {garlic}. Cut {greens} at an angle into slices to match the fish, and slice {pchili} at an angle. Finely slice {spring}.",
+      "by": {
+        "v": {
+          "yi": {
+            "a": 10,
+            "x": "Slice {greens}, rinse them in water to remove excess salt, then drain and squeeze them dry. Slice {pchili} at an angle and keep them with the greens. Slice {ginger} and {garlic}. Smack the white parts of {spring} with the flat of a knife and cut them into 2.5 cm pieces; finely chop the green parts separately. Slice {freshchili} at an angle."
+          }
+        }
+      }
+    },
+    {
+      "id": "f4",
+      "t": "Fry and chop the spices",
+      "a": 6,
+      "w": 10,
+      "wl": "cooling",
+      "when": {"oil":"yes"},
+      "x": "Wearing rubber gloves, snip {hchili} in half and shake out as many seeds as possible. Heat {hfry} in a wok over a medium flame until hot but not yet smoking. Add the chilies and {hpepper} and stir-fry until fragrant and the chilies are just beginning to brown, taking care not to burn them. Lift the spices out at once with a slotted spoon, leave them to cool, then chop them finely.",
+      "by": {
+        "v": {
+          "yi": {
+            "t": "Cut the dried chilies",
+            "a": 3,
+            "w": 0,
+            "wl": "",
+            "x": "Cut {hchili} into pieces with scissors and shake out the seeds, keeping only the skins. Put them in a heatproof bowl with {hpepper}."
+          }
+        }
+      }
+    },
+    {
+      "id": "f5",
+      "t": "Heat the stock",
+      "a": 1,
+      "w": 10,
+      "wl": "heating",
+      "when": {"v":"lop"},
+      "last": 1,
+      "x": "Bring {stock} to a boil in a saucepan."
+    },
+    {
+      "id": "f6",
+      "t": "Make the soup",
+      "a": 3,
+      "w": 8,
+      "wl": "boiling",
+      "dep": ["f2","f3","f4","f5"],
+      "last": 1,
+      "x": "Heat {oil} in a wok over a high flame. Add the ginger, garlic and pickled chilies and stir-fry for 10 to 20 seconds, until fragrant. Add the pickled greens and stir-fry for about 30 seconds more. Pour in the hot stock, bring back to a vigorous boil and add the fish head, tail and bones. Boil fast for 5 to 10 minutes.",
+      "by": {
+        "v": {
+          "yi": {
+            "a": 5,
+            "wl": "heating",
+            "dep": ["f3"],
+            "x": "Heat {oil} in a wok over a medium flame and fry the ginger, garlic and spring onion whites until slightly brown. Add the pickled greens and chilies and stir-fry until fragrant. Pour in {stock}, season with {salt} and {wpepper}, and bring to a boil."
+          }
+        }
+      }
+    },
+    {
+      "id": "f7",
+      "t": "Coat the fish",
+      "a": 1,
+      "w": 0,
+      "dep": ["f1"],
+      "when": {"v":"lop"},
+      "last": 1,
+      "x": "When the soup is nearly ready, add {starch} and {egg} to the fish slices and stir in one direction to coat them."
+    },
+    {
+      "id": "f8",
+      "t": "Poach the fish",
+      "a": 3,
+      "w": 2,
+      "wl": "poaching",
+      "dep": ["f6","f7"],
+      "last": 1,
+      "x": "Remove the fish head, tail and bones if you wish; a Sichuan home cook would often leave them in. Turn the heat down to a simmer, season with {salt} and {wpepper}, and drop in the fish slices one by one so they do not stick together. As soon as they are just cooked, pour the soup into a deep serving bowl.",
+      "by": {
+        "v": {
+          "yi": {
+            "dep": ["f1","f6"],
+            "x": "Turn the heat down to medium-low and lay the fish slices on the soup one by one so they do not clump together, stirring gently. The fish is ready 1 to 2 minutes after the soup returns to the boil; do not overcook it, or the slices break. Lift the fish and pickles into a deep serving bowl with a large spoon, then pour over the rest of the soup."
+          }
+        }
+      }
+    },
+    {
+      "id": "f9",
+      "t": "Pour over the hot oil",
+      "a": 2,
+      "w": 0,
+      "dep": ["f4","f8"],
+      "when": {"oil":"yes"},
+      "last": 1,
+      "x": "Rinse and dry the wok, then heat {hoil} until smoking. Sprinkle the chopped chilies and Sichuan pepper over the soup and drizzle the hot oil over them: it sizzles dramatically.",
+      "by": {
+        "v": {
+          "yi": {
+            "x": "Heat {hoil} until very hot and pour it over the chilies and Sichuan pepper in the bowl. As soon as the sizzling stops, pour the oil and spices over the soup."
+          }
+        }
+      }
+    },
+    {
+      "id": "f10",
+      "t": "Garnish and serve",
+      "a": 1,
+      "w": 0,
+      "dep": ["f9"],
+      "last": 1,
+      "x": "Scatter the sliced spring onion over the soup and serve.",
+      "by": {
+        "v": {
+          "yi": {
+            "x": "Scatter the chopped spring onion greens and the sliced red chilies over the soup and serve."
+          }
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "k": "original",
+      "t": "The original recipe",
+      "d": "Fuchsia Dunlop uses Shaoxing wine or medium-dry sherry, everyday stock or chicken stock, and peanut oil. In place of 2 Sichuan pickled chilies, she allows 5 small Thai pickled chilies, left whole."
+    },
+    {
+      "k": "estimate",
+      "t": "Estimated times",
+      "d": "The 10 to 20 seconds, the 30 seconds and the 5 to 10 minutes for the soup come from the book. The other step times, the salt in the marinade and the weights of the ginger (a 2-inch piece) and of the pickled greens (half a cup) are estimates."
+    }
+  ],
+  "by": {
+    "v": {
+      "yi": {
+        "source": {"t":"Sichuan Fish Soup with Pickled Mustard Greens – Suan Cai Yu","by":"Yi's Sichuan Kitchen","url":"https://sichuankitchenrecipes.com/2022/10/26/sichuan-fish-soup-with-pickled-mustard-greens-suan-cai-yu/"},
+        "intro": "A Sichuan soup said to have been created in Chongqing in the 1980s: fish slices poached in a broth made sour and salty by pickled mustard greens, with ginger, garlic and pickled chilies. This quick version starts from ready-made fillets. The amounts are doubled for 4 people, except the pickled greens, which stay at one small pack of 75 g.",
+        "facts": [["Base recipe","4 people"]],
+        "equip": ["sharp knife","wok","heatproof bowl","deep serving bowl"],
+        "notes": [
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Yi's Sichuan Kitchen uses Shaoxing wine and any stock, or boiling water, and pours the hot oil over 2 bunches of fresh green Sichuan pepper, sold frozen in Chinese shops; dried green Sichuan pepper is the substitute it suggests."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 1 to 2 minutes for the fish come from the recipe. The other step times, the weight of the ginger and the amount of dried green Sichuan pepper are estimates."
+          }
+        ]
+      }
+    }
+  },
+  "history": null,
+  "svg": "suancai-fish.svg"
+}

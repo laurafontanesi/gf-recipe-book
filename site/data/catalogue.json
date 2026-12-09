@@ -185,10 +185,10 @@
       "has": ["meat"]
     },
     "beanthread": {"n":"Bean thread noodles (mung bean)","s":"Pantry and baking","u":"g","gluten":"check"},
-    "suancai": {"n":"Pickled mustard greens (suancai)","s":"Pantry and baking","u":"g"},
+    "suancai": {"n":"Pickled mustard greens (suancai)","s":"Pantry and baking","u":"g","gluten":"check"},
     "friedtofu": {"n":"Deep-fried tofu","s":"Dairy, eggs and plant milks","u":"g","has":["soy"],"gluten":"check"},
     "bacon": {"n":"Lean bacon","s":"Meat, fish and vegan alternatives","u":"g","has":["meat"],"gluten":"check"},
-    "pickledchili": {"n":"Sichuan pickled chilies","s":"Pantry and baking","u":"tbsp"},
+    "pickledchili": {"n":"Sichuan pickled chilies","s":"Pantry and baking","u":"tbsp","gluten":"check"},
     "aubergine": {"n":"Aubergines","s":"Fresh produce","u":"g"},
     "vegstock": {"n":"Vegetable stock","s":"Pantry and baking","u":"ml","gluten":"check"},
     "blackpepper": {"n":"Ground black pepper","s":"Pantry and baking","u":"tsp"},
@@ -223,6 +223,7 @@
       "s": "Meat, fish and vegan alternatives",
       "u": "g",
       "has": ["fish"]
-    }
+    },
+    "fishfillet": {"n":"White fish fillets (tilapia, sea bass or pangasius)","s":"Meat, fish and vegan alternatives","u":"g","has":["fish"]}
   }
 }
