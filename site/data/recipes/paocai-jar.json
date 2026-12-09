@@ -22,8 +22,8 @@
       "c": [
         {
           "id": "seal",
-          "n": "Jar with a water seal",
-          "d": "A Sichuan pickle jar (泡菜坛子, pàocài tánzi) or a German fermenting crock (Gärtopf): the water in the moat lets gas out and keeps air away.",
+          "n": "Jar with a water seal or a vent lid",
+          "d": "A Sichuan pickle jar (泡菜坛子, pàocài tánzi), a German fermenting crock (Gärtopf) or a glass fermenting jar with a one-way vent lid: gas gets out and air stays away.",
           "svg": "paocai-jar-seal.svg"
         },
         {
@@ -119,7 +119,7 @@
     "Use only clean, dry, oil-free tools and containers, since oil and dirt spoil the brine."
   ],
   "equip": [
-    "Sichuan pickle jar or Gärtopf with a water seal, about 1.5 litres",
+    "Sichuan pickle jar or Gärtopf with a water seal, or a glass fermenting jar with a vent lid and a weight, about 1.5 litres",
     "large pot with a lid",
     "clean trays or towels for drying",
     "clean chopsticks"
@@ -232,7 +232,7 @@
       "q": 50,
       "u": "g",
       "n": "Long beans",
-      "note": "optional; from an Asian shop",
+      "note": "optional; from an Asian shop; never eat them raw",
       "g": "Vegetables (first batch)",
       "t": "# long beans",
       "buy": ["longbeans",50],
@@ -327,7 +327,7 @@
       "a": 10,
       "w": 0,
       "dep": ["j0","j1","j2"],
-      "x": "Pack the vegetables into the dry jar, the cabbage first and the smaller pieces in the gaps, with larger pieces on top under the shoulders. Fish the star anise, cinnamon and bay leaves out of the brine (the Sichuan pepper can stay) and pour the brine in up to the bottom of the neck. Add {liquor}. Put the lid on and fill the moat around it with water. Keep any leftover brine in the fridge.",
+      "x": "Pack the vegetables into the dry jar, the cabbage first and the smaller pieces in the gaps, with larger pieces on top under the shoulders, or under the weight if the jar has one. Fish the star anise, cinnamon and bay leaves out of the brine (the Sichuan pepper can stay) and pour the brine in up to the bottom of the neck. Add {liquor}. Put the lid on; with a water seal, fill the moat around it with water. Keep any leftover brine in the fridge.",
       "by": {
         "jar": {
           "plain": {
@@ -346,7 +346,7 @@
       "w": 7200,
       "wl": "fermenting in a dark place",
       "dep": ["j3"],
-      "x": "Leave the jar in a dark place, ideally at about 20 °C, and top up the moat with water every few days. Check that the vegetables stay at least 2.5 cm under the brine. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather.",
+      "x": "Leave the jar in a dark place, ideally at about 20 °C; with a water seal, top up the moat every few days. Check that the vegetables stay at least 2.5 cm under the brine. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather.",
       "by": {
         "jar": {
           "plain": {
@@ -367,7 +367,7 @@
       "a": 5,
       "w": 0,
       "dep": ["j4"],
-      "x": "Take the pickles out with clean, dry chopsticks, never with anything oily. Eat them as they are, with a little white sugar and chili oil, or cook with them. Keep what you take out in the fridge with a little brine.",
+      "x": "Take the pickles out with clean, dry chopsticks, never with anything oily. Eat them as they are, with a little white sugar and chili oil, or cook with them; long beans only cooked (see the warning). Keep what you take out in the fridge with a little brine.",
       "by": {
         "jar": {
           "dunlop": {
@@ -378,6 +378,11 @@
     }
   ],
   "notes": [
+    {
+      "k": "warning",
+      "t": "Cook the long beans",
+      "d": "Raw beans, long beans included, contain lectins that cause vomiting and diarrhoea, and only thorough heat destroys them; there is no evidence that fermenting in a cool brine does. Never eat the pickled long beans straight from the jar: simmer or braise them, covered with a little water, for at least 10 minutes, and 20 to be sure. In a 2019 test in Hangzhou, green beans boiled for 10 minutes still held some lectin, and none after 20. The Hong Kong Centre for Food Safety lists long beans among the beans that have caused this poisoning."
+    },
     {
       "k": "original",
       "t": "The family pickle jar",

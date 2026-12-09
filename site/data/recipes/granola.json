@@ -77,10 +77,10 @@
     }
   ],
   "by": {
-    "apr": {"baked":{"facts":[["Base recipe","one large tray (about 12 servings)"],["Oven","150 °C (140 °C fan)"]]}}
+    "apr": {"baked":{"facts":[["Base recipe","one large tray (about 12 servings)"],["Oven","150 °C (140 °C fan)"],["Keeps","up to 3 weeks in an airtight jar"]]}}
   },
   "intro": "A crunchy, clustered granola with nuts, linseeds, dried fruit and dark chocolate swirled through it.",
-  "facts": [["Base recipe","one large tray (about 12 servings)"],["Oven","160 °C (150 °C fan)"]],
+  "facts": [["Base recipe","one large tray (about 12 servings)"],["Oven","160 °C (150 °C fan)"],["Keeps","up to 3 weeks in an airtight jar"]],
   "ahead": ["The nuts, linseeds and dried fruit can be prepared a day ahead and kept in jars."],
   "equip": ["large tray","baking paper","small pan","blender","mortar (optional)"],
   "groups": ["Dry","Syrup","Binder","Near the end"],
@@ -347,10 +347,10 @@
       "a": 5,
       "w": 0,
       "dep": ["g9","g10"],
-      "x": "Break the granola into chunks, mix in the dried fruit and store in an airtight jar for up to 3 weeks.",
+      "x": "Break the granola into chunks, mix in the dried fruit and store in an airtight jar.",
       "by": {
         "apr": {
-          "baked": {"dep":["g10"],"x":"Break the granola into chunks and store in an airtight jar for up to 3 weeks."}
+          "baked": {"dep":["g10"],"x":"Break the granola into chunks and store in an airtight jar."}
         }
       }
     }

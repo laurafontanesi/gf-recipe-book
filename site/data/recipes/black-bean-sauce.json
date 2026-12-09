@@ -14,66 +14,66 @@
   "status": ["new","To test"],
   "base": 1,
   "step": 1,
-  "yu": ["jar (13 cl)","jars (13 cl each)"],
+  "yu": ["batch (230 ml)","batches (230 ml each)"],
   "source": {
     "t": "Black Bean Sauce, Homemade Spicy Version",
     "by": "China Sichuan Food",
     "url": "https://www.chinasichuanfood.com/black-bean-sauce-homemade-spicy-version/"
   },
   "intro": "Garlicky fermented black beans in chili oil, with peanuts and sesame: a homemade version of Lao Gan Ma's black beans in chili oil. Eat it with rice or noodles, or add a spoonful to the poached beef broth.",
-  "facts": [["Makes","about 13 cl (1 small jar)"],["Keeps","4 days in the fridge; freeze the rest"]],
+  "facts": [["Makes","about 230 ml (1 ice-cube tray)"],["Keeps","4 days in the fridge; frozen cubes best within 3 months (an estimate)"]],
   "ahead": ["Let it rest 1 to 2 days in the fridge before eating, so the flavours blend."],
-  "equip": ["wok or frying pan","small jar of 13 cl"],
+  "equip": ["wok or frying pan","small jar","silicone ice-cube tray with a lid, 24 cubes of about 10 ml"],
   "groups": ["Main","Seasoning"],
   "I": {
     "beans": {
-      "q": 50,
+      "q": 85,
       "u": "g",
       "n": "Fermented black beans (douchi)",
       "note": "",
       "g": "Main",
       "t": "# fermented black beans",
-      "buy": ["blackbeans",50]
+      "buy": ["blackbeans",85]
     },
     "garlic": {
-      "q": 25,
+      "q": 40,
       "u": "g",
       "n": "Garlic, finely chopped",
-      "note": "about 5 cloves",
+      "note": "about 8 cloves",
       "g": "Main",
-      "t": "# finely chopped garlic",
-      "buy": ["garlic",5]
+      "t": "# garlic",
+      "buy": ["garlic",8]
     },
-    "oil": {"q":80,"u":"ml","n":"Neutral oil","g":"Main","t":"# oil","buy":["oil",80]},
-    "peanuts": {"q":2,"u":"tsp","n":"Roasted peanuts","g":"Seasoning","t":"# roasted peanuts","buy":["peanuts",7]},
+    "oil": {"q":140,"u":"ml","n":"Neutral oil","g":"Main","t":"# oil","buy":["oil",140]},
+    "peanuts": {"q":1,"u":"tbsp","n":"Roasted peanuts","g":"Seasoning","t":"# roasted peanuts","buy":["peanuts",12]},
     "sesame": {
-      "q": 1,
+      "q": 2,
       "u": "tsp",
       "n": "Toasted sesame seeds",
       "g": "Seasoning",
       "t": "# toasted sesame seeds",
-      "buy": ["sesame",1]
+      "buy": ["sesame",2]
     },
     "chili": {
-      "q": 1,
+      "q": 2,
       "u": "tsp",
       "n": "Sichuan chili flakes",
       "g": "Seasoning",
       "t": "# Sichuan chili flakes",
-      "buy": ["chiliflakes",2],
+      "buy": ["chiliflakes",4],
       "note": "facing-heaven"
     },
     "fivespice": {
-      "q": 0.25,
+      "q": 0.5,
       "u": "tsp",
       "n": "Five-spice powder",
       "g": "Seasoning",
       "t": "# five-spice powder",
-      "buy": ["fivespice",0.25],
+      "buy": ["fivespice",0.5],
       "rec": "five-spice"
     },
-    "soy": {"q":1,"u":"tsp","n":"Light soy sauce","g":"Seasoning","t":"# light soy sauce","buy":["gfsoy",0.33]},
-    "sugar": {"q":0.25,"u":"tsp","n":"White sugar","g":"Seasoning","t":"# sugar","buy":["whitesugar",1]}
+    "soy": {"q":2,"u":"tsp","n":"Light soy sauce","g":"Seasoning","t":"# light soy sauce","buy":["gfsoy",0.67]},
+    "sugar": {"q":0.5,"u":"tsp","n":"White sugar","g":"Seasoning","t":"# sugar","buy":["whitesugar",2]}
   },
   "scaleNote": "",
   "steps": [
@@ -109,6 +109,14 @@
       "wl": "resting",
       "dep": ["s3"],
       "x": "Spoon into the jar, making sure the oil covers everything, close it and leave it in the fridge for 1 to 2 days for the flavours to blend."
+    },
+    {
+      "id": "s5",
+      "t": "Freeze the rest",
+      "a": 5,
+      "w": 0,
+      "dep": ["s4"],
+      "x": "Spoon what you will not eat within the 4 days into the ice-cube tray, about 2 tsp per cube, close the lid and freeze. Once frozen, move the cubes to a closed box with the date on it, and thaw what you need in the fridge."
     }
   ],
   "notes": [
@@ -120,12 +128,12 @@
     {
       "k": "warning",
       "t": "Fresh garlic in oil",
-      "d": "The fried garlic stays in the oil, and garlic under oil can grow botulism bacteria without any sign. The 4 days follow the CDC and NC State Extension; the German BfR is stricter and advises eating it by the day after. To keep it longer, freeze it within the 4 days, in small portions: a silicone ice-cube tray with a lid and cubes of 1 to 2 tbsp, each filled about three-quarters full. Move the frozen cubes to a closed, dated box and thaw one at a time in the fridge. Best within 3 months (an estimate for quality). Use a clean, dry spoon."
+      "d": "The fried garlic stays in the oil, and garlic under oil can grow botulism bacteria without any sign. The 4 days follow the CDC and NC State Extension; the German BfR is stricter and advises eating it by the day after. Use a clean, dry spoon."
     },
     {
       "k": "estimate",
       "t": "Estimated weights and times",
-      "d": "The original gives cups; the weights in grams, the scaling down to 1 small jar and the chopping time are estimates."
+      "d": "The original gives cups; the weights in grams, the scaling to 230 ml and the chopping time are estimates."
     }
   ],
   "history": [["1","7 Dec 2026","First version, from China Sichuan Food with gluten-free swaps","Not yet tested"]],

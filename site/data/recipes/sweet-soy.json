@@ -13,7 +13,7 @@
   "yu": ["batch","batches"],
   "source": {"t":"Land of Plenty (pantry chapter)","by":"Fuchsia Dunlop"},
   "intro": "Dark soy sauce simmered with brown sugar and spices into a sweet, aromatic syrup: the key to Sichuan \"hot and garlicky\" dressings and to the sauce for Zhong dumplings.",
-  "facts": [["Makes","a small jar"],["Keeps","a long time, in a closed jar"]],
+  "facts": [["Makes","a small jar"],["Keeps","several weeks in the fridge, in a closed jar (an estimate)"]],
   "ahead": [],
   "equip": ["small pot","fine sieve","glass jar"],
   "groups": ["Main"],
@@ -67,7 +67,7 @@
       "w": 30,
       "wl": "cooling",
       "dep": ["y1"],
-      "x": "Strain, let it cool, and keep it in a closed jar."
+      "x": "Strain, let it cool, and keep it in a closed jar in the fridge."
     }
   ],
   "notes": [

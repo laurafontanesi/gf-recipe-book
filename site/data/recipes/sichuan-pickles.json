@@ -67,7 +67,8 @@
   "intro": "Crunchy, lightly sour and numbing pickles, served in Sichuan restaurants as a side that cools the palate between rich dishes. The vegetables are salted, then left overnight in a spiced brine. Compared with the original, the vegetable mix and the spices are versions to choose, and the brine uses mineral water and wine vinegar.",
   "facts": [
     ["Base recipe","1 jar of about 1 litre (about 6 servings)"],
-    ["Ready","the next day; keeps 5 days in the fridge"]
+    ["Ready","the next day"],
+    ["Keeps","5 days in the fridge"]
   ],
   "ahead": [
     "Start the day before: the pickles need a night in the fridge.",
@@ -307,12 +308,12 @@
     {
       "k": "tip",
       "t": "Keeping them",
-      "d": "Up to 5 days in the fridge, crunchiest in the first 2. Throw them away if the brine turns cloudy or smells off."
+      "d": "Crunchiest in the first 2 days. Throw them away if the brine turns cloudy or smells off."
     },
     {
       "k": "tip",
       "t": "Baijiu is optional",
-      "d": "Many Chinese recipes add a splash of baijiu (白酒, báijiǔ) to keep the brine clean; an overnight pickle in the fridge does not need it. If you add it, it is safe: distilled spirits are gluten-free even when made from wheat, unlike Shaoxing wine, which is brewed."
+      "d": "Many Chinese recipes add a splash of baijiu (白酒, báijiǔ) to keep the brine clean; an overnight pickle in the fridge does not need it."
     },
     {
       "k": "tip",
