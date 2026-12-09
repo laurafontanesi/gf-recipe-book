@@ -156,7 +156,7 @@
     "mushrooms": {"n":"Chestnut mushrooms (braune Champignons)","s":"Fresh produce","u":"g"},
     "babyleek": {"n":"Baby leeks","s":"Fresh produce","u":""},
     "sichpepoil": {"n":"Sichuan pepper oil, red or green","s":"Oils, syrups and condiments","u":"tsp","gluten":"check"},
-    "zhacai": {"n":"Preserved mustard stem (zhacai)","s":"Pantry and baking","u":"tbsp"},
+    "zhacai": {"n":"Preserved mustard stem (zhacai)","s":"Pantry and baking","u":"tbsp","gluten":"check"},
     "gfpuff": {
       "n": "Puff pastry",
       "s": "Dairy, eggs and plant milks",

@@ -55,6 +55,12 @@
       "t": "Fatty minced meat",
       "d": "Minced pork should be very fatty, and minced beef even more so: buy it from a butcher and ask for fatty mince specifically.",
       "ing": ["pork","mincebeef"]
+    },
+    {
+      "k": "tip",
+      "t": "Preparing jars",
+      "d": "Wash jars and lids in hot soapy water and rinse them well, or put them through the dishwasher. Sterilising is only needed for canning; for extra care, stand the empty jar in boiling water for 10 minutes. Let it dry completely before anything oily goes in: water makes hot oil spatter and helps bacteria grow.",
+      "cats": ["Sauces and condiments"]
     }
   ]
 }

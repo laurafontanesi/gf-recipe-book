@@ -9,67 +9,67 @@
   "native": {"t":"蒜蓉辣椒酱","r":"suànróng làjiāojiàng","m":"\"minced-garlic chili sauce\""},
   "status": ["new","To test"],
   "base": 1,
-  "step": 0.5,
-  "yu": ["batch (about 900 ml)","batches (about 900 ml each)"],
+  "step": 1,
+  "yu": ["jar (13 cl)","jars (13 cl each)"],
   "source": {
     "t": "Chinese Garlic Chili Sauce",
     "by": "Elaine, China Sichuan Food",
     "url": "https://www.chinasichuanfood.com/chinese-garlic-chili-sauce/"
   },
   "intro": "A fiery, fragrant sauce of fresh chilies and plenty of garlic, cooked slowly in oil infused with spring onion, ginger, star anise and Sichuan pepper, then seasoned with soy and oyster sauce. Spoon it over steamed tofu, vegetables or seafood, or use it in the tofu and egg pot.",
-  "facts": [["Makes","about 900 ml"],["Keeps","up to 1 month in an airtight jar"]],
-  "ahead": ["Have clean, dry jars ready."],
-  "equip": ["food processor","saucepan or wok","clean, dry jars"],
+  "facts": [["Makes","about 13 cl (1 small jar)"],["Keeps","4 days in the fridge; freeze the rest"]],
+  "ahead": [],
+  "equip": ["sharp knife or small chopper","small saucepan or wok","small jar of 13 cl"],
   "groups": ["Chili and garlic","Oil and aromatics","Seasoning"],
   "I": {
     "chili": {
-      "q": 120,
+      "q": 18,
       "u": "g",
       "n": "Fresh red chilies, half small and hot, half large",
       "note": "e.g., facing-heaven or Thai chilies for heat, cayenne-type for colour",
       "g": "Chili and garlic",
       "t": "# chilies",
-      "buy": ["freshchili",15]
+      "buy": ["freshchili",3]
     },
     "garlic": {
-      "q": 150,
+      "q": 22,
       "u": "g",
       "n": "Garlic, peeled",
-      "note": "about 3 heads",
+      "note": "about 5 cloves",
       "g": "Chili and garlic",
       "t": "# garlic",
-      "buy": ["garlic",30]
+      "buy": ["garlic",5]
     },
     "oil": {
-      "q": 720,
+      "q": 100,
       "u": "ml",
       "n": "Neutral oil (peanut or rapeseed)",
       "g": "Oil and aromatics",
       "t": "# oil",
-      "buy": ["oil",720]
+      "buy": ["oil",100]
     },
     "spring": {
-      "q": 2,
+      "q": 0.5,
       "u": "",
       "n": "Spring onions, in 5 cm pieces",
       "g": "Oil and aromatics",
       "t": "# spring onion|# spring onions",
-      "buy": ["springonion",2]
+      "buy": ["springonion",0.5]
     },
     "ginger": {
-      "q": 15,
+      "q": 3,
       "u": "g",
       "n": "Fresh ginger, sliced",
-      "note": "about 2.5 cm",
+      "note": "a few thin slices",
       "g": "Oil and aromatics",
       "t": "# ginger",
-      "buy": ["ginger",15]
+      "buy": ["ginger",3]
     },
-    "anise": {"q":2,"u":"","n":"Star anise","g":"Oil and aromatics","t":"# star anise","buy":["anise",2]},
-    "sichpep": {"q":1,"u":"tsp","n":"Sichuan pepper","g":"Oil and aromatics","t":"# Sichuan pepper","buy":["sichpep",1]},
-    "soy": {"q":2,"u":"tbsp","n":"Light soy sauce","g":"Seasoning","t":"# light soy sauce","buy":["gfsoy",2]},
-    "oyster": {"q":2,"u":"tbsp","n":"Oyster sauce","g":"Seasoning","t":"# oyster sauce","buy":["oyster",2]},
-    "salt": {"q":0.5,"u":"tsp","n":"Salt","g":"Seasoning","t":"# salt","buy":["salt",0.5]}
+    "anise": {"q":0.5,"u":"","n":"Star anise","g":"Oil and aromatics","t":"# star anise","buy":["anise",0.5]},
+    "sichpep": {"q":0.25,"u":"tsp","n":"Sichuan pepper","g":"Oil and aromatics","t":"# Sichuan pepper","buy":["sichpep",0.25]},
+    "soy": {"q":1,"u":"tsp","n":"Light soy sauce","g":"Seasoning","t":"# light soy sauce","buy":["gfsoy",0.33]},
+    "oyster": {"q":1,"u":"tsp","n":"Oyster sauce","g":"Seasoning","t":"# oyster sauce","buy":["oyster",0.33]},
+    "salt": {"q":0.25,"u":"tsp","n":"Salt","g":"Seasoning","t":"# salt","buy":["salt",0.25],"note":"or less, to taste"}
   },
   "scaleNote": "",
   "steps": [
@@ -78,7 +78,7 @@
       "t": "Chop the chilies and garlic",
       "a": 8,
       "w": 0,
-      "x": "Chop {chili} in a food processor in short pulses: about 2 to 3 seconds, let the blade stop, and repeat 3 or 4 times, until finely chopped but not a paste. Chop {garlic} the same way, in about two rounds."
+      "x": "Chop {chili} very finely with a sharp knife, or in a small chopper in short pulses, until finely chopped but not a paste. Chop {garlic} the same way."
     },
     {
       "id": "g1",
@@ -112,7 +112,7 @@
       "w": 60,
       "wl": "cooling",
       "dep": ["g3"],
-      "x": "Let the sauce cool completely, then spoon it into clean, dry jars and seal."
+      "x": "Let the sauce cool completely, then spoon it into the jar, close it and keep it in the fridge."
     }
   ],
   "notes": [
@@ -127,9 +127,14 @@
       "d": "On steamed tofu, vegetables and seafood; for steamed oysters, top each with a little sauce and steam for 5 minutes (China Sichuan Food)."
     },
     {
+      "k": "warning",
+      "t": "Fresh garlic and chilies in oil",
+      "d": "The garlic and chilies stay in the oil, and fresh ingredients under oil can grow botulism bacteria without any sign. The 4 days follow the CDC and NC State Extension; the German BfR is stricter and advises eating it by the day after. To keep it longer, freeze it within the 4 days, in small portions: a silicone ice-cube tray with a lid and cubes of 1 to 2 tbsp, each filled about three-quarters full. Move the frozen cubes to a closed, dated box and thaw one at a time in the fridge. Best within 3 months (an estimate for quality). Use a clean, dry spoon."
+    },
+    {
       "k": "estimate",
       "t": "Estimated times",
-      "d": "The 5 to 8 minutes of infusing and the 15 minutes of simmering come from the recipe; the other times, the yield and the number of chilies to buy are estimates."
+      "d": "The 5 to 8 minutes of infusing and the 15 minutes of simmering come from the recipe; the other times, the scaling down to 1 small jar and the number of chilies to buy are estimates."
     }
   ],
   "history": null,

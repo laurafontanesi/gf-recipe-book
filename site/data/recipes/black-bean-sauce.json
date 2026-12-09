@@ -13,71 +13,71 @@
   },
   "status": ["new","To test"],
   "base": 1,
-  "step": 0.5,
-  "yu": ["jar","jars"],
+  "step": 1,
+  "yu": ["jar (13 cl)","jars (13 cl each)"],
   "source": {
     "t": "Black Bean Sauce, Homemade Spicy Version",
     "by": "China Sichuan Food",
     "url": "https://www.chinasichuanfood.com/black-bean-sauce-homemade-spicy-version/"
   },
   "intro": "Garlicky fermented black beans in chili oil, with peanuts and sesame: a homemade version of Lao Gan Ma's black beans in chili oil. Eat it with rice or noodles, or add a spoonful to the poached beef broth.",
-  "facts": [["Makes","about 1 jar of 400 ml"],["Keeps","several months, covered with oil"]],
-  "ahead": ["Let it rest 1 to 2 days before eating, so the flavours blend."],
-  "equip": ["wok or frying pan","airtight glass jar"],
+  "facts": [["Makes","about 13 cl (1 small jar)"],["Keeps","4 days in the fridge; freeze the rest"]],
+  "ahead": ["Let it rest 1 to 2 days in the fridge before eating, so the flavours blend."],
+  "equip": ["wok or frying pan","small jar of 13 cl"],
   "groups": ["Main","Seasoning"],
   "I": {
     "beans": {
-      "q": 150,
+      "q": 50,
       "u": "g",
       "n": "Fermented black beans (douchi)",
-      "note": "about 1 cup",
+      "note": "",
       "g": "Main",
       "t": "# fermented black beans",
-      "buy": ["blackbeans",150]
+      "buy": ["blackbeans",50]
     },
     "garlic": {
-      "q": 70,
+      "q": 25,
       "u": "g",
       "n": "Garlic, finely chopped",
-      "note": "about 15 cloves, ½ cup",
+      "note": "about 5 cloves",
       "g": "Main",
       "t": "# finely chopped garlic",
-      "buy": ["garlic",15]
+      "buy": ["garlic",5]
     },
-    "oil": {"q":240,"u":"ml","n":"Neutral oil","g":"Main","t":"# oil","buy":["oil",240]},
-    "peanuts": {"q":2,"u":"tbsp","n":"Roasted peanuts","g":"Seasoning","t":"# roasted peanuts","buy":["peanuts",20]},
+    "oil": {"q":80,"u":"ml","n":"Neutral oil","g":"Main","t":"# oil","buy":["oil",80]},
+    "peanuts": {"q":2,"u":"tsp","n":"Roasted peanuts","g":"Seasoning","t":"# roasted peanuts","buy":["peanuts",7]},
     "sesame": {
       "q": 1,
-      "u": "tbsp",
+      "u": "tsp",
       "n": "Toasted sesame seeds",
       "g": "Seasoning",
       "t": "# toasted sesame seeds",
-      "buy": ["sesame",3]
+      "buy": ["sesame",1]
     },
     "chili": {
       "q": 1,
-      "u": "tbsp",
+      "u": "tsp",
       "n": "Sichuan chili flakes",
       "g": "Seasoning",
       "t": "# Sichuan chili flakes",
-      "buy": ["chiliflakes",7],
+      "buy": ["chiliflakes",2],
       "note": "facing-heaven"
     },
     "fivespice": {
-      "q": 1,
+      "q": 0.25,
       "u": "tsp",
       "n": "Five-spice powder",
       "g": "Seasoning",
       "t": "# five-spice powder",
-      "buy": ["fivespice",1],
+      "buy": ["fivespice",0.25],
       "rec": "five-spice"
     },
-    "soy": {"q":1,"u":"tbsp","n":"Light soy sauce","g":"Seasoning","t":"# light soy sauce","buy":["gfsoy",1]},
-    "sugar": {"q":1,"u":"tsp","n":"White sugar","g":"Seasoning","t":"# sugar","buy":["whitesugar",4]}
+    "soy": {"q":1,"u":"tsp","n":"Light soy sauce","g":"Seasoning","t":"# light soy sauce","buy":["gfsoy",0.33]},
+    "sugar": {"q":0.25,"u":"tsp","n":"White sugar","g":"Seasoning","t":"# sugar","buy":["whitesugar",1]}
   },
   "scaleNote": "",
   "steps": [
-    {"id":"s0","t":"Chop the garlic","a":15,"w":0,"x":"Finely chop {garlic}."},
+    {"id":"s0","t":"Chop the garlic","a":5,"w":0,"x":"Finely chop {garlic}."},
     {
       "id": "s1",
       "t": "Dry-fry the black beans",
@@ -108,7 +108,7 @@
       "w": 1440,
       "wl": "resting",
       "dep": ["s3"],
-      "x": "Spoon into an airtight jar, making sure the oil covers everything, and leave for 1 to 2 days for the flavours to blend."
+      "x": "Spoon into the jar, making sure the oil covers everything, close it and leave it in the fridge for 1 to 2 days for the flavours to blend."
     }
   ],
   "notes": [
@@ -118,14 +118,14 @@
       "d": "Ordinary light soy sauce usually contains wheat, and some fermented black beans and five-spice blends do too: use a gluten-free soy sauce, gluten-free black beans and the homemade five-spice."
     },
     {
-      "k": "tip",
-      "t": "Keeping it",
-      "d": "Several months in an airtight jar, as long as everything stays covered with oil. Use a clean, dry spoon."
+      "k": "warning",
+      "t": "Fresh garlic in oil",
+      "d": "The fried garlic stays in the oil, and garlic under oil can grow botulism bacteria without any sign. The 4 days follow the CDC and NC State Extension; the German BfR is stricter and advises eating it by the day after. To keep it longer, freeze it within the 4 days, in small portions: a silicone ice-cube tray with a lid and cubes of 1 to 2 tbsp, each filled about three-quarters full. Move the frozen cubes to a closed, dated box and thaw one at a time in the fridge. Best within 3 months (an estimate for quality). Use a clean, dry spoon."
     },
     {
       "k": "estimate",
       "t": "Estimated weights and times",
-      "d": "The original gives cups; the weights in grams and the chopping time are estimates."
+      "d": "The original gives cups; the weights in grams, the scaling down to 1 small jar and the chopping time are estimates."
     }
   ],
   "history": [["1","7 Dec 2026","First version, from China Sichuan Food with gluten-free swaps","Not yet tested"]],

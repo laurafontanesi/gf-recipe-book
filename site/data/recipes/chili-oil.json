@@ -9,8 +9,8 @@
   "native": {"t":"红油","r":"hóngyóu","m":"\"red oil\": chili oil, the base of countless Sichuan dressings"},
   "status": ["new","To test"],
   "base": 1,
-  "step": 0.5,
-  "yu": ["jar (about 500 ml)","jars (about 500 ml each)"],
+  "step": 1,
+  "yu": ["jar (13 cl)","jars (13 cl each)"],
   "opts": [
     {
       "id": "style",
@@ -44,61 +44,62 @@
   },
   "source": {"t":"Chilli oil","by":"Fuchsia Dunlop"},
   "intro": "Sichuan chili oil to keep in the fridge: for dressings, noodles, dumplings and cold dishes. Choose Fuchsia Dunlop's quick version or The Woks of Life's spice-infused one.",
-  "facts": [["Makes","about 500 ml"]],
-  "ahead": ["Use a dry, heatproof glass jar with room for foaming; the oil must not touch water."],
+  "facts": [["Makes","about 13 cl (1 small jar)"],["Keeps","up to 3 months in the fridge"]],
+  "ahead": ["Use a dry, heatproof bowl with room for foaming: the oil must not touch water."],
   "equip": [
-    "heatproof glass jar or bowl for 500 ml plus room for foaming",
+    "heatproof bowl of about 300 ml, for room to foam",
     "small pot",
     "kitchen thermometer",
-    "fine sieve"
+    "fine sieve",
+    "small jar of 13 cl"
   ],
   "groups": ["Chili","Oil and spices","Seasoning"],
   "I": {
     "flakes": {
-      "q": 45,
+      "q": 12,
       "u": "g",
       "n": "Sichuan chili flakes, with seeds",
       "g": "Chili",
       "t": "# chili flakes",
-      "buy": ["chiliflakes",45],
-      "by": {"style":{"woks":{"q":80,"buy":["chiliflakes",80]}}},
+      "buy": ["chiliflakes",12],
+      "by": {"style":{"woks":{"q":20,"buy":["chiliflakes",20]}}},
       "note": "facing-heaven (bullet) chili flakes, as Dunlop uses; er jing tiao gives a milder, redder oil"
     },
     "oil": {
-      "q": 475,
+      "q": 120,
       "u": "ml",
       "n": "Neutral oil (peanut, rapeseed or corn)",
       "g": "Oil and spices",
       "t": "# oil",
-      "buy": ["oil",475]
+      "buy": ["oil",120]
     },
     "ginger": {
-      "q": 10,
+      "q": 3,
       "u": "g",
       "n": "Fresh ginger, unpeeled, crushed",
       "note": "optional",
       "g": "Oil and spices",
       "t": "a small piece of ginger",
-      "buy": ["ginger",10],
+      "buy": ["ginger",3],
       "opt": 1,
       "when": {"style":"dunlop"}
     },
     "anise": {
-      "q": 1,
+      "q": 0.5,
       "u": "",
       "n": "Star anise",
       "g": "Oil and spices",
       "t": "# star anise",
-      "buy": ["anise",1],
-      "by": {"style":{"woks":{"q":3,"buy":["anise",3]}}}
+      "buy": ["anise",0.5],
+      "by": {"style":{"woks":{"q":1,"buy":["anise",1]}}}
     },
     "cinnamon": {
-      "q": 0.5,
+      "q": 0.25,
       "u": "",
       "n": "Cinnamon stick, preferably cassia",
       "g": "Oil and spices",
       "t": "# cinnamon stick|# cinnamon sticks",
-      "buy": ["cinnamon",0.5],
+      "buy": ["cinnamon",0.25],
       "when": {"style":"woks"}
     },
     "bay": {
@@ -111,58 +112,58 @@
       "when": {"style":"woks"}
     },
     "sichpep": {
-      "q": 2,
-      "u": "tbsp",
+      "q": 1.5,
+      "u": "tsp",
       "n": "Sichuan pepper",
       "g": "Oil and spices",
       "t": "# Sichuan pepper",
-      "buy": ["sichpep",6],
+      "buy": ["sichpep",1.5],
       "when": {"style":"woks"}
     },
     "cardamom": {
-      "q": 1,
+      "q": 0.5,
       "u": "",
       "n": "Black cardamom pod",
       "note": "optional",
       "g": "Oil and spices",
       "t": "# black cardamom pod|# black cardamom pods",
-      "buy": ["blackcardamom",1],
+      "buy": ["blackcardamom",0.5],
       "opt": 1,
       "when": {"style":"woks"}
     },
     "cloves": {
-      "q": 1,
+      "q": 0.25,
       "u": "tsp",
       "n": "Cloves",
       "note": "optional",
       "g": "Oil and spices",
       "t": "# cloves",
-      "buy": ["cloves",1],
+      "buy": ["cloves",0.25],
       "opt": 1,
       "when": {"style":"woks"}
     },
     "garlic": {
-      "q": 2,
+      "q": 1,
       "u": "",
       "n": "Garlic cloves, crushed",
       "note": "optional",
       "g": "Oil and spices",
       "t": "# garlic clove|# garlic cloves",
-      "buy": ["garlic",2],
+      "buy": ["garlic",1],
       "opt": 1,
       "when": {"style":"woks"}
     },
-    "salt": {"q":1,"u":"tsp","n":"Salt","g":"Seasoning","t":"# salt","buy":["salt",1],"when":{"style":"woks"}}
+    "salt": {"q":0.25,"u":"tsp","n":"Salt","g":"Seasoning","t":"# salt","buy":["salt",0.25],"when":{"style":"woks"}}
   },
-  "scaleNote": "For a smaller batch, keep the oil at least 3 cm deep in the pot so the temperature can be measured.",
+  "scaleNote": "With 1 jar the oil is shallow: use your smallest pot and tilt it so the thermometer tip sits in the oil. 2 or 3 jars are easier to measure.",
   "steps": [
     {
       "id": "c0",
       "t": "Get the chili ready",
       "a": 3,
       "w": 0,
-      "x": "Put {flakes} and {anise} in a heatproof glass jar big enough for 500 ml plus foaming.",
-      "by": {"style":{"woks":{"x":"Put {flakes} in a heatproof bowl or jar big enough for 500 ml plus foaming."}}}
+      "x": "Put {flakes} and {anise} in a heatproof bowl with room for foaming.",
+      "by": {"style":{"woks":{"x":"Put {flakes} in a heatproof bowl with room for foaming."}}}
     },
     {
       "id": "c1",
@@ -207,7 +208,7 @@
       "w": 60,
       "wl": "cooling",
       "dep": ["c0","c2"],
-      "x": "Pour the oil onto the chili, stir once or twice and leave to cool in a shady place. Usable at once; better after 2 days.",
+      "x": "Pour the oil onto the chili, stir once or twice and leave to cool in a shady place. Once cool, spoon it into the jar and keep it in the fridge. Usable at once; better after 2 days.",
       "by": {
         "style": {
           "woks": {
@@ -234,14 +235,14 @@
       "d": "For Lao Gan Ma-style black beans in chili oil, make the spicy black bean sauce."
     },
     {
-      "k": "tip",
-      "t": "Keeping it",
-      "d": "Use clean, dry spoons. The Woks of Life keeps its oil up to 6 months in the fridge."
+      "k": "warning",
+      "t": "Why it lives in the fridge",
+      "d": "Oil keeps out air, and botulism bacteria grow without air when there is moisture. Only dried chili and spices stay in this oil: the ginger and garlic come out before it is jarred. The 3 months follow Penn State and the University of Maine, which allow oil with dried ingredients that long; Oregon State and Cornell are stricter and advise using it within 4 days, or freezing it. Use a clean, dry spoon every time."
     },
     {
       "k": "estimate",
       "t": "Estimated amounts and times",
-      "d": "The Woks of Life amounts are scaled to 475 ml of oil."
+      "d": "Both versions are scaled down to 1 small jar of 13 cl (about 120 ml of oil), with the small spice amounts rounded."
     }
   ],
   "history": [["1","7 Dec 2026","Fuchsia Dunlop and The Woks of Life versions","Not yet tested"]],

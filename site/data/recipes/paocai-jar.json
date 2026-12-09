@@ -45,7 +45,7 @@
     "jar": {
       "plain": {
         "equip": [
-          "glass jar of about 2.5 litres with a tight lid",
+          "glass jar of about 1.5 litres with a tight lid",
           "large pot with a lid",
           "clean trays or towels for drying",
           "clean chopsticks"
@@ -54,7 +54,7 @@
       "dunlop": {
         "source": {"t":"Pickled vegetables (Land of Plenty, pp. 71–72)","by":"Fuchsia Dunlop"},
         "intro": "A smaller start: radish and carrot fermented in a 1-litre jar with a very salty, spiced brine. Ready after a day and best after about a week; serve a little with rice or congee, and top up the brine to keep it going.",
-        "facts": [["Base recipe","one jar of about 1 litre"],["Ready","after 24 hours; very good after about a week"]],
+        "facts": [["Base recipe","one jar of about 1 litre"],["Ready","after 24 hours; very good after about a week"],["Keeps","the brine for years; fully fermented pickles, several months in the fridge under a little brine"]],
         "ahead": ["Use only clean, dry, oil-free tools and containers, since oil and dirt spoil the brine."],
         "equip": [
           "glass jar of about 1 litre with a sealable lid",
@@ -91,8 +91,8 @@
           },
           {
             "k": "rescue",
-            "t": "A white film on the brine",
-            "d": "It is the start of spoilage, growing where the brine meets the air. Skim it off, top up with fresh brine so there is little air, add 1 to 2 tbsp of spirit and close the jar. If the film is back after 2 days, or the brine smells rotten, throw the batch away. Souped Up Recipes notes that this family fix has never been officially tested for safety."
+            "t": "A film or mould on the brine",
+            "d": "A flat white film that is not fuzzy is kahm yeast: common and harmless. Skim it off and make sure the vegetables stay under the brine. Fuzzy or coloured mould, vegetables that turn soft or slimy, or a rotten smell mean the batch has failed: throw it away and clean the jar."
           },
           {
             "k": "estimate",
@@ -108,60 +108,51 @@
     "by": "The Mala Market",
     "url": "https://blog.themalamarket.com/sichuans-naturally-fermented-pickles-pao-cai/"
   },
-  "intro": "The traditional Sichuan pickle jar: vegetables ferment in a salt brine that is kept going for years, and come out sour, crunchy and aromatic. Eat them as a side dish, cook with them, or use a splash of the brine for restaurant-style quick pickles. The brine amounts are adapted from The Mala Market for a 2.5 litre jar, the spices from Souped Up Recipes and Fuchsia Dunlop's Land of Plenty.",
+  "intro": "The traditional Sichuan pickle jar: vegetables ferment in a salt brine that is kept going for years, and come out sour, crunchy and aromatic. Eat them as a side dish, cook with them, or use a splash of the brine for restaurant-style quick pickles. The brine amounts are adapted from The Mala Market for a 1.5 litre jar, the spices from Souped Up Recipes and Fuchsia Dunlop's Land of Plenty.",
   "facts": [
-    ["Base recipe","one jar of about 2.5 litres"],
-    ["Ready","light pickles after 1 to 2 days; harder vegetables after 5 to 7 days"]
+    ["Base recipe","one jar of about 1.5 litres"],
+    ["Ready","light pickles after 1 to 2 days; harder vegetables after 5 to 7 days"],
+    ["Keeps","the brine for years; fully fermented pickles, several months in the fridge under a little brine"]
   ],
   "ahead": [
     "Start 2 days before the first pickles: the brine cools and the vegetables dry overnight.",
     "Use only clean, dry, oil-free tools and containers, since oil and dirt spoil the brine."
   ],
   "equip": [
-    "Sichuan pickle jar or Gärtopf with a water seal, about 2.5 litres",
+    "Sichuan pickle jar or Gärtopf with a water seal, about 1.5 litres",
     "large pot with a lid",
     "clean trays or towels for drying",
     "clean chopsticks"
   ],
   "groups": ["Brine","Vegetables (first batch)","To finish"],
   "I": {
-    "water": {"q":2000,"u":"ml","n":"Water","g":"Brine","t":"# water","by":{"jar":{"dunlop":{"q":530}}}},
+    "water": {"q":1000,"u":"ml","n":"Water","g":"Brine","t":"# water","by":{"jar":{"dunlop":{"q":530}}}},
     "salt": {
-      "q": 125,
+      "q": 60,
       "u": "g",
       "n": "Pure salt, no iodine or anti-caking agent",
       "note": "about 6% of the water",
       "g": "Brine",
       "t": "# pure salt",
-      "buy": ["puresalt",125],
-      "by": {
-        "jar": {
-          "dunlop": {
-            "q": 70,
-            "n": "Rock or sea salt, no iodine or anti-caking agent",
-            "note": "¼ cup, about 70 g; roughly 13% of the water",
-            "t": "# salt",
-            "buy": ["puresalt",70]
-          }
-        }
-      }
+      "buy": ["puresalt",60],
+      "by": {"jar":{"dunlop":{"q":70,"n":"Rock or sea salt, no iodine or anti-caking agent","note":"¼ cup, about 70 g; roughly 13% of the water","t":"# salt","buy":["puresalt",70]}}}
     },
     "sugar": {
-      "q": 35,
+      "q": 18,
       "u": "g",
       "n": "Rock sugar or white sugar",
       "g": "Brine",
       "t": "# rock sugar",
-      "buy": ["rocksugar",35],
+      "buy": ["rocksugar",18],
       "by": {"jar":{"dunlop":{"q":12,"n":"Brown sugar","note":"1 tbsp","t":"# brown sugar","buy":["sugar",12]}}}
     },
     "sichpep": {
-      "q": 2,
+      "q": 1,
       "u": "tsp",
       "n": "Sichuan pepper",
       "g": "Brine",
       "t": "# Sichuan pepper",
-      "buy": ["sichpep",2],
+      "buy": ["sichpep",1],
       "by": {"jar":{"dunlop":{"q":0.5,"buy":["sichpep",0.5]}}}
     },
     "anise": {
@@ -174,31 +165,21 @@
       "by": {"jar":{"dunlop":{"q":0.5,"buy":["anise",0.5]}}}
     },
     "cinnamon": {
-      "q": 0.5,
+      "q": 0.25,
       "u": "",
       "n": "Cinnamon stick",
       "g": "Brine",
       "t": "# cinnamon stick|# cinnamon sticks",
-      "buy": ["cinnamon",0.5],
-      "by": {
-        "jar": {
-          "dunlop": {
-            "q": 0.33,
-            "n": "Cassia bark or cinnamon stick",
-            "note": "a good piece of cassia, or ⅓ of a stick",
-            "t": "a piece of cassia or cinnamon",
-            "buy": ["cinnamon",0.33]
-          }
-        }
-      }
+      "buy": ["cinnamon",0.25],
+      "by": {"jar":{"dunlop":{"q":0.33,"n":"Cassia bark or cinnamon stick","note":"a good piece of cassia, or ⅓ of a stick","t":"a piece of cassia or cinnamon","buy":["cinnamon",0.33]}}}
     },
     "bay": {
-      "q": 2,
+      "q": 1,
       "u": "",
       "n": "Bay leaves",
       "g": "Brine",
       "t": "# bay leaf|# bay leaves",
-      "buy": ["bay",2],
+      "buy": ["bay",1],
       "when": {"jar":["seal","plain"]}
     },
     "dchili": {
@@ -212,96 +193,82 @@
       "note": "facing-heaven chilies"
     },
     "cabbage": {
-      "q": 300,
+      "q": 150,
       "u": "g",
       "n": "White cabbage",
       "g": "Vegetables (first batch)",
       "t": "# white cabbage",
-      "buy": ["cabbage",300],
+      "buy": ["cabbage",150],
       "when": {"jar":["seal","plain"]}
     },
     "daikon": {
-      "q": 250,
+      "q": 125,
       "u": "g",
       "n": "Daikon (white radish)",
       "g": "Vegetables (first batch)",
       "t": "# daikon",
-      "buy": ["daikon",250],
-      "by": {
-        "jar": {
-          "dunlop": {
-            "q": 340,
-            "n": "Red-skinned radish or daikon",
-            "note": "young ginger or cauliflower also work",
-            "t": "# radish",
-            "buy": ["daikon",340]
-          }
-        }
-      }
+      "buy": ["daikon",125],
+      "by": {"jar":{"dunlop":{"q":340,"n":"Red-skinned radish or daikon","note":"young ginger or cauliflower also work","t":"# radish","buy":["daikon",340]}}}
     },
     "carrot": {
-      "q": 150,
+      "q": 75,
       "u": "g",
       "n": "Carrots",
       "g": "Vegetables (first batch)",
       "t": "# carrots",
-      "buy": ["carrots",150],
+      "buy": ["carrots",75],
       "by": {"jar":{"dunlop":{"q":225,"buy":["carrots",225]}}}
     },
     "celery": {
-      "q": 100,
+      "q": 50,
       "u": "g",
       "n": "Celery",
       "g": "Vegetables (first batch)",
       "t": "# celery",
-      "buy": ["celery",100],
+      "buy": ["celery",50],
       "when": {"jar":["seal","plain"]}
     },
     "beans": {
-      "q": 100,
+      "q": 50,
       "u": "g",
       "n": "Long beans",
       "note": "optional; from an Asian shop",
       "g": "Vegetables (first batch)",
       "t": "# long beans",
-      "buy": ["longbeans",100],
+      "buy": ["longbeans",50],
       "opt": 1,
       "when": {"jar":["seal","plain"]}
     },
     "chilies": {
-      "q": 4,
+      "q": 2,
       "u": "",
       "n": "Fresh red chilies",
       "g": "Vegetables (first batch)",
       "t": "# fresh red chili|# fresh red chilies",
-      "buy": ["freshchili",4],
+      "buy": ["freshchili",2],
       "when": {"jar":["seal","plain"]}
     },
     "ginger": {
-      "q": 50,
+      "q": 25,
       "u": "g",
       "n": "Fresh ginger, preferably young",
       "g": "Vegetables (first batch)",
       "t": "# fresh ginger",
-      "buy": ["ginger",50],
-      "by": {
-        "jar": {
-          "dunlop": {"q":15,"n":"Fresh ginger, unpeeled","note":"a 2.5 cm piece","g":"Brine","buy":["ginger",15]}
-        }
-      }
+      "buy": ["ginger",25],
+      "by": {"jar":{"dunlop":{"q":15,"n":"Fresh ginger, unpeeled","note":"a 2.5 cm piece","g":"Brine","buy":["ginger",15]}}}
     },
     "liquor": {
-      "q": 2,
+      "q": 1,
       "u": "tbsp",
       "n": "Baijiu, vodka or gin",
       "note": "at least 30% alcohol",
       "g": "To finish",
       "t": "# baijiu, vodka or gin",
-      "buy": ["liquor",30],
+      "buy": ["liquor",15],
       "by": {"jar":{"dunlop":{"q":2,"u":"tsp","n":"Baijiu (strong rice wine) or vodka","buy":["liquor",10]}}}
     }
   },
-  "scaleNote": "The brine is for one 2.5 litre jar; keep what is left over in the fridge for topping up.",
+  "scaleNote": "The brine is for one 1.5 litre jar; keep what is left over in the fridge for topping up.",
   "steps": [
     {
       "id": "j0",
@@ -377,14 +344,14 @@
       "t": "Ferment",
       "a": 0,
       "w": 7200,
-      "wl": "fermenting in a cool, dark place",
+      "wl": "fermenting in a dark place",
       "dep": ["j3"],
-      "x": "Leave the jar in a cool, dark place and top up the moat with water every few days. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather.",
+      "x": "Leave the jar in a dark place, ideally at about 20 °C, and top up the moat with water every few days. Check that the vegetables stay at least 2.5 cm under the brine. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather.",
       "by": {
         "jar": {
           "plain": {
             "a": 3,
-            "x": "Leave the jar in a cool, dark place. Every 2 days during the first week, open the lid for a few seconds to let the gas out, then close it again. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather."
+            "x": "Leave the jar in a dark place, ideally at about 20 °C, and check that the vegetables stay at least 2.5 cm under the brine. Every 2 days during the first week, open the lid for a few seconds to let the gas out, then close it again. After 3 to 4 days the brine turns cloudy and takes on the colour of the vegetables: fermentation has started. Cabbage can be eaten after 1 to 2 days as a light pickle; harder vegetables such as daikon, carrot and celery need 5 to 7 days or more, and fermentation is faster in warm weather."
           },
           "dunlop": {
             "a": 0,
@@ -443,13 +410,13 @@
     },
     {
       "k": "rescue",
-      "t": "A white film on the brine",
-      "d": "It is the start of spoilage, growing where the brine meets the air. Skim it off, top up with fresh brine so there is little air, add 1 to 2 tbsp of spirit and close the jar. If the film is back after 2 days, or the brine smells rotten, throw the batch away. Souped Up Recipes notes that this family fix has never been officially tested for safety."
+      "t": "A film or mould on the brine",
+      "d": "A flat white film that is not fuzzy is kahm yeast: common and harmless. Skim it off and make sure the vegetables stay under the brine. Fuzzy or coloured mould, vegetables that turn soft or slimy, or a rotten smell mean the batch has failed: throw it away and clean the jar."
     },
     {
       "k": "estimate",
       "t": "Estimated amounts and times",
-      "d": "The weight of each vegetable, the 5 days in the plan and the preparation times are estimates; the brine follows The Mala Market's amounts for a 2.5 litre jar."
+      "d": "The weight of each vegetable, the 5 days in the plan and the preparation times are estimates; the brine is The Mala Market's, halved from its 2.5 litre jar."
     }
   ],
   "history": [
