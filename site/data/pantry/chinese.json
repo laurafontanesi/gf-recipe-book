@@ -15,8 +15,8 @@
     "brands": [
       {
         "n": "Youki Sichuan Doubanjiang Hot Chili Bean Sauce, 130 g (made in Japan)",
-        "gf": "pending",
-        "why": "The Japanese label lists chili, broad beans, salt and alcohol, but the Swiss importer's sticker declares wheat.",
+        "gf": "listed",
+        "why": "The ingredients contain no wheat (chilies, broad beans, salt, rice koji, ethanol, vitamin C), and the Swiss importer confirmed with the manufacturer that there is no risk of contamination with wheat. Older jars may still carry a Swiss sticker that wrongly declares wheat.",
         "shops": [
           {"t":"YumiHana, near Zurich HB","url":"https://share.google/nXOjxSCzrFo08KvWg"},
           {"t":"Amazon (US)","url":"https://www.amazon.com/gp/product/B002PH1UIC/","online":1}

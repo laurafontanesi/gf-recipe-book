@@ -228,17 +228,6 @@
       "buy": ["celery",50],
       "when": {"jar":["seal","plain"]}
     },
-    "beans": {
-      "q": 50,
-      "u": "g",
-      "n": "Long beans",
-      "note": "optional; from an Asian shop; never eat them raw",
-      "g": "Vegetables (first batch)",
-      "t": "# long beans",
-      "buy": ["longbeans",50],
-      "opt": 1,
-      "when": {"jar":["seal","plain"]}
-    },
     "chilies": {
       "q": 2,
       "u": "",
@@ -309,7 +298,7 @@
       "a": 30,
       "w": 720,
       "wl": "air-drying overnight",
-      "x": "Wash and trim {cabbage}, {daikon}, {carrot}, {celery}, {beans}, {chilies} and {ginger}. Cut them into large pieces: big enough to sit under the shoulders of the jar, small enough to pass through its neck. Spread them on clean trays or towels and leave them to air-dry, ideally overnight, until no water is left on the surface.",
+      "x": "Wash and trim {cabbage}, {daikon}, {carrot}, {celery}, {chilies} and {ginger}. Cut them into large pieces: big enough to sit under the shoulders of the jar, small enough to pass through its neck. Spread them on clean trays or towels and leave them to air-dry, ideally overnight, until no water is left on the surface.",
       "by": {
         "jar": {
           "dunlop": {
@@ -367,7 +356,7 @@
       "a": 5,
       "w": 0,
       "dep": ["j4"],
-      "x": "Take the pickles out with clean, dry chopsticks, never with anything oily. Eat them as they are, with a little white sugar and chili oil, or cook with them; long beans only cooked (see the warning). Keep what you take out in the fridge with a little brine.",
+      "x": "Take the pickles out with clean, dry chopsticks, never with anything oily. Eat them as they are, with a little white sugar and chili oil, or cook with them. Keep what you take out in the fridge with a little brine.",
       "by": {
         "jar": {
           "dunlop": {
@@ -379,9 +368,9 @@
   ],
   "notes": [
     {
-      "k": "warning",
-      "t": "Cook the long beans",
-      "d": "Raw beans, long beans included, contain lectins that cause vomiting and diarrhoea, and only thorough heat destroys them; there is no evidence that fermenting in a cool brine does. Never eat the pickled long beans straight from the jar: simmer or braise them, covered with a little water, for at least 10 minutes, and 20 to be sure. In a 2019 test in Hangzhou, green beans boiled for 10 minutes still held some lectin, and none after 20. The Hong Kong Centre for Food Safety lists long beans among the beans that have caused this poisoning."
+      "k": "tip",
+      "t": "Pickled long beans",
+      "d": "Pickled long beans (酸豆角, suān dòujiǎo) are a Sichuan classic, but raw beans contain lectins that only thorough heat destroys, so they stay out of this jar of ready-to-eat pickles. If you pickle them, use a jar of their own and always braise them, covered with a little water, for at least 10 minutes, 20 to be sure, before eating."
     },
     {
       "k": "original",

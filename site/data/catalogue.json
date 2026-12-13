@@ -71,6 +71,7 @@
     "pakchoi": {"n":"Pak choi","s":"Fresh produce","u":"g"},
     "gailan": {"n":"Gai lan (芥兰, Chinese broccoli)","s":"Fresh produce","u":"g"},
     "softgreens": {"n":"Pea shoots or spinach","s":"Fresh produce","u":"g"},
+    "snowpeas": {"n":"Snow peas or sugar snaps","s":"Fresh produce","u":"g"},
     "garlic": {
       "n": "Garlic cloves",
       "s": "Fresh produce",
