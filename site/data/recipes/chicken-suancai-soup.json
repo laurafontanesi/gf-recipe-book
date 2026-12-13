@@ -147,11 +147,11 @@
       "t": "Cut the pickled greens",
       "a": 4,
       "w": 0,
-      "x": "Drain {greens} and cut them into fine slivers, to match the chicken.",
+      "x": "Rinse {greens} and taste a piece; if it is very salty, soak the greens in cold water for 10 minutes. Drain them and cut them into fine slivers, to match the chicken.",
       "by": {
         "main": {
-          "pork": {"x":"Drain {greens} and cut them into fine slivers, to match the pork."},
-          "noodles": {"x":"Drain {greens} and cut them into fine slivers."}
+          "pork": {"x":"Rinse {greens} and taste a piece; if it is very salty, soak the greens in cold water for 10 minutes. Drain them and cut them into fine slivers, to match the pork."},
+          "noodles": {"x":"Rinse {greens} and taste a piece; if it is very salty, soak the greens in cold water for 10 minutes. Drain them and cut them into fine slivers."}
         }
       }
     },
@@ -189,12 +189,11 @@
     }
   ],
   "notes": [
-    {
-      "k": "estimate",
-      "t": "Estimated times",
-      "d": "The 15 minutes of marinating, the couple of minutes of simmering and the 20 to 30 minutes of soaking come from the book. The time to heat the stock, the other step times, the amount of noodles and the same marinade for pork are estimates."
-    }
+    {"k":"estimate","t":"Estimated times","d":"The 15 minutes of marinating, the couple of minutes of simmering and the 20 to 30 minutes of soaking come from the book. The time to heat the stock, the other step times, the amount of noodles and the same marinade for pork are estimates."},
+    {"k":"tip","t":"Leaves and stems","d":"Sichuan pickled mustard greens are the whole plant, and both parts go in: the stems add crunch, and the leaves may give the broth more flavour, so try a larger share of leaves."},
+    {"k":"tip","t":"A deeper broth","d":"Everyday Sichuan versions fry the pickled greens in a little oil for a minute or two before adding the stock, then simmer them for about 10 minutes, for a stronger and tangier broth (China Sichuan Food)."}
   ],
-  "history": null,
+  "by": {"main":{"chicken":{"status":["ok","Tested"]}}},
+  "history": [["1","Dec 2026","Cooked with chicken, with a mix of leaves and stems","Very tasty"],["2","13 Dec 2026","Greens rinsed and tasted first; tips on leaves and stems and on a deeper broth","Not yet tested"]],
   "svg": "chicken-suancai-soup.svg"
 }

@@ -95,7 +95,7 @@
       "note": "4 to 5 tbsp",
       "g": "Greens",
       "t": "# water",
-      "when": {"green":["choy","pak","gai"]}
+      "when": {"green":["choy","gai"]}
     },
     "oil": {"q":2,"u":"tbsp","n":"Neutral oil","g":"Aromatics","t":"# neutral oil","buy":["oil",30]},
     "garlic": {"q":5,"u":"","n":"Garlic cloves","g":"Aromatics","t":"# garlic clove|# garlic cloves","buy":["garlic",5]},
@@ -211,7 +211,7 @@
       "by": {
         "green": {
           "pak": {
-            "x": "Turn the heat up to medium-high. Add the pak choi, cut side down, with {sherry} and {water}. Do not salt yet, since salt draws water out of the greens and makes them soggy."
+            "x": "Turn the heat up to medium-high. Add the pak choi, cut side down, with {sherry}; it needs no water, since it gives off enough under the lid. Do not salt yet, since salt draws water out of the greens and makes them soggy."
           },
           "soft": {
             "t": "Stir-fry the greens",
@@ -268,13 +268,7 @@
       "d": "The same 2 tbsp of oil (1 to fry the garlic, 1 at the end for shine) and no water: the greens steam in their own moisture in a hot wok."
     }
   ],
-  "history": [
-    [
-      "1",
-      "7 Dec 2026",
-      "Garlic and ginger in a little oil, then the greens steamed with a few spoons of water under the lid; replaces blanched choy sum with hot oil and 3 tbsp soy sauce",
-      "Not yet tested"
-    ]
-  ],
+  "by": {"green":{"pak":{"status":["ok","Tested"]}}},
+  "history": [["1", "7 Dec 2026", "Garlic and ginger in a little oil, then the greens steamed with a few spoons of water under the lid; replaces blanched choy sum with hot oil and 3 tbsp soy sauce", "Cooked with pak choi in Dec 2026: good, but watery, since pak choi gives off enough water under the lid"], ["2", "13 Dec 2026", "No water for pak choi", "Not yet tested"]],
   "svg": "garlic-greens.svg"
 }

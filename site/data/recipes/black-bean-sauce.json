@@ -21,9 +21,9 @@
     "url": "https://www.chinasichuanfood.com/black-bean-sauce-homemade-spicy-version/"
   },
   "intro": "Garlicky fermented black beans in chili oil, with peanuts and sesame: a homemade version of Lao Gan Ma's black beans in chili oil. Eat it with rice or noodles, or add a spoonful to the poached beef broth.",
-  "facts": [["Makes","about 230 ml (1 ice-cube tray)"],["Keeps","4 days in the fridge; frozen cubes best within 3 months (an estimate)"]],
+  "facts": [["Makes","about 230 ml (about 8 large ice cubes)"],["Keeps","4 days in the fridge; frozen cubes best within 3 months (an estimate)"]],
   "ahead": ["Let it rest 1 to 2 days in the fridge before eating, so the flavours blend."],
-  "equip": ["wok or frying pan","small jar","silicone ice-cube tray with a lid, 24 cubes of about 10 ml"],
+  "equip": ["wok or frying pan","small jar","silicone ice-cube tray with a lid, cubes of about 30 ml"],
   "groups": ["Main","Seasoning"],
   "I": {
     "beans": {
@@ -116,7 +116,7 @@
       "a": 5,
       "w": 0,
       "dep": ["s4"],
-      "x": "Spoon what you will not eat within the 4 days into the ice-cube tray, about 2 tsp per cube, close the lid and freeze. Once frozen, move the cubes to a closed box with the date on it, and thaw what you need in the fridge."
+      "x": "Spoon what you will not eat within the 4 days into the ice-cube tray, about 2 tbsp per cube, close the lid and freeze. Once frozen, move the cubes to a closed box with the date on it, and thaw what you need in the fridge."
     }
   ],
   "notes": [

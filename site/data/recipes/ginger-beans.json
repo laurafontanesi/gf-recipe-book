@@ -1,23 +1,32 @@
 {
   "id": "ginger-beans",
-  "short": "Green beans in ginger sauce",
+  "short": "Ginger snow peas or beans",
   "cat": "Starters",
   "also": ["Sides"],
   "cuisine": "Chinese",
   "main": ["Vegetables"],
   "col": "#7A9A3A",
-  "title": "Green beans in ginger sauce",
-  "native": {"t":"姜汁豇豆","r":"jiāngzhī jiāngdòu","m":"\"ginger-juice yard-long beans\""},
+  "title": "Snow peas or beans in ginger sauce",
+  "native": {"t":"姜汁荷兰豆","r":"jiāngzhī hélándòu","m":"\"ginger-juice snow peas\""},
   "status": ["new","To test"],
   "base": 4,
   "step": 1,
   "yu": ["person","people"],
   "source": {"t":"Haricots verts in ginger sauce","by":"Fuchsia Dunlop, Land of Plenty, pp. 150–151"},
-  "intro": "Crisp-tender beans in a light dressing of finely chopped ginger, stock, a little black vinegar and sesame oil. Sichuan cooks use yard-long beans; haricots verts or green beans work just as well. The dressing also suits snow peas, spinach or cold chicken.",
+  "intro": "Crisp snow peas or sugar snaps in a light dressing of finely chopped ginger, stock, a little black vinegar and sesame oil. Sichuan cooks use yard-long beans, but beans must be cooked through, so in the bean versions they come out soft rather than crisp. The dressing also suits spinach or cold chicken.",
   "facts": [["Base recipe","4 people as a starter with one other dish"]],
-  "ahead": ["The beans can be blanched and the sauce mixed in advance; pour the sauce over just before serving."],
+  "ahead": ["The vegetables can be cooked and the sauce mixed in advance; pour the sauce over just before serving."],
   "equip": ["large pot","colander","small bowl","serving dish"],
   "opts": [
+    {
+      "id": "veg",
+      "n": "Which vegetable?",
+      "c": [
+        {"id":"snow","n":"Snow peas or sugar snaps","d":"Flat pods (荷兰豆, hélándòu) or plump sugar snaps, from any supermarket: crisp after 1 to 2 minutes.","svg":"bean-snowpea.svg"},
+        {"id":"green","n":"Green beans","d":"Ordinary green beans or haricots verts (四季豆, sìjìdòu): soft, as they must cook for about 10 minutes.","svg":"bean-green.svg"},
+        {"id":"long","n":"Long beans","d":"Yard-long beans (豇豆, jiāngdòu), as in the original, from Asian shops: soft, as they must cook for about 10 minutes.","svg":"bean-long.svg"}
+      ]
+    },
     {
       "id": "stock",
       "n": "Sauce base",
@@ -27,18 +36,18 @@
       ]
     }
   ],
-  "groups": ["Beans","Sauce"],
+  "groups": ["Vegetables","Sauce"],
   "I": {
     "beans": {
-      "q": 500,
+      "q": 400,
       "u": "g",
-      "n": "Green beans",
-      "note": "or haricots verts or yard-long beans",
-      "g": "Beans",
-      "t": "# green beans",
-      "buy": ["greenbeans",500]
+      "n": "Snow peas or sugar snaps",
+      "g": "Vegetables",
+      "t": "# snow peas or sugar snaps",
+      "buy": ["snowpeas",400],
+      "by": {"veg":{"green":{"q":500,"n":"Green beans","note":"or haricots verts","t":"# green beans","buy":["greenbeans",500]},"long":{"q":500,"n":"Long beans","t":"# long beans","buy":["longbeans",500]}}}
     },
-    "wsalt": {"q":1,"u":"tbsp","n":"Salt, for the blanching water","g":"Beans","t":"# salt","buy":["salt",3]},
+    "wsalt": {"q":1,"u":"tbsp","n":"Salt, for the cooking water","g":"Vegetables","t":"# salt","buy":["salt",3]},
     "ginger": {
       "q": 4,
       "u": "tsp",
@@ -53,6 +62,7 @@
       "u": "tbsp",
       "n": "Chicken stock",
       "g": "Sauce",
+      "note": "or chicken bouillon powder dissolved in hot water as its label says",
       "t": "# chicken stock",
       "buy": ["chickenstock",45],
       "when": {"stock":"stock"}
@@ -72,7 +82,7 @@
   },
   "scaleNote": "",
   "steps": [
-    {"id":"j0","t":"Trim the beans","a":5,"w":0,"x":"Trim {beans} and cut them into 5 cm sections."},
+    {"id":"j0","t":"Trim the vegetables","a":5,"w":0,"x":"Trim {beans}: snap off the stalk ends and pull away any strings.","by":{"veg":{"green":{"t":"Trim the beans","x":"Trim {beans} and cut them into 5 cm sections."},"long":{"t":"Trim the beans","x":"Trim {beans} and cut them into 5 cm sections."}}}},
     {
       "id": "j1",
       "t": "Bring the water to a boil",
@@ -83,12 +93,13 @@
     },
     {
       "id": "j2",
-      "t": "Blanch the beans",
-      "a": 3,
-      "w": 3,
+      "t": "Blanch the snow peas",
+      "a": 2,
+      "w": 2,
       "wl": "boiling",
       "dep": ["j0","j1"],
-      "x": "Add the beans, return quickly to a boil and cook for 2 to 3 minutes, until just crisp-tender. Rinse immediately under cold running water, shake dry in a colander and arrange neatly on a serving dish."
+      "x": "Add the snow peas, return quickly to a boil and cook for 1 to 2 minutes, until bright green and just crisp-tender. Rinse immediately under cold running water, shake well in a colander, pat dry with a clean towel so the sauce does not turn watery, and arrange neatly on a serving dish.",
+      "by": {"veg":{"green":{"t":"Boil the beans","a":2,"w":10,"x":"Add the beans, return to a boil and cook for about 10 minutes, until olive green and tender all through, with no raw, beany taste. Rinse under cold running water, shake well in a colander, pat dry with a clean towel so the sauce does not turn watery, and arrange on a serving dish."},"long":{"t":"Boil the beans","a":2,"w":10,"x":"Add the beans, return to a boil and cook for about 10 minutes, until olive green and tender all through, with no raw, beany taste. Rinse under cold running water, shake well in a colander, pat dry with a clean towel so the sauce does not turn watery, and arrange on a serving dish."}}}
     },
     {
       "id": "j3",
@@ -111,14 +122,19 @@
       "w": 0,
       "dep": ["j2","j3"],
       "last": 1,
-      "x": "Pour the sauce over the beans and serve."
+      "x": "Pour the sauce over the vegetables and serve."
     }
   ],
   "notes": [
     {
+      "k": "why",
+      "t": "Why snow peas",
+      "d": "Raw and undercooked beans contain lectins that cause vomiting and diarrhoea, and the 2 to 3 minutes of boiling in the book are far shorter than the BfR advises. Snow peas and sugar snaps contain only small amounts of lectins: the BfR says sugar snaps and peas can even be eaten raw in moderation, so a short blanch is enough."
+    },
+    {
       "k": "original",
       "t": "The original recipe",
-      "d": "Fuchsia Dunlop uses Chinkiang or Chinese black vinegar and chicken stock."
+      "d": "Fuchsia Dunlop uses yard-long beans or haricots verts, boiled for only 2 to 3 minutes, with Chinkiang or Chinese black vinegar and chicken stock."
     },
     {
       "k": "tip",
@@ -128,9 +144,74 @@
     {
       "k": "estimate",
       "t": "Estimated times",
-      "d": "The 2 to 3 minutes of boiling come from the book; the other step times are estimates."
+      "d": "The 400 g and the 1 to 2 minutes for snow peas are estimates; the book boils beans for 2 to 3 minutes. The other step times are estimates too."
     }
   ],
-  "history": null,
+  "by": {
+    "veg": {
+      "green": {
+        "status": ["ok","Tested"],
+        "native": {
+          "t": "姜汁四季豆",
+          "r": "jiāngzhī sìjìdòu",
+          "m": "\"ginger-juice four-season beans\""
+        },
+        "intro": "Green beans or haricots verts, boiled until soft all through, in a light dressing of finely chopped ginger, stock, a little black vinegar and sesame oil. Beans must be cooked through, so they are soft rather than crisp; for crunch, choose snow peas.",
+        "notes": [
+          {
+            "k": "warning",
+            "t": "Cook the beans through",
+            "d": "Raw and undercooked beans, green beans and long beans alike, contain lectins that cause vomiting and diarrhoea. The BfR advises boiling fresh beans for 30 minutes and finds that 10 to 15 minutes at 100 °C destroys the lectins; in a test of long beans, some lectin was left after 10 minutes of boiling and none after 20. So boil them at a full boil for at least 10 minutes, never less, until olive green and tender all through. For crisp beans, choose snow peas."
+          },
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop uses yard-long beans or haricots verts, boiled for only 2 to 3 minutes, with Chinkiang or Chinese black vinegar and chicken stock."
+          },
+          {
+            "k": "tip",
+            "t": "Fresh ginger only",
+            "d": "Use only fresh, tender, fragrant ginger, or the dressing falls flat. Chop it very finely and evenly."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 10 minutes of boiling follow food-safety advice for beans, in place of the book's 2 to 3 minutes; the other step times are estimates."
+          }
+        ]
+      },
+      "long": {
+        "native": {
+          "t": "姜汁豇豆",
+          "r": "jiāngzhī jiāngdòu",
+          "m": "\"ginger-juice yard-long beans\""
+        },
+        "intro": "Yard-long beans, as Sichuan cooks use them, boiled until soft all through, in a light dressing of finely chopped ginger, stock, a little black vinegar and sesame oil. Beans must be cooked through, so they are soft rather than crisp; for crunch, choose snow peas.",
+        "notes": [
+          {
+            "k": "warning",
+            "t": "Cook the beans through",
+            "d": "Raw and undercooked beans, green beans and long beans alike, contain lectins that cause vomiting and diarrhoea. The BfR advises boiling fresh beans for 30 minutes and finds that 10 to 15 minutes at 100 °C destroys the lectins; in a test of long beans, some lectin was left after 10 minutes of boiling and none after 20. So boil them at a full boil for at least 10 minutes, never less, until olive green and tender all through. For crisp beans, choose snow peas."
+          },
+          {
+            "k": "original",
+            "t": "The original recipe",
+            "d": "Fuchsia Dunlop uses yard-long beans or haricots verts, boiled for only 2 to 3 minutes, with Chinkiang or Chinese black vinegar and chicken stock."
+          },
+          {
+            "k": "tip",
+            "t": "Fresh ginger only",
+            "d": "Use only fresh, tender, fragrant ginger, or the dressing falls flat. Chop it very finely and evenly."
+          },
+          {
+            "k": "estimate",
+            "t": "Estimated times",
+            "d": "The 10 minutes of boiling follow food-safety advice for beans, in place of the book's 2 to 3 minutes; the other step times are estimates."
+          }
+        ]
+      }
+    }
+  },
+  "history": [["1","Dec 2026","Cooked with green beans, boiled and rinsed as written","Good; the sauce stayed watery"],["2","13 Dec 2026","Vegetables patted dry; bouillon powder as an option for the stock","Not yet tested"]],
   "svg": "ginger-beans.svg"
 }

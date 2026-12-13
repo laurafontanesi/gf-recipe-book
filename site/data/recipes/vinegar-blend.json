@@ -7,7 +7,7 @@
   "col": "#4A2A2A",
   "title": "Black vinegar blend",
   "native": {"t":"香醋","r":"xiāngcù","m":"\"fragrant vinegar\": Chinese black vinegar, which this blend replaces"},
-  "status": ["new","To test"],
+  "status": ["ok","Tested"],
   "base": 1,
   "step": 1,
   "yu": ["batch (about 4 tbsp)","batches (about 4 tbsp each)"],
@@ -104,6 +104,6 @@
     {"k":"tip","t":"How to use it","d":"Use it wherever a recipe asks for Chinkiang or black vinegar."},
     {"k":"estimate","t":"Untested blend","d":"The rounded blend is untested; taste and adjust."}
   ],
-  "history": [["1","7 Dec 2026","Rounded blend and the simple 1:1 version","Not yet tested"]],
+  "history": [["1","7 Dec 2026","Rounded blend and the simple 1:1 version","Cooked in Dec 2026: good"]],
   "svg": "vinegar-blend.svg"
 }
