@@ -11,17 +11,20 @@ function renderChoose(){
     ${r.opts?`<div class="tags">Version: ${esc(verName(r))} · <a href="#${r.id}">change</a></div>`:""}
     <div class="diets">${DIETS.filter(d=>r.diets[d.id]).map(d=>`<span class="dt" title="${esc(dietLabel(d,r.diets[d.id]))}">${esc(d.n)}${r.diets[d.id].check.length||r.diets[d.id].without.length?"*":""}</span>`).join("")}</div>
     <div class="act"><label class="pick"><input type="checkbox" data-choose="${r.id}"${S.chosen[r.id]?" checked":""}>Cook today</label>${stepper(r)}</div>
+    ${subBox(r)}
     <a href="#${r.id}" style="font:400 14px var(--font-label)">Open the recipe</a>
   </article>`).join("");
-  const c=chosen();
-  $("gosum").textContent=c.length?`Chosen: ${c.map(r=>`${amount(N(r),"")} ${yl(r,N(r))} of ${r.short.toLowerCase()}`).join(", ")}.`:"No recipes chosen yet.";
+  const c=chosen(),subs=cooking().filter(r=>!S.chosen[r.id]);
+  const said=rs=>rs.map(r=>`${SUBN[r.id]?batchLabel(r,N(r)):amount(N(r),"")+" "+yl(r,N(r))} of ${r.short.toLowerCase()}`).join(", ");
+  $("gosum").textContent=c.length?`Chosen: ${said(c)}.${subs.length?` Also making: ${said(subs)}.`:""}`:"No recipes chosen yet.";
   $("n-chosen").textContent=c.length?`(${c.length})`:"";
 }
 
-/* View 2: shopping list */
+/* View 2: shopping list. The chosen recipes and the ticked sub-recipes; an ingredient made by a recipe that is being
+   cooked is not bought (its buy is the shop-bought fallback). */
 function shopItems(){
-  const m={};
-  chosen().forEach(r=>{const k=K(r);Object.values(r.I).forEach(it=>{if(!it.buy)return;const[id,q]=it.buy;(m[id]=m[id]||{q:0,for:new Set()}).q+=q*k;m[id].for.add(r.short.toLowerCase())})});
+  const m={},rs=cooking(),made=new Set(rs.map(r=>r.id));
+  rs.forEach(r=>{const k=K(r);Object.values(r.I).forEach(it=>{if(!it.buy||made.has(it.rec))return;const[id,q]=it.buy;(m[id]=m[id]||{q:0,for:new Set()}).q+=q*k;m[id].for.add(r.short.toLowerCase())})});
   return m;
 }
 function renderShop(){

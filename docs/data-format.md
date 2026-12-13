@@ -1,11 +1,12 @@
 # Data format
 
-The page reads these files when it opens. Everything about a recipe lives in its own file in `site/data/recipes/`.
+Everything about a recipe lives in its own file in `site/data/recipes/`. The page does not read these files one by one: it reads `site/data/book.json`, a bundle built from all of them (and from the drawings) by `scripts/build_book.py`. Run the script after every change to `site/data/` or `site/icons/`; the tests fail while the bundle is out of date.
 
 ## Files
 
 | File | Holds |
 |---|---|
+| `site/data/book.json` | the bundle the page loads: every file below joined as `site/js/data.js` needs them, with each drawing in place of its file name, and `built`, a hash of the source files. Generated, never edited by hand. |
 | `site/data/catalogue.json` | `sections`: supermarket sections in shop order, each `{n: name, icon: file in icons/}`; `items`: the shopping catalogue |
 | `site/data/cuisines.json` | the cuisines a recipe can belong to, in the order the filter shows them |
 | `site/data/mains.json` | the main ingredients a recipe can have, in the order the filter shows them |
@@ -38,6 +39,7 @@ Example: `{"per": 75, "round": "round", "min": 1, "text": "about {n} medium"}` t
 - `id` (same as the file name), `short` (column name in the plan), `cat` (one name from `categories.json`: the main course, shown on the card and used for sorting), `also?` (other courses the dish fits, names from `categories.json`; the Course filter finds the recipe under each), `cuisine?` (one name from `cuisines.json`), `main` (names from `mains.json`: what the dish is made of, including a meat or fish used in a real amount in any version; empty for sauces, spice mixes and bakes), `col` (column colour), `title`, `native?: {t: name in the original language, r?: romanisation (e.g., pinyin), m?: meaning, lang?: language code, default "zh"}`, `svg` (file in icons/).
 - `status`: `["ok", "Tested"]` or `["new", "To test"]`, nothing more: dates and verdicts go in `history`. Diets and times are computed, never typed.
 - `base`, `step`, `yu`: default amount, stepper increment, `["unit", "units"]`. Lunch or dinner: 4, 1, people; cake: 1, 0.5, cakes; tray: 1, 0.5, large trays.
+- `makes?: {q, u, min}`: for a recipe that another recipe's ingredient links to with `rec`, what `base` of it yields (`q` in `u`: `ml`, `tsp`, `tbsp` or `g`) and the smallest batch worth making, as a fraction of `base` (`min`, up to 1: chili oil cannot be fried for two teaspoons, so 1; a vinegar blend can be stirred in quarters, so 0.25). The tests require it on every recipe linked by `rec`, with a unit that converts to each linking ingredient's unit (spoons and millilitres between them, grams only to grams).
 - `source?: {t: title, by?: author or site, url?}`: where the recipe comes from, shown under the intro as "Adapted from ...". The intro says what was changed.
 - `intro`, `facts: [[label, value]]`, `ahead: [to prepare in advance]`, `equip: [equipment]`, `scaleNote`, `notes: [{k: type, t: title, d: text}]` (notes for this recipe only, shown with the general notes; tips that do not change the recipe), `history: [[version, date, changes, result]]`, or `null` until the recipe is first cooked (an empty list would show an empty table). Every recipe has all these fields: a missing list stops the page.
 - `groups`: ingredient group names, in order.
@@ -46,7 +48,7 @@ Example: `{"per": 75, "round": "round", "min": 1, "text": "about {n} medium"}` t
   - In `t`, `#` is the scaled amount and `a|b` is singular|plural.
   - Leave out `buy` for an item already bought under another key (e.g., lemon juice from the lemon).
   - `opt: 1` marks an ingredient that can simply be skipped; it never rules out a diet.
-  - `rec` links the ingredient to the recipe that makes it: its row shows "make it: …", and that recipe shows "Used in: …".
+  - `rec` links the ingredient to the recipe that makes it: its row shows "make it: …", and that recipe shows "Used in: …". When the recipe is ticked "Cook today", each such ingredient (unless `opt`) adds an "Also make" line under the card and on the recipe page, with the amount needed. Ticked, the maker joins the shopping list (in place of the ingredient's `buy`, which is the shop-bought fallback) and the cooking plan, finished before the first step that uses it; the batch is "just enough" (the need, rounded up to a quarter of `base` and never below `makes.min`) or "a full batch" (whole `base` amounts), the choice offered only when `makes.min` is below 1. A maker whose own plan lasts a day or more (its total from the step times, never typed) is made ahead: it stays on the shopping list, and "Before you start" says how many days before to start it instead of putting it into today's plan. The page keeps the answers in this browser as `S.sub[maker id]`, `"need"` or `"batch"`.
 - `steps`: `{id, t: title, a: hands-on minutes, w: hands-off minutes, wl: label for the wait, dep: [step ids], x: text}`.
   - `x` names every ingredient it uses as `{key}`, so the amount appears in the step.
   - Oven: `pre: 1` with `temp` for preheating (claims the oven), `ov: 1` for steps in the oven, `rel: 1` on the last one (frees the oven).

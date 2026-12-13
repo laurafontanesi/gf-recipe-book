@@ -11,6 +11,7 @@
   "base": 1,
   "step": 1,
   "yu": ["batch (about 3 tbsp)","batches (about 3 tbsp each)"],
+  "makes": {"q": 3, "u": "tbsp", "min": 0.5},
   "intro": "A homemade five-spice blend of star anise, Sichuan pepper, fennel, cloves and cassia, for the black bean sauce and other braises and marinades.",
   "facts": [["Makes","about 3 tbsp"],["Keeps","2 to 3 months, airtight and dark"]],
   "ahead": [],

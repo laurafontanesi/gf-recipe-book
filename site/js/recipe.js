@@ -17,6 +17,7 @@ function renderRecipe(r){
   <ul class="facts">${r.facts.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join("")}<li><b>Hands-on</b>${r.hands} min</li><li><b>${r.oven?"Total, with cooling":"Total"}</b>${hm(r.total)}</li></ul>
   <p style="margin:-8px 0 20px;max-width:80ch"><span class="sec">Suitable for:</span> ${esc(DIETS.filter(d=>r.diets[d.id]).map(d=>dietLabel(d,r.diets[d.id])).join("; ")||"none of the listed diets")}.</p>
   <div class="go" style="margin:0 0 22px"><label class="pick"><input type="checkbox" data-choose="${r.id}"${S.chosen[r.id]?" checked":""}>Cook today</label>${stepper(r)}</div>
+  ${subBox(r)}
   ${opts}
   <div class="adv"><h3>Before you start</h3><ul>${r.ahead.map(a=>`<li>${esc(a)}</li>`).join("")}<li>Equipment: ${esc(r.equip.join(", "))}.</li></ul></div>
   <div class="two"><div class="ing"><h3>Ingredients</h3>${ing}<p class="scalenote">The amount you set changes the quantities here and in the method, not the times. ${esc(r.scaleNote)}</p></div>

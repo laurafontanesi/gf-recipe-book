@@ -2,9 +2,11 @@
    schedule(recipes) places every step of the chosen recipes in time (minutes from the start):
    - each step starts as soon as its dependencies are done (prep as early as possible),
    - hands-on steps never overlap, and recipes take turns in the oven (preheating moves next to its first oven step),
-   - steps marked last (cook just before serving) are moved to the end. */
-function schedule(rs){
+   - steps marked last (cook just before serving) are moved to the end,
+   - links {step key: [step keys]} adds dependencies across recipes (a step waits for a sub-recipe's last steps). */
+function schedule(rs,links={}){
   const P=[];rs.forEach(r=>r.steps.forEach((s,i)=>P.push(Object.assign({},s,{r,n:i+1,key:r.id+":"+s.id,deps:(s.dep||[]).map(d=>r.id+":"+d)}))));
+  P.forEach(s=>{for(const d of links[s.key]||[])if(P.some(x=>x.key===d)&&!s.deps.includes(d))s.deps.push(d)});
   const by={};P.forEach(s=>by[s.key]=s);
   const tail=s=>s.tl!==undefined?s.tl:(s.tl=s.a+s.w+Math.max(0,...P.filter(x=>x.deps.includes(s.key)).map(tail)));
   P.forEach(tail);

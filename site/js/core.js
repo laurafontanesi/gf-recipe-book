@@ -1,6 +1,6 @@
 /* Gluten-free Recipe Book: the recipe data, the saved state and what every view needs from them
-   (diets, versions, links between recipes and to the pantry, step text). Needs util.js; the data
-   globals are filled by app.js once data.js has loaded them. */
+   (diets, versions, links between recipes and to the pantry, step text). Needs util.js and, for sub-recipes,
+   subs.js; the data globals are filled by app.js once data.js has loaded them. */
 let SECTIONS,SICON,C,DIETS,CATEGORIES,CUISINES,MAINS,KINDS,NOTES,R,COMBOS,PANTRY;
 /* Diet status per recipe: fail, or ok with label checks and optional items to leave out */
 function dietOf(r,d){
@@ -14,10 +14,11 @@ function dietOf(r,d){
 }
 const dietLabel=(d,s)=>d.n+(s.without.length?` without the ${s.without.join(" and ")}`:"")+(s.check.length?` (check the label: ${s.check.join(", ")})`:"");
 /* State, kept in this browser only */
-let S={chosen:{},n:{},have:{},ticks:{},opt:{}};
+let S={chosen:{},n:{},have:{},ticks:{},opt:{},sub:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem("rb-state")||"{}"))}catch(e){}
 const save=()=>{try{localStorage.setItem("rb-state",JSON.stringify(S))}catch(e){}};
-const N=r=>S.n[r.id]||r.base, K=r=>N(r)/r.base, yl=(r,n)=>n>1?r.yu[1]:r.yu[0];
+/* How much of r is made: the stepper's amount, or for a sub-recipe the batch worked out in subs.js (SUBN) */
+const N=r=>SUBN[r.id]||S.n[r.id]||r.base, K=r=>N(r)/r.base, yl=(r,n)=>n>1?r.yu[1]:r.yu[0];
 const chosen=()=>R.filter(r=>S.chosen[r.id]);
 const tk=(key,store)=>`data-${store}="${esc(key)}"${S[store==="tick"?"ticks":"have"][key]?" checked":""}`;
 
@@ -62,5 +63,5 @@ function stepText(r,x){
   const k=K(r);
   return esc(x).replace(/\{(\w+)\}/g,(m,key)=>{const it=r.I[key];if(!it)return m;const q=it.q*k,[s,p]=it.t.split("|");return `<span class="amt">${esc((q>1&&p?p:s).replace("#",amount(q,it.u)))}</span>`});
 }
-const stepper=r=>`<span class="stepper" role="group" aria-label="How much to make">Makes<button type="button" data-r="${r.id}" data-d="-1" aria-label="Fewer">−</button><input type="number" data-n="${r.id}" value="${N(r)}" min="${r.step}" step="${r.step}" inputmode="decimal" aria-label="How much to make"><button type="button" data-r="${r.id}" data-d="1" aria-label="More">+</button><span data-y="${r.id}">${esc(yl(r,N(r)))}</span></span>`;
+const stepper=r=>SUBN[r.id]?`<span class="stepper sub" title="Set under the recipe that needs it">Makes <b>${esc(batchLabel(r,N(r)))}</b> for ${esc(chosen().filter(x=>Object.values(x.I).some(i=>i.rec===r.id)).map(x=>x.short.toLowerCase()).join(", "))}</span>`:`<span class="stepper" role="group" aria-label="How much to make">Makes<button type="button" data-r="${r.id}" data-d="-1" aria-label="Fewer">−</button><input type="number" data-n="${r.id}" value="${N(r)}" min="${r.step}" step="${r.step}" inputmode="decimal" aria-label="How much to make"><button type="button" data-r="${r.id}" data-d="1" aria-label="More">+</button><span data-y="${r.id}">${esc(yl(r,N(r)))}</span></span>`;
 

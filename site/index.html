@@ -6,6 +6,8 @@
 <title>Gluten-free Recipe Book</title>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts-data.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="fonts-data.css"></noscript>
 </head>
 <body>
 
@@ -76,13 +78,14 @@
   <div class="sheet">
     <h2>Pantry</h2>
     <p class="lede">The shop-bought basics of each cuisine and whether they are safe for a coeliac: what contains gluten, what to check on the label, and what this book makes at home instead. Each card links to the recipes that use it.</p>
+    <div class="filters"><input type="search" id="pq" placeholder="Search the pantry: name, Chinese name, brand" aria-label="Search the pantry"></div>
     <div id="pantry"></div>
   </div>
 </section>
 
 <section data-view="recipe" hidden><div class="sheet" id="recipe"></div></section>
 <p class="voicepick" id="voicepick" hidden><label>Chinese voice <select id="voice"></select></label></p>
-<p style="font:300 13px var(--font-label);color:var(--muted);text-align:center">Last updated 8 December 2026</p>
+<p style="font:300 13px var(--font-label);color:var(--muted);text-align:center">Last updated 13 December 2026</p>
 </main>
 
 <script src="js/data.js"></script>
@@ -90,6 +93,7 @@
 <script src="js/pantry.js"></script>
 <script src="js/util.js"></script>
 <script src="js/core.js"></script>
+<script src="js/subs.js"></script>
 <script src="js/filters.js"></script>
 <script src="js/lists.js"></script>
 <script src="js/cook.js"></script>

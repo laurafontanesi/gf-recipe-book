@@ -43,6 +43,8 @@ input:checked~.tx{text-decoration:line-through;opacity:.55}
 .empty{font:400 16px var(--font-label);color:var(--muted);padding:18px 0}
 .stepper{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font:400 15px var(--font-label)}
 .stepper button{min-height:44px;min-width:44px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;font-size:20px;line-height:1}
+.stepper.sub{min-height:44px;color:var(--muted)}
+.stepper.sub b{color:var(--ink);font-weight:500}
 .stepper input{width:70px;min-height:44px;font:500 16px var(--font-ui);text-align:center;border:1px solid #C9AE95;border-radius:8px;background:#FFFFFF;color:#3A2A22}
 [hidden]{display:none!important}
 
@@ -87,6 +89,14 @@ input:checked~.tx{text-decoration:line-through;opacity:.55}
 .rc .act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
 .pick{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font:500 15px var(--font-label)}
 .pick input{transform:none}
+/* "Also make" box: the sub-recipes a chosen recipe needs, each with its batch choice */
+.subs{display:flex;flex-direction:column;gap:6px;margin:4px 0 2px;padding:8px 12px;border:1px dashed var(--line);border-radius:8px;background:var(--cream-soft)}
+.sub{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.sub .pick{min-height:36px;padding:0 10px;border-color:transparent;background:transparent}
+.sub small{font:300 14px var(--font-label);color:var(--muted)}
+.subopt{display:inline-flex;flex-wrap:wrap;gap:4px 12px;font:400 14px var(--font-label);color:var(--ink)}
+.subopt label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.sub .ahead{color:var(--rust);font-weight:400}
 .go{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:22px;padding:14px 16px;border-radius:10px;background:var(--cream-soft);border:1px solid var(--line)}
 .notegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
 .note{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--cream-soft)}

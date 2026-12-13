@@ -11,6 +11,7 @@
   "base": 1,
   "step": 1,
   "yu": ["batch (about 4 tbsp)","batches (about 4 tbsp each)"],
+  "makes": {"q": 60, "u": "ml", "min": 0.25},
   "opts": [
     {
       "id": "style",

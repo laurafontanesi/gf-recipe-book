@@ -220,6 +220,24 @@ class Recipes(unittest.TestCase):
                     self.assertIn(it["rec"], RECIPES, f"{rid}: {key}")
                     self.assertNotEqual(it["rec"], rid, f"{rid}: {key} links to itself")
 
+    def test_makers_say_what_they_make(self):
+        """A recipe that another recipe's ingredient links to (rec) has makes: {q, u, min}, so the page can offer to
+        make it in the right batch. q is positive, u is ml, tsp, tbsp or g, and min is a fraction of the base up to 1.
+        Every linking ingredient's unit converts to the maker's: spoons and millilitres between them, grams only to grams."""
+        spoons = {"ml", "tsp", "tbsp"}
+        for rid, r in RECIPES.items():
+            for key, it in r["I"].items():
+                if "rec" not in it:
+                    continue
+                maker = RECIPES[it["rec"]]
+                self.assertIn("makes", maker, f"{it['rec']} is made for {rid} but has no 'makes'")
+                m = maker["makes"]
+                self.assertGreater(m["q"], 0, it["rec"])
+                self.assertIn(m["u"], spoons | {"g"}, it["rec"])
+                self.assertTrue(0 < m["min"] <= 1, f"{it['rec']}: min must be a fraction of the base, up to 1")
+                same = it["u"] == m["u"] or (it["u"] in spoons and m["u"] in spoons)
+                self.assertTrue(same, f"{rid}, {key}: {it['u']} does not convert to {it['rec']}'s {m['u']}")
+
     def test_versions_refer_to_real_options_and_choices(self):
         for rid, r in RECIPES.items():
             choices = {o["id"]: {c["id"] for c in o["c"]} for o in r.get("opts", [])}

@@ -1,5 +1,5 @@
 /* Gluten-free Recipe Book: loads the data, then routes between the views and handles clicks and changes.
-   Loaded last, after util.js, core.js, filters.js, lists.js, cook.js, recipe.js, data.js, planner.js and pantry.js. */
+   Loaded last, after util.js, core.js, subs.js, filters.js, lists.js, cook.js, recipe.js, data.js, planner.js and pantry.js. */
 (async()=>{
 let RB;
 try{RB=await loadRecipeBook()}
@@ -23,7 +23,7 @@ function route(){
 function renderAll(r){
   renderChoose();renderShop();
   if(view==="cook")renderCook();
-  if(view==="pantry")$("pantry").innerHTML=renderPantry(PANTRY,R,esc,zh,PANTRY.pantries.some(t=>t.id===S.pantry)?S.pantry:PANTRY.pantries[0].id);
+  if(view==="pantry")$("pantry").innerHTML=renderPantry(PANTRY,R,esc,zh,PANTRY.pantries.some(t=>t.id===S.pantry)?S.pantry:PANTRY.pantries[0].id,$("pq").value.trim().toLowerCase());
   if(view==="recipe")renderRecipe(r||R.find(x=>x.id===location.hash.slice(1)));
 }
 function setN(r,n){S.n[r.id]=n;save();renderAll()}
@@ -36,11 +36,13 @@ document.addEventListener("change",e=>{
   else if(d.have){if(t.checked)S.have[d.have]=1;else delete S.have[d.have];save();renderShop()}
   else if(d.f){if(t.checked){if(SINGLE.includes(d.f))F[d.f].clear();F[d.f].add(t.value)}else F[d.f].delete(t.value);renderChoose()}
   else if(d.choose){if(t.checked)S.chosen[d.choose]=1;else delete S.chosen[d.choose];save();renderAll()}
+  else if(d.sub){const m=R.find(x=>x.id===d.sub);if(t.checked)S.sub[d.sub]=m.makes.min<1?"need":"batch";else delete S.sub[d.sub];save();renderAll()}
+  else if(d.subn){S.sub[d.subn]=t.value;save();renderAll()}
   else if(d.n){const r=R.find(x=>x.id===d.n);let n=+t.value;if(!(n>0)){n=r.base}setN(r,n)}
   else if(t.id==="sort"){S.sort=t.value;S.desc=false;save();renderChoose()}
   else if(t.id==="start"&&t.value){const[hh,mm]=t.value.split(":").map(Number);startMin=hh*60+mm;renderCook()}
 });
-document.addEventListener("input",e=>{if(e.target.id==="q")renderChoose()});
+document.addEventListener("input",e=>{if(e.target.id==="q")renderChoose();else if(e.target.id==="pq")renderAll()});
 /* An open filter dropdown closes on a click outside it, or on Escape */
 document.addEventListener("click",e=>{document.querySelectorAll(".dd[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});
 document.addEventListener("keydown",e=>{const d=e.key==="Escape"&&document.querySelector(".dd[open]");if(d){d.open=false;d.querySelector("summary").focus()}});
@@ -58,7 +60,7 @@ document.addEventListener("click",e=>{
   else if(b.id==="nowbtn"){const d=new Date();startMin=d.getHours()*60+d.getMinutes();renderCook()}
   else if(b.id==="clearticks"){S.ticks={};save();renderCook()}
   else if(b.id==="clearhave"){S.have={};save();renderShop()}
-  else if(b.id==="startover"){S.chosen={};S.n={};S.have={};S.ticks={};save();renderAll()}
+  else if(b.id==="startover"){S.chosen={};S.n={};S.have={};S.ticks={};S.sub={};save();renderAll()}
   else if(b.id==="copy"){
     const m=shopItems(),txt=SECTIONS.map((sec,si)=>{const its=Object.keys(m).filter(id=>C[id].s===si&&!S.have[id]);return its.length?sec+"\n"+its.map(id=>`- ${C[id].n}: ${amount(m[id].q,C[id].u).replace(/ /g," ")}`).join("\n"):""}).filter(Boolean).join("\n\n");
     navigator.clipboard.writeText(txt||"Nothing left to buy").then(()=>{$("copied").textContent="Copied"},()=>{$("copied").textContent="Copying is blocked here"});

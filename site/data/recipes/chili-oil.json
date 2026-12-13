@@ -11,6 +11,7 @@
   "base": 1,
   "step": 1,
   "yu": ["jar (13 cl)","jars (13 cl each)"],
+  "makes": {"q": 130, "u": "ml", "min": 1},
   "opts": [
     {
       "id": "style",

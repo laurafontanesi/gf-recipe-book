@@ -3,6 +3,9 @@
    in every version, so the links stay in step with the recipes. A card can list kinds (with drawings)
    and tips (choose, use, keep). Needs data.js. */
 
+/* What the pantry search looks in: the card's name, original name and romanisation, what it is, its kinds and its brands */
+const pantryText=p=>[p.n,p.native?.t,p.native?.r,p.what,...(p.kinds||[]).flatMap(k=>[k.n,k.native?.t,k.native?.r]),...(p.brands||[]).map(b=>b.n)].filter(Boolean).join(" ").toLowerCase();
+const pantryFound=(p,q)=>!q||pantryText(p).includes(q);
 /* Recipes that use a pantry item, apart from the recipe that makes it: those with an ingredient that opens this card */
 function pantryUses(p,R,P){
   return R.filter(r=>r.id!==p.rec&&Object.values((r.orig||r).I).some(i=>pantryFor(i,P)===p))
@@ -19,12 +22,14 @@ function shopLine(p,online,label,esc){
   const l=(p.shops||[]).filter(x=>!!x.online===online);
   return l.length?`<p class="pl"><span class="sec">${label}:</span> ${l.map(x=>x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)).join(" · ")}</p>`:"";
 }
-function renderPantry(P,R,esc,zh,cur){
+/* The Pantry tab: the sub-tabs (with "matches of all" counts while a search q is typed), the current tab's line and its cards */
+function renderPantry(P,R,esc,zh,cur,q=""){
   const link=r=>`<a href="#${r.id}">${esc(r.title)}</a>`;
-  const tabs=`<div class="filters ptabs" role="group" aria-label="Pantry">${P.pantries.map(t=>`<button type="button" class="fchip" data-pt="${t.id}" aria-pressed="${t.id===cur}">${esc(t.n)} (${P.items.filter(p=>p.p===t.id).length})</button>`).join("")}</div>`;
+  const count=t=>{const all=P.items.filter(p=>p.p===t.id);return q?`${all.filter(p=>pantryFound(p,q)).length} of ${all.length}`:String(all.length)};
+  const tabs=`<div class="filters ptabs" role="group" aria-label="Pantry">${P.pantries.map(t=>`<button type="button" class="fchip" data-pt="${t.id}" aria-pressed="${t.id===cur}">${esc(t.n)} (${count(t)})</button>`).join("")}</div>`;
   const pt=P.pantries.find(t=>t.id===cur);
   const body=P.sections.map(sec=>{
-    const its=P.items.filter(p=>p.s===sec&&p.p===cur);
+    const its=P.items.filter(p=>p.s===sec&&p.p===cur&&pantryFound(p,q));
     if(!its.length)return "";
     return `<section class="pan"><h3>${esc(sec)}</h3><div class="pgrid">${its.map(p=>{
       const mk=p.rec&&R.find(r=>r.id===p.rec),used=pantryUses(p,R,P),sub=p.gn==="contains",chip=(m,k)=>`<span class="gf ${m[k].c}">${esc(m[k].t)}</span>`;
@@ -42,5 +47,5 @@ function renderPantry(P,R,esc,zh,cur){
         ${p.note?`<p>${zh(p.note)}</p>`:""}
       </article>`}).join("")}</div></section>`;
   }).join("");
-  return tabs+(pt.d?`<p class="lede">${zh(pt.d)}</p>`:"")+(body||`<p class="empty">Nothing here yet.</p>`);
+  return tabs+(pt.d?`<p class="lede">${zh(pt.d)}</p>`:"")+(body||`<p class="empty">${q?"No pantry card matches this search.":"Nothing here yet."}</p>`);
 }

@@ -8,15 +8,16 @@ function card(s){
   return `<div class="card" style="--c:${r.col}"><label><input type="checkbox" ${tk(s.key,"tick")}><span class="tx"><span class="rn">${esc(r.short)}</span><strong><span class="no">${s.n}</span>${esc(s.t)}</strong><p>${stepText(r,s.x)}</p><span class="m">${dur(s)}${s.w?`, until ${clock(s.e)}`:""}</span></span></label></div>`;
 }
 function renderCook(){
-  const rs=chosen();
-  $("cookempty").hidden=rs.length>0;$("cookbody").hidden=!rs.length;
-  if(!rs.length)return;
+  const rs=planned(),links=subLinks();
+  $("cookempty").hidden=chosen().length>0;$("cookbody").hidden=!chosen().length;
+  if(!chosen().length)return;
   $("start").value=clock(0);
-  plan=schedule(rs);
+  plan=schedule(rs,links);
   rs.forEach(r=>plan.filter(s=>s.r===r).sort((x,y)=>x.st-y.st).forEach((s,i)=>s.n=i+1));
   const end=Math.max(...plan.map(s=>s.e)),hands=plan.reduce((t,s)=>t+s.a,0),ov=plan.filter(s=>s.ov);
   $("tiles").innerHTML=[["Start",clock(0)],...(ov.length?[["Out of the oven",clock(Math.max(...ov.map(s=>s.e)))]]:[]),["Ready",clock(end)],["Hands-on",hands+" min"],["Total",hm(end)]].map(([a,b])=>`<div class="tile"><b>${a}</b><span>${b}</span></div>`).join("");
   const ahead=rs.flatMap(r=>r.ahead.map(a=>`<li><span class="rn" style="--c:${r.col}">${esc(r.short)}:</span> ${esc(a)}</li>`));
+  cooking().filter(r=>!rs.includes(r)).forEach(r=>ahead.unshift(`<li><span class="rn" style="--c:${r.col}">Make ahead:</span> start ${esc(batchLabel(r,N(r)))} of <a href="#${r.id}">${esc(r.short.toLowerCase())}</a> about ${aheadDays(r)} day${aheadDays(r)>1?"s":""} before; it is on the shopping list.</li>`));
   COMBOS.filter(c=>c.ids.every(id=>S.chosen[id])).forEach(c=>ahead.push(`<li><span class="rn" style="--c:var(--maroon)">Together:</span> ${esc(c.t)}</li>`));
   const eq=[...new Set(rs.flatMap(r=>r.equip))];
   $("adv").innerHTML=`<h3>Before you start</h3><ul>${ahead.join("")}<li><span class="rn" style="--c:var(--pine)">Equipment:</span> ${esc(eq.join(", "))}.</li></ul>`;
@@ -31,7 +32,7 @@ function renderCook(){
   $("gantt").dataset.span=span;
   /* parallel columns */
   const order=[...plan].sort((a,b)=>a.st-b.st||rs.indexOf(a.r)-rs.indexOf(b.r));
-  let h=`<div class="ch x"></div>`+rs.map(r=>`<div class="ch" style="--c:${r.col}">${esc(r.short)}<small>${esc(amount(N(r),""))} ${esc(yl(r,N(r)))}${r.opts?" · "+esc(verName(r)):""}</small></div>`).join("");
+  let h=`<div class="ch x"></div>`+rs.map(r=>`<div class="ch" style="--c:${r.col}">${esc(r.short)}<small>${esc(SUBN[r.id]?batchLabel(r,N(r)):amount(N(r),"")+" "+yl(r,N(r)))}${r.opts?" · "+esc(verName(r)):""}${S.chosen[r.id]?"":" · for "+esc(chosen().filter(x=>Object.values(x.I).some(i=>i.rec===r.id)).map(x=>x.short.toLowerCase()).join(", "))}</small></div>`).join("");
   const shown=new Set();
   order.forEach(s=>{
     h+=`<div class="tm">${clock(s.st)}</div>`;

@@ -15,6 +15,7 @@
   "base": 1,
   "step": 1,
   "yu": ["batch (230 ml)","batches (230 ml each)"],
+  "makes": {"q": 230, "u": "ml", "min": 0.5},
   "source": {
     "t": "Black Bean Sauce, Homemade Spicy Version",
     "by": "China Sichuan Food",
