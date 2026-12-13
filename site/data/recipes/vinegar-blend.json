@@ -32,6 +32,7 @@
   "by": {
     "style": {
       "simple": {
+        "status": ["new","To test"],
         "source": {
           "t": "Is black vinegar gluten free?",
           "by": "The Gluten Guide",
@@ -101,9 +102,8 @@
       "t": "Chinese black vinegar and gluten",
       "d": "Chinese black vinegars are made with wheat or wheat bran: Fuchsia Dunlop notes that even Baoning, Sichuan's finest, is made from wheat bran and rice."
     },
-    {"k":"tip","t":"How to use it","d":"Use it wherever a recipe asks for Chinkiang or black vinegar."},
-    {"k":"estimate","t":"Untested blend","d":"The rounded blend is untested; taste and adjust."}
+    {"k":"tip","t":"How to use it","d":"Use it wherever a recipe asks for Chinkiang or black vinegar."}
   ],
-  "history": [["1","7 Dec 2026","Rounded blend and the simple 1:1 version","Cooked in Dec 2026: good"]],
+  "history": [["1","7 Dec 2026","Rounded blend and the simple 1:1 version","Rounded blend cooked in Dec 2026: good"]],
   "svg": "vinegar-blend.svg"
 }
