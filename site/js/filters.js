@@ -1,14 +1,16 @@
 /* Gluten-free Recipe Book: the filters and sort orders of view 1 (choose). Needs core.js; used by lists.js. */
 
 /* Filters: the ticked values of each dropdown; a dropdown with nothing ticked lets everything through. Course takes one
-   value at a time (ticking another replaces it). A recipe has one cuisine, so it passes with any ticked cuisine; main
-   ingredients and diets narrow: every ticked one must hold. A recipe must pass every dropdown. */
-const F={cat:new Set(),cui:new Set(),main:new Set(),diet:new Set()};
+   value at a time (ticking another replaces it). A recipe has one cuisine and one status (of the version chosen on its
+   page), so it passes with any ticked one; main ingredients and diets narrow: every ticked one must hold. A recipe must
+   pass every dropdown. */
+const F={cat:new Set(),cui:new Set(),main:new Set(),diet:new Set(),status:new Set()};
+const STATUSES=["Tested","To test"];
 const filterLists=()=>[["cat","Course",CATEGORIES.map(c=>[c,c])],["cui","Cuisine",CUISINES.map(c=>[c,c])],
-  ["main","Main ingredient",MAINS.map(c=>[c,c])],["diet","Diet",DIETS.map(d=>[d.id,d.n])]];
+  ["main","Main ingredient",MAINS.map(c=>[c,c])],["diet","Diet",DIETS.map(d=>[d.id,d.n])],["status","Status",STATUSES.map(c=>[c,c])]];
 /* Whether recipe r has value v of dropdown f (a course counts when it is the main one or one of the others in also) */
-const has=(r,f,v)=>f==="cat"?r.cat===v||(r.also||[]).includes(v):f==="cui"?r.cuisine===v:f==="main"?r.main.includes(v):!!r.diets[v];
-const ANY=["cat","cui"],ALL=["main","diet"],SINGLE=["cat"];
+const has=(r,f,v)=>f==="cat"?r.cat===v||(r.also||[]).includes(v):f==="cui"?r.cuisine===v:f==="main"?r.main.includes(v):f==="status"?r.status[1]===v:!!r.diets[v];
+const ANY=["cat","cui","status"],ALL=["main","diet"],SINGLE=["cat"];
 const passes=(r,f)=>!F[f].size||(ANY.includes(f)?[...F[f]].some(v=>has(r,f,v)):[...F[f]].every(v=>has(r,f,v)));
 const found=(r,q)=>!q||[r.title,r.cat,...(r.also||[]),r.cuisine||"",...r.main,...Object.values(r.I).map(i=>i.n||"")].join(" ").toLowerCase().includes(q);
 /* Whether r passes the search q and every dropdown except skip */
