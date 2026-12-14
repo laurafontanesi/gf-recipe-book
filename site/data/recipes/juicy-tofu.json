@@ -11,7 +11,7 @@
     "r": "bāojiāng dòufu",
     "m": "\"tofu enclosing milkiness\": the custardy Yunnan tofu that inspired this dish"
   },
-  "status": ["new","To test"],
+  "status": ["ok","Tested"],
   "base": 4,
   "step": 1,
   "yu": ["person","people"],
@@ -19,10 +19,12 @@
     "t": "Hot and sour, vegetarian mapo and in spicy sauce: Fuchsia Dunlop's tofu recipes",
     "by": "Fuchsia Dunlop, The Guardian, 14 September 2026"
   },
-  "intro": "Golden fried tofu, soft inside, in a spicy sauce of minced pork, chili bean paste and sambal oelek: Fuchsia Dunlop's home version of a Yunnan dish. Without the pork it is vegetarian.",
+  "intro": "Golden fried tofu, soft inside, in a spicy sauce of chili bean paste and sambal oelek, with or without minced pork: Fuchsia Dunlop's home version of a Yunnan dish.",
+  "opts": [{"id":"meat","n":"With pork or vegetarian?","c":[{"id":"pork","n":"With pork"},{"id":"veg","n":"Vegetarian","d":"The sauce base starts with the chili bean paste instead of the pork."}]}],
+  "by": {"meat":{"veg":{"status":["new","To test"]}}},
   "facts": [["Base recipe","4 people, with rice and 2 or 3 other dishes"]],
   "ahead": ["The tofu can be deep-fried a few hours ahead and chilled until you finish the dish."],
-  "equip": ["wok","deep-frying thermometer","kitchen paper"],
+  "equip": ["wok","deep-frying thermometer","kitchen paper","two small bowls"],
   "groups": ["Tofu","Sauce"],
   "I": {
     "tofu": {"q":600,"u":"g","n":"Tender plain white tofu","g":"Tofu","t":"# tender tofu","buy":["tofu",600]},
@@ -35,7 +37,7 @@
       "buy": ["oil",500]
     },
     "oil": {"q":3,"u":"tbsp","n":"Neutral oil","g":"Sauce","t":"# oil","buy":["oil",45]},
-    "pork": {"q":100,"u":"g","n":"Minced pork","g":"Sauce","t":"# minced pork","buy":["pork",100],"opt":1},
+    "pork": {"q":100,"u":"g","n":"Minced pork","g":"Sauce","t":"# minced pork","buy":["pork",100],"when":{"meat":"pork"}},
     "sherry": {"q":1,"u":"tbsp","n":"Dry sherry","g":"Sauce","t":"# dry sherry","buy":["sherry",15]},
     "doubanjiang": {
       "q": 2,
@@ -90,6 +92,7 @@
       "t": "# ground white pepper",
       "buy": ["whitepepper",0.25]
     },
+    "salt": {"q":0.25,"u":"tsp","n":"Salt, to taste","g":"Sauce","t":"# salt","buy":["salt",0.25],"opt":1},
     "starch": {
       "q": 1,
       "u": "tsp",
@@ -122,9 +125,9 @@
       "t": "Prepare the aromatics",
       "a": 8,
       "w": 0,
-      "x": "Finely chop {onion}, {garlic}, {ginger} and {chili}, finely slice {spring}, and mix {starch}."
+      "x": "Finely chop {onion} and put it in a small bowl on its own. Finely chop {garlic}, {ginger} and {chili} and put them together in a second bowl: the onion goes into the wok first, then the three together. Finely slice {spring} and set it aside, and mix {starch} in a cup."
     },
-    {"id":"j2","t":"Heat the oil","a":1,"w":8,"wl":"heating","x":"Heat {fryoil} in the wok to 180 °C."},
+    {"id":"j2","t":"Heat the oil","a":1,"w":8,"wl":"heating","dep":["j0","j1"],"x":"Heat {fryoil} in the wok to 180 °C."},
     {
       "id": "j3",
       "t": "Deep-fry the tofu",
@@ -140,7 +143,8 @@
       "w": 0,
       "dep": ["j1","j3"],
       "last": 1,
-      "x": "Put {oil} in a seasoned wok over a high heat. Add {pork} and stir-fry, breaking up the meat; when it turns pale, add {sherry}. When the meat is a little golden, turn the heat down to medium, add {doubanjiang} and stir until the oil reddens. Add the onion and fry until it smells delicious, then do the same with the garlic, ginger and chili. Finally, stir in {sambal}."
+      "x": "Put {oil} in a seasoned wok over a high heat. Add {pork} and stir-fry, breaking up the meat; when it turns pale, add {sherry}. When the meat is a little golden, turn the heat down to medium, add {doubanjiang} and stir until the oil reddens. Add the bowl of onion and fry until it smells delicious, then add the bowl of garlic, ginger and chili and do the same. Taste the sauce base for heat, since the fresh chili and the sambal both vary, then stir in {sambal}, a little at a time up to the full amount.",
+      "by": {"meat":{"veg":{"x":"Put {oil} in a seasoned wok over a medium heat. Add {doubanjiang} and stir until the oil reddens, then add {sherry} and let it sizzle. Add the bowl of onion and fry until it smells delicious, then add the bowl of garlic, ginger and chili and do the same. Taste the sauce base for heat, since the fresh chili and the sambal both vary, then stir in {sambal}, a little at a time up to the full amount.","a":4}}}
     },
     {
       "id": "j5",
@@ -149,7 +153,7 @@
       "w": 0,
       "dep": ["j4"],
       "last": 1,
-      "x": "Pour in 250 ml water and add {pepper} to taste. Drop in the fried tofu, nudge the pieces into the sauce, return to a boil and simmer for a minute or so. Stir the starch mixture and, in a couple of stages, add just enough to thicken the sauce to a lazy gravy. Stir in the spring onion greens and serve."
+      "x": "Pour in 250 ml water and add {pepper} to taste. Drop in the fried tofu, nudge the pieces into the sauce, return to a boil and simmer for a minute or so. Stir the starch mixture and, in a couple of stages, add just enough to thicken the sauce to a lazy gravy. Taste and add {salt} if the sauce is flat, stir in the spring onion greens and serve."
     }
   ],
   "notes": [
@@ -164,6 +168,6 @@
       "d": "The frying (about 5 minutes a batch) and simmering (a minute or so) come from the source; the other step times and the 500 ml of frying oil are estimates."
     }
   ],
-  "history": null,
+  "history": [["With pork, 4 people","13 Dec 2026","As in the book, apart from the step order","Good, but under-seasoned: the dish has no salt beyond the chili bean paste and the sambal, and the heat of the fresh chili and the sambal varies, so taste before adding more"],["2","13 Dec 2026","Tofu and aromatics prepared before the oil heats; the aromatics in two bowls; salt to taste; the vegetarian version added","Not yet tested"]],
   "svg": "juicy-tofu.svg"
 }
